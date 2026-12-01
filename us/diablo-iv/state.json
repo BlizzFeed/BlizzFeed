@@ -17,8 +17,9 @@
         "Banner"
       ],
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-01T18:17:37Z"
     },
     "blt7c33d386f0e58dee": {
       "key": "blt7c33d386f0e58dee",
@@ -708,8 +709,9 @@
         "Banner"
       ],
       "first_seen": "2026-11-16T18:50:41Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-01T18:17:37Z"
     },
     "blt3710b417e8e77e14": {
       "key": "blt3710b417e8e77e14",
@@ -897,14 +899,5 @@
       "misses": 0
     }
   },
-  "suspect": false,
-  "campaigns": {
-    "db34302d-7144-4169-a515-581b8944f78c": {
-      "status": "active",
-      "members": [
-        "blt5d94c1c0d75f49c8"
-      ],
-      "started": "2026-11-16T17:55:44Z"
-    }
-  }
+  "suspect": false
 }
