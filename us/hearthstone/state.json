@@ -58,8 +58,9 @@
         "Banner"
       ],
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "listed",
-      "misses": 0
+      "status": "gone",
+      "misses": 0,
+      "gone_since": "2026-12-01T18:02:28Z"
     },
     "blt6ab12341b451c507": {
       "key": "blt6ab12341b451c507",
@@ -248,7 +249,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "blt050d03d03026402b": {
       "key": "blt050d03d03026402b",
@@ -4012,8 +4013,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-20T18:40:27Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "p:2136772": {
       "key": "p:2136772",
@@ -4174,6 +4175,60 @@
       "price": null,
       "expiresAtMs": null,
       "first_seen": "2026-11-24T18:04:41Z",
+      "status": "missing",
+      "misses": 1
+    },
+    "blta6a0254c5da03536": {
+      "key": "blta6a0254c5da03536",
+      "kind": "banner",
+      "cmsId": "blta6a0254c5da03536",
+      "slug": "hearthstone-battlegrounds-season-pass",
+      "itemId": null,
+      "title": "Claim rewards from the Warped Empire with the Battlegrounds Season Pass!",
+      "productPageName": null,
+      "headline": "",
+      "subHeadline": "Claim rewards from the Warped Empire with the Battlegrounds Season Pass!",
+      "buttonText": "Buy Now",
+      "destination": "/product/hearthstone-battlegrounds-season-pass",
+      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt2bcbef5b95842c75/6b074361fb6ff04479a22266/HS_37p2_BGPremiumPass_BattleNet_Shop_DesktopBanner-1600x500_LZO01.png",
+      "sections": [
+        "Banner"
+      ],
+      "first_seen": "2026-12-01T18:02:28Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "blt3e778243e5f3eab1": {
+      "key": "blt3e778243e5f3eab1",
+      "kind": "item",
+      "cmsId": "blt3e778243e5f3eab1",
+      "slug": "hearthstone-battlegrounds-season-pass",
+      "title": "Battlegrounds Season Pass +",
+      "description": "Limited Time Bundles",
+      "categoryId": "limited-time-bundles",
+      "itemId": null,
+      "productIds": [
+        2139961,
+        2139962
+      ],
+      "subscriptionIds": [],
+      "destination": "/product/hearthstone-battlegrounds-season-pass",
+      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt780920594c857a5d/6afdeb13828cbd2dfbce6289/HS_37p2_BGPremiumPass_BattleNet_Shop_Browsing_Card-1920X1080_LZO01.png",
+      "sections": [
+        "Limited Time Bundles"
+      ],
+      "badge": "New",
+      "price": {
+        "fullAmount": "$14.99",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "USD",
+        "raw": 14.99,
+        "labelFormat": "From {0}",
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-01T18:02:28Z",
       "status": "listed",
       "misses": 0
     }
