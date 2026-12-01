@@ -18,7 +18,7 @@
       ],
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "blt7c33d386f0e58dee": {
       "key": "blt7c33d386f0e58dee",
@@ -709,7 +709,7 @@
       ],
       "first_seen": "2026-11-16T18:46:02Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "p:2141015": {
       "key": "p:2141015",
@@ -1014,14 +1014,5 @@
       "misses": 0
     }
   },
-  "suspect": false,
-  "campaigns": {
-    "db34302d-7144-4169-a515-581b8944f78c": {
-      "status": "active",
-      "members": [
-        "blt5d94c1c0d75f49c8"
-      ],
-      "started": "2026-11-16T18:00:49Z"
-    }
-  }
+  "suspect": false
 }
