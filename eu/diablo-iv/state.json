@@ -326,7 +326,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "blt53a7ce0636097721": {
       "key": "blt53a7ce0636097721",
@@ -359,7 +359,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "p:2114869": {
       "key": "p:2114869",
@@ -392,7 +392,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "p:2114888": {
       "key": "p:2114888",
@@ -425,7 +425,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "p:2114849": {
       "key": "p:2114849",
@@ -458,7 +458,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "p:2132973": {
       "key": "p:2132973",
@@ -775,8 +775,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-01T17:37:43Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "p:2140505": {
       "key": "p:2140505",
@@ -811,8 +811,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-01T17:37:43Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "p:2141014": {
       "key": "p:2141014",
@@ -910,6 +910,72 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-01T17:37:43Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "blt3710b417e8e77e14": {
+      "key": "blt3710b417e8e77e14",
+      "kind": "item",
+      "cmsId": "blt3710b417e8e77e14",
+      "slug": "diablo-iv-battle-pass-season-of-tyraels-gambit",
+      "title": " Deluxe Battle Pass Bundle - Season of Tyrael's Gambit",
+      "description": "In-Game Content",
+      "categoryId": "in-game-content",
+      "itemId": null,
+      "productIds": [
+        2141015
+      ],
+      "subscriptionIds": [],
+      "destination": "/product/diablo-iv-battle-pass-season-of-tyraels-gambit?p=2141015",
+      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt516143f5292ad52c/6af653c5cb3718a160c95029/S16_Web_Assets_Deluxe_BP_1920x1080_GG01.jpg",
+      "sections": [
+        "(untitled)"
+      ],
+      "badge": "New",
+      "price": {
+        "fullAmount": "2,800 Platinum",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "XFB",
+        "raw": 2800,
+        "labelFormat": "",
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-01T17:42:33Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "bltf70a118ff94e3d39": {
+      "key": "bltf70a118ff94e3d39",
+      "kind": "item",
+      "cmsId": "bltf70a118ff94e3d39",
+      "slug": "diablo-iv-battle-pass-season-of-tyraels-gambit",
+      "title": "Premium Battle Pass Bundle - Season of Tyrael's Gambit",
+      "description": "In-Game Content",
+      "categoryId": "in-game-content",
+      "itemId": null,
+      "productIds": [
+        2140505
+      ],
+      "subscriptionIds": [],
+      "destination": "/product/diablo-iv-battle-pass-season-of-tyraels-gambit?p=2140505",
+      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt42977e655f79ed2d/6af653c5cb37185a67c95025/S16_Web_Assets_BP_1920x1080_GG01.jpg",
+      "sections": [
+        "(untitled)"
+      ],
+      "badge": "New",
+      "price": {
+        "fullAmount": "1,000 Platinum",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "XFB",
+        "raw": 1000,
+        "labelFormat": "",
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-01T17:42:33Z",
       "status": "listed",
       "misses": 0
     }
