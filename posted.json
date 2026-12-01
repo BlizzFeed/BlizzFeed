@@ -493,12 +493,32 @@
           "discountId": null
         },
         "commit": "b2840ac86b864c70c5c18b003d0b6d9bf89e8cb3"
+      },
+      "us": {
+        "type": "gone",
+        "key": "blt53a7ce0636097721",
+        "kind": "item",
+        "slug": "diablo-iv-battle-pass-season-of-hells-legacy",
+        "title": "Premium Battle Pass Bundle - Season of Hell's Legacy",
+        "destination": "/product/diablo-iv-battle-pass-season-of-hells-legacy?p=2114911",
+        "seen": "2026-12-01T17:52:38Z",
+        "price": {
+          "fullAmount": "1,000 Platinum",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "XFB",
+          "raw": 1000,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "commit": "abc556a1ebfd019e0dfd1bf0e3052323f835adab"
       }
     },
     "at": "2026-12-01T17:48:23Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "gone",
@@ -655,5 +675,65 @@
       "[\"shop\",null]"
     ],
     "paired": true
+  },
+  {
+    "type": "gone",
+    "family": "diablo-iv",
+    "key": "p:2141015",
+    "slug": "diablo-iv-deluxe-battle-pass-bundle",
+    "seen": "2026-12-01T17:52:38Z",
+    "changes": {
+      "eu": {
+        "type": "gone",
+        "key": "p:2141015",
+        "kind": "item",
+        "slug": "diablo-iv-deluxe-battle-pass-bundle",
+        "title": "Deluxe Battle Pass Bundle",
+        "destination": "/family/diablo-iv/items/2141015/deluxe-battle-pass-bundle",
+        "seen": "2026-12-01T17:52:38Z",
+        "price": {
+          "fullAmount": "2,800 Platinum",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "XFB",
+          "raw": 2800,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "cd14865f74fc294b17a08c466c9a2b027b13c7c7"
+      }
+    },
+    "at": "2026-12-01T17:53:16Z",
+    "digested": []
+  },
+  {
+    "type": "gone",
+    "family": "diablo-iv",
+    "key": "p:2140505",
+    "slug": "diablo-iv-premium-battle-pass-bundle",
+    "seen": "2026-12-01T17:52:38Z",
+    "changes": {
+      "eu": {
+        "type": "gone",
+        "key": "p:2140505",
+        "kind": "item",
+        "slug": "diablo-iv-premium-battle-pass-bundle",
+        "title": "Premium Battle Pass Bundle",
+        "destination": "/family/diablo-iv/items/2140505/premium-battle-pass-bundle",
+        "seen": "2026-12-01T17:52:38Z",
+        "price": {
+          "fullAmount": "1,000 Platinum",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "XFB",
+          "raw": 1000,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "cd14865f74fc294b17a08c466c9a2b027b13c7c7"
+      }
+    },
+    "at": "2026-12-01T17:53:16Z",
+    "digested": []
   }
 ]
