@@ -780,8 +780,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-01T17:37:43Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-01T17:52:38Z"
     },
     "p:2140505": {
       "key": "p:2140505",
@@ -816,8 +817,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-01T17:37:43Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-01T17:52:38Z"
     },
     "p:2141014": {
       "key": "p:2141014",
