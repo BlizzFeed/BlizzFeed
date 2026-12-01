@@ -1,7 +1,7 @@
 # Grimtide Decor Pack
 
 - Key: bltfcdbac4e6fc2cc9f
-- Status: listed
+- Status: gone
 - Sections: Catalog
 - First seen: 2026-10-27T17:08:27Z
 - Badge: New

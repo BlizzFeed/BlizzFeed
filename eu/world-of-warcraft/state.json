@@ -5196,8 +5196,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-27T17:08:27Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-01T18:12:27Z"
     },
     "p:2139977": {
       "key": "p:2139977",
