@@ -1,43 +1,5 @@
 [
   {
-    "type": "banner",
-    "family": "diablo-iv",
-    "key": "blt2d1948fc9cb21d25",
-    "slug": "diablo-iv-battle-pass-season-of-tyraels-gambit",
-    "seen": "2026-12-01T18:07:41Z",
-    "changes": {
-      "us": {
-        "type": "banner",
-        "key": "blt2d1948fc9cb21d25",
-        "kind": "banner",
-        "slug": "diablo-iv-battle-pass-season-of-tyraels-gambit",
-        "title": "Unlock legendary rewards with the Premium Battle Pass Reliquary.",
-        "destination": "/product/diablo-iv-battle-pass-season-of-tyraels-gambit",
-        "seen": "2026-12-01T18:07:41Z",
-        "button": "Purchase Battle Pass Now",
-        "product": " Deluxe Battle Pass Bundle - Season of Tyrael's Gambit",
-        "what": "added",
-        "commit": "c75bcfa009e5d1c11987701afb1c6a15c550a8e8"
-      },
-      "eu": {
-        "type": "banner",
-        "key": "blt2d1948fc9cb21d25",
-        "kind": "banner",
-        "slug": "diablo-iv-battle-pass-season-of-tyraels-gambit",
-        "title": "Unlock legendary rewards with the Premium Battle Pass Reliquary.",
-        "destination": "/product/diablo-iv-battle-pass-season-of-tyraels-gambit",
-        "seen": "2026-12-01T18:12:27Z",
-        "button": "Purchase Battle Pass Now",
-        "product": " Deluxe Battle Pass Bundle - Season of Tyrael's Gambit",
-        "what": "added",
-        "commit": "3e7c399326da4f1468e1b694e8563d34cd91ca31"
-      }
-    },
-    "at": "2026-12-01T18:08:17Z",
-    "digested": [],
-    "paired": true
-  },
-  {
     "type": "gone",
     "family": "world-of-warcraft",
     "key": "bltfcdbac4e6fc2cc9f",
