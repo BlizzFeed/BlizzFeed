@@ -3862,8 +3862,7 @@
       "destination": "/product/hearthstone-reign-of-the-black-empire-packs",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt6b20a7c4638daf02/6ac91b02ad9209161d562f81/HS_37p0_RBE_StandardPack_BattleNet_Shop_BrowsingCard_1920x1080_LZO01.png",
       "sections": [
-        "Standard Cards",
-        "Web Offers"
+        "Standard Cards"
       ],
       "badge": null,
       "price": {
@@ -3899,8 +3898,7 @@
       "destination": "/product/hearthstone-golden-reign-of-the-black-empire-packs",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt7e42f297e0f5f938/6ac91de87ec8fe7e28000e24/HS_37p0_RBE_GoldenPack_BattleNet_Shop_BrowsingCard_1920x1080_LZO01.png",
       "sections": [
-        "Standard Cards",
-        "Web Offers"
+        "Standard Cards"
       ],
       "badge": null,
       "price": {
@@ -4099,8 +4097,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-11-10T18:20:26Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "p:2136774": {
       "key": "p:2136774",
@@ -4197,7 +4195,8 @@
       "destination": "/product/hearthstone-battlegrounds-season-pass",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt780920594c857a5d/6afdeb13828cbd2dfbce6289/HS_37p2_BGPremiumPass_BattleNet_Shop_Browsing_Card-1920X1080_LZO01.png",
       "sections": [
-        "Limited Time Bundles"
+        "Limited Time Bundles",
+        "Web Offers"
       ],
       "badge": "New",
       "price": {
@@ -4231,6 +4230,98 @@
         "Banner"
       ],
       "first_seen": "2026-12-01T18:07:41Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:2151576": {
+      "key": "p:2151576",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "hearthstone-diamond-ebon-blade-whitemane-bundle",
+      "title": "Hearthstone®: Diamond Ebon Blade Whitemane Bundle",
+      "description": "",
+      "categoryId": null,
+      "itemId": 2151576,
+      "productIds": [
+        2151576
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/hearthstone/items/2151576/diamond-ebon-blade-whitemane-bundle",
+      "image": "//catalog.blzstatic.com//f90/7e526dce657674a31642b9a45e85c7e1-HS_37p2_DiamondEbonBlade_BlogLZO01.png",
+      "sections": [
+        "Web Offers"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "€24.99",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "EUR",
+        "raw": 24.99,
+        "labelFormat": null,
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-01T18:47:44Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:2151554": {
+      "key": "p:2151554",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "hearthstone-free-battlenet-shop-gift",
+      "title": "Free Battle.net® Shop Gift!",
+      "description": "",
+      "categoryId": null,
+      "itemId": 2151554,
+      "productIds": [
+        2151554
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/hearthstone/items/2151554/free-battlenet-shop-gift",
+      "image": "//catalog.blzstatic.com//fb2/aa2c0d1f8fdfb8e679f7482b39480532-HS_37p0_BNet_SpecialOffers_FreeWeeklyRewards_BattleNet_Shop_Product_Cards_CardPackStandard-1920X1080_.png",
+      "sections": [
+        "Web Offers"
+      ],
+      "badge": null,
+      "price": null,
+      "expiresAtMs": null,
+      "first_seen": "2026-12-01T18:47:44Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:2152865": {
+      "key": "p:2152865",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "hearthstone-black-empire-runestone-bundle",
+      "title": "Hearthstone®: Black Empire Runestone Bundle‌",
+      "description": "Bundle (2 items)",
+      "categoryId": null,
+      "itemId": 2152865,
+      "productIds": [
+        2163412,
+        2152866
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/hearthstone/items/2152865/black-empire-runestone-bundle",
+      "image": "//catalog.blzstatic.com//fd6/9028c3db478b55808014e4734fd69b50-HS_37p2_RotBE_Runestone_Bundle_BattleNet_Shop_Product_Card_1920x1080_SW02A.png",
+      "sections": [
+        "Web Offers"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "€49.99",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "EUR",
+        "raw": 49.99,
+        "labelFormat": null,
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-01T18:47:44Z",
       "status": "listed",
       "misses": 0
     }
