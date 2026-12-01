@@ -656,6 +656,20 @@
       "ended": null,
       "thumbnail": "https://i.ytimg.com/vi/hFZrXAc_dJA/maxresdefault.jpg",
       "first_seen": "2026-12-01T17:06:55Z"
+    },
+    "9-sWuvPumOk": {
+      "title": "Hudson’s Hero Trailer Premieres Dec 3 @ 9am PT",
+      "description": "",
+      "published": "2026-12-01T17:09:49Z",
+      "kind": "short",
+      "premiere": false,
+      "duration": 15,
+      "live": "none",
+      "scheduled": null,
+      "started": null,
+      "ended": null,
+      "thumbnail": "https://i.ytimg.com/vi/9-sWuvPumOk/maxresdefault.jpg",
+      "first_seen": "2026-12-01T17:10:43Z"
     }
   }
 }
