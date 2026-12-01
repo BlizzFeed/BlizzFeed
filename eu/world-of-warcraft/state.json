@@ -2422,8 +2422,8 @@
       "key": "blt80d0caf88328a2f6",
       "kind": "item",
       "cmsId": "blt80d0caf88328a2f6",
-      "slug": "world-of-warcraft-pet-sabaks-blessing",
-      "title": "Sa'bak's Blessing",
+      "slug": "",
+      "title": "",
       "description": "Pets",
       "categoryId": "pets",
       "itemId": null,
@@ -2431,7 +2431,7 @@
         1953327
       ],
       "subscriptionIds": [],
-      "destination": "/product/world-of-warcraft-pet-sabaks-blessing?p=1953327",
+      "destination": "",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt70c4ea49022ed592/68489f6bcc01dc4df1cc3f5b/WoW_-_Pet_BnetShop_ProductAssetGallery_1920x1080_opt2.png",
       "sections": [
         "Pets"
