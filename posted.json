@@ -654,5 +654,53 @@
     "at": "2026-12-01T18:13:06Z",
     "digested": [],
     "paired": true
+  },
+  {
+    "type": "banner",
+    "family": "diablo-iv",
+    "key": "blt9f9f26843b86cc9f",
+    "slug": "diablo-iv-battle-pass-season-of-hells-legacy",
+    "seen": "2026-12-01T18:17:37Z",
+    "changes": {
+      "us": {
+        "type": "banner",
+        "key": "blt9f9f26843b86cc9f",
+        "kind": "banner",
+        "slug": "diablo-iv-battle-pass-season-of-hells-legacy",
+        "title": "Unlock epic 30th Anniversary rewards with Premium Battle Pass Reliquaries",
+        "destination": "/product/diablo-iv-battle-pass-season-of-hells-legacy",
+        "seen": "2026-12-01T18:17:37Z",
+        "button": "Purchase Battle Pass Now",
+        "product": null,
+        "what": "removed",
+        "commit": "686acf07221ff21d0baf5e8dd5b88a6160a1d711"
+      }
+    },
+    "at": "2026-12-01T18:18:14Z",
+    "digested": []
+  },
+  {
+    "type": "banner",
+    "family": "diablo-iv",
+    "key": "blt1d87a71908c97908",
+    "slug": "diablo-iv",
+    "seen": "2026-12-01T18:17:37Z",
+    "changes": {
+      "us": {
+        "type": "banner",
+        "key": "blt1d87a71908c97908",
+        "kind": "banner",
+        "slug": "diablo-iv",
+        "title": "Stand against the forces of Hell with up to 25% off",
+        "destination": "/product/diablo-iv",
+        "seen": "2026-12-01T18:17:37Z",
+        "button": "Purchase Now",
+        "product": "Diablo® IV - Standard Edition",
+        "what": "removed",
+        "commit": "686acf07221ff21d0baf5e8dd5b88a6160a1d711"
+      }
+    },
+    "at": "2026-12-01T18:18:14Z",
+    "digested": []
   }
 ]
