@@ -461,12 +461,32 @@
           "discountId": null
         },
         "commit": "b2840ac86b864c70c5c18b003d0b6d9bf89e8cb3"
+      },
+      "us": {
+        "type": "gone",
+        "key": "blta6b525e90a682629",
+        "kind": "item",
+        "slug": "diablo-iv-battle-pass-season-of-hells-legacy",
+        "title": " Deluxe Battle Pass Bundle - Season of Hell's Legacy",
+        "destination": "/product/diablo-iv-battle-pass-season-of-hells-legacy?p=2114912",
+        "seen": "2026-12-01T18:02:28Z",
+        "price": {
+          "fullAmount": "2,800 Platinum",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "XFB",
+          "raw": 2800,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "commit": "2d91ac63a2f56f71915748ba157a3dda20c13537"
       }
     },
     "at": "2026-12-01T17:48:23Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "gone",
@@ -734,6 +754,93 @@
       }
     },
     "at": "2026-12-01T17:53:16Z",
+    "digested": []
+  },
+  {
+    "type": "new",
+    "family": "hearthstone",
+    "key": "blt3e778243e5f3eab1",
+    "slug": "hearthstone-battlegrounds-season-pass",
+    "seen": "2026-12-01T18:02:28Z",
+    "changes": {
+      "eu": {
+        "type": "new",
+        "key": "blt3e778243e5f3eab1",
+        "kind": "item",
+        "slug": "hearthstone-battlegrounds-season-pass",
+        "title": "Battlegrounds Season Pass +",
+        "destination": "/product/hearthstone-battlegrounds-season-pass",
+        "seen": "2026-12-01T18:02:28Z",
+        "price": {
+          "fullAmount": "€14.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "EUR",
+          "raw": 14.99,
+          "labelFormat": "From {0}",
+          "discountId": null
+        },
+        "commit": "5ffd8985141949425f38a35aba5e70c8d783aa61"
+      },
+      "us": {
+        "type": "new",
+        "key": "blt3e778243e5f3eab1",
+        "kind": "item",
+        "slug": "hearthstone-battlegrounds-season-pass",
+        "title": "Battlegrounds Season Pass +",
+        "destination": "/product/hearthstone-battlegrounds-season-pass",
+        "seen": "2026-12-01T18:02:28Z",
+        "price": {
+          "fullAmount": "$14.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "USD",
+          "raw": 14.99,
+          "labelFormat": "From {0}",
+          "discountId": null
+        },
+        "commit": "f86590e584dc863e5b89c7bfc30e46ab7e2c84dd"
+      }
+    },
+    "at": "2026-12-01T18:03:05Z",
+    "digested": [],
+    "paired": true
+  },
+  {
+    "type": "banner",
+    "family": "hearthstone",
+    "key": "blta6a0254c5da03536",
+    "slug": "hearthstone-battlegrounds-season-pass",
+    "seen": "2026-12-01T18:02:28Z",
+    "changes": {
+      "us": {
+        "type": "banner",
+        "key": "blta6a0254c5da03536",
+        "kind": "banner",
+        "slug": "hearthstone-battlegrounds-season-pass",
+        "title": "Claim rewards from the Warped Empire with the Battlegrounds Season Pass!",
+        "destination": "/product/hearthstone-battlegrounds-season-pass",
+        "seen": "2026-12-01T18:02:28Z",
+        "button": "Buy Now",
+        "product": "Battlegrounds Season Pass +",
+        "what": "changed",
+        "replaced": "bltee46e70fb01252ac",
+        "changed": [
+          "subHeadline",
+          "image"
+        ],
+        "from": {
+          "subHeadline": "Claim rewards from the Dark Gifts of Dalaran with the Battlegrounds Season Pass!",
+          "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt87678a432264c072/6a6792a8f42b956bb82fa66f/HS_36p2_BGPremiumPass_BattleNet_Shop_DesktopBanner-1600x500_LZO01.png"
+        },
+        "to": {
+          "subHeadline": "Claim rewards from the Warped Empire with the Battlegrounds Season Pass!",
+          "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt2bcbef5b95842c75/6b074361fb6ff04479a22266/HS_37p2_BGPremiumPass_BattleNet_Shop_DesktopBanner-1600x500_LZO01.png"
+        },
+        "commit": "f86590e584dc863e5b89c7bfc30e46ab7e2c84dd"
+      }
+    },
+    "at": "2026-12-01T18:03:05Z",
     "digested": []
   }
 ]
