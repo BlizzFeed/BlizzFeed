@@ -3791,8 +3791,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-11-10T19:05:26Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-01T19:12:39Z"
     },
     "p:2126038": {
       "key": "p:2126038",
@@ -3824,8 +3825,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-11-10T19:05:26Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-01T19:12:39Z"
     },
     "p:2126629": {
       "key": "p:2126629",
@@ -3857,8 +3859,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-11-10T19:05:26Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-01T19:12:39Z"
     },
     "p:2126632": {
       "key": "p:2126632",
@@ -3890,8 +3893,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-11-10T19:05:26Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-01T19:12:39Z"
     },
     "p:1996242": {
       "key": "p:1996242",
@@ -3941,8 +3945,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-11-10T19:05:26Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-01T19:12:39Z"
     },
     "blteeb8de5403f88b28": {
       "key": "blteeb8de5403f88b28",
