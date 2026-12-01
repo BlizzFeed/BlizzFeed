@@ -248,8 +248,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "missing",
-      "misses": 2
+      "status": "unlisted",
+      "misses": 3
     },
     "blt050d03d03026402b": {
       "key": "blt050d03d03026402b",
@@ -4013,8 +4013,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-20T18:35:35Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-01T18:12:27Z"
     },
     "p:2136772": {
       "key": "p:2136772",
@@ -4175,8 +4176,9 @@
       "price": null,
       "expiresAtMs": null,
       "first_seen": "2026-11-24T18:04:41Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-01T18:12:27Z"
     },
     "blt3e778243e5f3eab1": {
       "key": "blt3e778243e5f3eab1",
