@@ -17,8 +17,8 @@
         "Banner"
       ],
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "blt7c33d386f0e58dee": {
       "key": "blt7c33d386f0e58dee",
@@ -701,8 +701,8 @@
         "Banner"
       ],
       "first_seen": "2026-11-16T18:50:41Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "blt3710b417e8e77e14": {
       "key": "blt3710b417e8e77e14",
@@ -866,6 +866,26 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-01T17:37:43Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "blt2d1948fc9cb21d25": {
+      "key": "blt2d1948fc9cb21d25",
+      "kind": "banner",
+      "cmsId": "blt2d1948fc9cb21d25",
+      "slug": "diablo-iv-battle-pass-season-of-tyraels-gambit",
+      "itemId": null,
+      "title": "Unlock legendary rewards with the Premium Battle Pass Reliquary.",
+      "productPageName": null,
+      "headline": "",
+      "subHeadline": "Unlock legendary rewards with the Premium Battle Pass Reliquary.",
+      "buttonText": "Purchase Battle Pass Now",
+      "destination": "/product/diablo-iv-battle-pass-season-of-tyraels-gambit",
+      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt94658917344e0e26/6affa8f33d86bd4941165425/DIA_D4_S16_Battle_Net_Shop_Banner_Desktop-1600x500_GG01_(1).jpg",
+      "sections": [
+        "Banner"
+      ],
+      "first_seen": "2026-12-01T18:07:41Z",
       "status": "listed",
       "misses": 0
     }
