@@ -17,8 +17,9 @@
         "Banner"
       ],
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-01T18:22:27Z"
     },
     "blt7c33d386f0e58dee": {
       "key": "blt7c33d386f0e58dee",
@@ -708,8 +709,9 @@
         "Banner"
       ],
       "first_seen": "2026-11-16T18:46:02Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-01T18:22:27Z"
     },
     "p:2141015": {
       "key": "p:2141015",
