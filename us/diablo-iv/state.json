@@ -325,8 +325,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "unlisted",
-      "misses": 3
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-01T18:02:28Z"
     },
     "blt53a7ce0636097721": {
       "key": "blt53a7ce0636097721",
