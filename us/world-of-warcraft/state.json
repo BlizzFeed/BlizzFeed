@@ -6017,8 +6017,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-27T17:08:27Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "blte4f7626ec4ece1ce": {
       "key": "blte4f7626ec4ece1ce",
