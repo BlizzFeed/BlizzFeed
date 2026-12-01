@@ -838,9 +838,60 @@
           "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt2bcbef5b95842c75/6b074361fb6ff04479a22266/HS_37p2_BGPremiumPass_BattleNet_Shop_DesktopBanner-1600x500_LZO01.png"
         },
         "commit": "f86590e584dc863e5b89c7bfc30e46ab7e2c84dd"
+      },
+      "eu": {
+        "type": "banner",
+        "key": "blta6a0254c5da03536",
+        "kind": "banner",
+        "slug": "hearthstone-battlegrounds-season-pass",
+        "title": "Claim rewards from the Warped Empire with the Battlegrounds Season Pass!",
+        "destination": "/product/hearthstone-battlegrounds-season-pass",
+        "seen": "2026-12-01T18:07:41Z",
+        "button": "Buy Now",
+        "product": "Battlegrounds Season Pass +",
+        "what": "changed",
+        "replaced": "bltee46e70fb01252ac",
+        "changed": [
+          "subHeadline",
+          "image"
+        ],
+        "from": {
+          "subHeadline": "Claim rewards from the Dark Gifts of Dalaran with the Battlegrounds Season Pass!",
+          "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt87678a432264c072/6a6792a8f42b956bb82fa66f/HS_36p2_BGPremiumPass_BattleNet_Shop_DesktopBanner-1600x500_LZO01.png"
+        },
+        "to": {
+          "subHeadline": "Claim rewards from the Warped Empire with the Battlegrounds Season Pass!",
+          "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt2bcbef5b95842c75/6b074361fb6ff04479a22266/HS_37p2_BGPremiumPass_BattleNet_Shop_DesktopBanner-1600x500_LZO01.png"
+        },
+        "commit": "a6eda37ce0c2f5b6c1c23ed5cdae58c48662544d"
       }
     },
     "at": "2026-12-01T18:03:05Z",
+    "digested": [],
+    "paired": true
+  },
+  {
+    "type": "banner",
+    "family": "diablo-iv",
+    "key": "blt2d1948fc9cb21d25",
+    "slug": "diablo-iv-battle-pass-season-of-tyraels-gambit",
+    "seen": "2026-12-01T18:07:41Z",
+    "changes": {
+      "us": {
+        "type": "banner",
+        "key": "blt2d1948fc9cb21d25",
+        "kind": "banner",
+        "slug": "diablo-iv-battle-pass-season-of-tyraels-gambit",
+        "title": "Unlock legendary rewards with the Premium Battle Pass Reliquary.",
+        "destination": "/product/diablo-iv-battle-pass-season-of-tyraels-gambit",
+        "seen": "2026-12-01T18:07:41Z",
+        "button": "Purchase Battle Pass Now",
+        "product": " Deluxe Battle Pass Bundle - Season of Tyrael's Gambit",
+        "what": "added",
+        "commit": "c75bcfa009e5d1c11987701afb1c6a15c550a8e8"
+      }
+    },
+    "at": "2026-12-01T18:08:17Z",
     "digested": []
   }
 ]
