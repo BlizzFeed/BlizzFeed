@@ -678,9 +678,9 @@
       "kind": "stream",
       "premiere": false,
       "duration": 0,
-      "live": "upcoming",
+      "live": "live",
       "scheduled": "2026-12-02T03:30:00Z",
-      "started": null,
+      "started": "2026-12-02T03:34:09Z",
       "ended": null,
       "thumbnail": "https://i.ytimg.com/vi/rllpxNGZvig/maxresdefault.jpg?v=6b0f27fa",
       "first_seen": "2026-12-01T20:03:33Z"
