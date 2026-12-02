@@ -1387,8 +1387,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-11-18T16:06:33Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "p:2160003": {
       "key": "p:2160003",
@@ -1420,8 +1420,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-11-18T16:06:33Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "p:2160243": {
       "key": "p:2160243",
@@ -1453,8 +1453,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-11-18T16:06:33Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "p:2160005": {
       "key": "p:2160005",
@@ -1768,6 +1768,171 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-01T16:03:04Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:2162669": {
+      "key": "p:2162669",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "diablo-immortal-battle-pass-base",
+      "title": "Battle Pass Base",
+      "description": "",
+      "categoryId": null,
+      "itemId": 2162669,
+      "productIds": [
+        2162669
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/diablo-immortal/items/2162669/battle-pass-base",
+      "image": "//catalog.blzstatic.com//2d/1c554dde3d584112cf9b099d9a5120db-DIA_DI_5.1.5_BP_Bundle_Nov_Base_1920x1080_FP01.png",
+      "sections": [
+        "Exclusive Bundles"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "€5.99",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "EUR",
+        "raw": 5.99,
+        "labelFormat": null,
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-02T16:03:32Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:2162671": {
+      "key": "p:2162671",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "diablo-immortal-premium-battle-pass",
+      "title": "Premium Battle Pass",
+      "description": "",
+      "categoryId": null,
+      "itemId": 2162671,
+      "productIds": [
+        2162671
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/diablo-immortal/items/2162671/premium-battle-pass",
+      "image": "//catalog.blzstatic.com//33/6809894eaba4334b8aff8ed6853baac9-DIA_DI_5.1.5_BP_Bundle_Nov_Premium_1920x1080_FP01.png",
+      "sections": [
+        "Exclusive Bundles"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "€13.99",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "EUR",
+        "raw": 13.99,
+        "labelFormat": null,
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-02T16:03:32Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:2162008": {
+      "key": "p:2162008",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "diablo-immortal-gemologists-hoard",
+      "title": "Gemologist's Hoard",
+      "description": "",
+      "categoryId": null,
+      "itemId": 2162008,
+      "productIds": [
+        2162008
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/diablo-immortal/items/2162008/gemologists-hoard",
+      "image": "//catalog.blzstatic.com//14/d6e4ba9cbbbea2e1e7aacf69298f9377-DIA_DI_NA_Patch4.1.2_GemologistHoard_AllIcons_1920x1080_enus_EE01.png",
+      "sections": [
+        "Exclusive Bundles"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "€187.99",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "EUR",
+        "raw": 187.99,
+        "labelFormat": null,
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-02T16:03:32Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:2161966": {
+      "key": "p:2161966",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "diablo-immortal-gemologists-cache",
+      "title": "Gemologist's Cache",
+      "description": "",
+      "categoryId": null,
+      "itemId": 2161966,
+      "productIds": [
+        2161966
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/diablo-immortal/items/2161966/gemologists-cache",
+      "image": "//catalog.blzstatic.com//fd2/aae0df7feeb4dafdc2593eecb05e0a38-DI_B12_GemologistsCache_Items_BonusBanner_1920x1080.jpg",
+      "sections": [
+        "Exclusive Bundles"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "€93.99",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "EUR",
+        "raw": 93.99,
+        "labelFormat": null,
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-02T16:03:32Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:2162007": {
+      "key": "p:2162007",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "diablo-immortal-gemologists-chest",
+      "title": "Gemologist's Chest",
+      "description": "",
+      "categoryId": null,
+      "itemId": 2162007,
+      "productIds": [
+        2162007
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/diablo-immortal/items/2162007/gemologists-chest",
+      "image": "//catalog.blzstatic.com//e/a687e5f0d274940ac7461e517099e5f3-DIA_DI_NA_BattlenetBundles_GemologistsChest_AllIcons_1920x1080_enus_EE01.png",
+      "sections": [
+        "Exclusive Bundles"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "€46.99",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "EUR",
+        "raw": 46.99,
+        "labelFormat": null,
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-02T16:03:32Z",
       "status": "listed",
       "misses": 0
     }
