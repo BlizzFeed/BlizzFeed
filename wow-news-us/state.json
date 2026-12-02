@@ -17852,11 +17852,17 @@
   },
   {
     "id": "24316569",
-    "title": "Talebound’s Twisted Tales and Deadly Fates Arrive December 1",
-    "url": "https://worldofwarcraft.blizzard.com/en-us/news/24316569/talebounds-twisted-tales-and-deadly-fates-arrive-december-1",
-    "date": "2026-11-17T17:59:00Z",
+    "title": "Now Live! Talebound’s Twisted Tales and Deadly Fates Await",
+    "url": "https://worldofwarcraft.blizzard.com/en-us/news/24316569/now-live-talebounds-twisted-tales-and-deadly-fates-await",
+    "date": "2026-12-02T00:50:00Z",
     "summary": "Step into the macabre world of Talebound, where you become part of the dark chronicles of a mysterious Storyteller, chillingly brought to life.",
-    "image": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/to/TO8OYB26UI991794498514303.jpg"
+    "image": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/to/TO8OYB26UI991794498514303.jpg",
+    "replaced": {
+      "title": "Talebound’s Twisted Tales and Deadly Fates Arrive December 1",
+      "summary": "Step into the macabre world of Talebound, where you become part of the dark chronicles of a mysterious Storyteller, chillingly brought to life.",
+      "image": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/to/TO8OYB26UI991794498514303.jpg",
+      "at": "2026-12-02T01:00:26Z"
+    }
   },
   {
     "id": "24316570",
