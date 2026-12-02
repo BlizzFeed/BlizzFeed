@@ -17511,11 +17511,17 @@
   },
   {
     "id": "24317679",
-    "title": "Midnight: Echoes of the Worldcore Arrives on 1 December",
-    "url": "https://worldofwarcraft.blizzard.com/en-gb/news/24317679/midnight-echoes-of-the-worldcore-arrives-on-1-december",
-    "date": "2026-11-17T18:00:00Z",
+    "title": "Midnight: Echoes of the Worldcore is Now Live",
+    "url": "https://worldofwarcraft.blizzard.com/en-gb/news/24317679/midnight-echoes-of-the-worldcore-is-now-live",
+    "date": "2026-12-02T09:45:00Z",
     "summary": "Azeroth’s history is waiting beneath the Coreway. Return to Dornogal, face the Storyteller’s macabre tales in Talebound, and join Li Li Stormstout for a Lorewalk through the stories that shaped Azeroth.",
-    "image": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/6h/6HF4XPVU4UZB1794603675348.png"
+    "image": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/6q/6Q9UQ4KY8SEV1796162463361.png",
+    "replaced": {
+      "title": "Midnight: Echoes of the Worldcore Arrives on 1 December",
+      "summary": "Azeroth’s history is waiting beneath the Coreway. Return to Dornogal, face the Storyteller’s macabre tales in Talebound, and join Li Li Stormstout for a Lorewalk through the stories that shaped Azeroth.",
+      "image": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/6h/6HF4XPVU4UZB1794603675348.png",
+      "at": "2026-12-02T16:40:16Z"
+    }
   },
   {
     "id": "24317680",
