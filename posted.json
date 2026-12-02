@@ -263,5 +263,161 @@
       "[\"shop\",null]"
     ],
     "paired": true
+  },
+  {
+    "type": "gone",
+    "family": "diablo-immortal",
+    "key": "p:2160004",
+    "slug": "diablo-immortal-trailblazers-might",
+    "seen": "2026-12-02T16:13:46Z",
+    "changes": {
+      "eu": {
+        "type": "gone",
+        "key": "p:2160004",
+        "kind": "item",
+        "slug": "diablo-immortal-trailblazers-might",
+        "title": "Trailblazer’s Might",
+        "destination": "/family/diablo-immortal/items/2160004/trailblazers-might",
+        "seen": "2026-12-02T16:13:46Z",
+        "price": {
+          "fullAmount": "€187.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "EUR",
+          "raw": 187.99,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "1821ab86d1facc84fd7545bd94e12e06fed9d2b9"
+      },
+      "us": {
+        "type": "gone",
+        "key": "p:2160004",
+        "kind": "item",
+        "slug": "diablo-immortal-trailblazers-might",
+        "title": "Trailblazer’s Might",
+        "destination": "/family/diablo-immortal/items/2160004/trailblazers-might",
+        "seen": "2026-12-02T16:13:46Z",
+        "price": {
+          "fullAmount": "$199.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "USD",
+          "raw": 199.99,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "0e9f8a7998c1c9b5134eea1c81e2babd5b05bc55"
+      }
+    },
+    "at": "2026-12-02T16:14:24Z",
+    "digested": [
+      "[\"shop\",null]"
+    ],
+    "paired": true
+  },
+  {
+    "type": "gone",
+    "family": "diablo-immortal",
+    "key": "p:2160003",
+    "slug": "diablo-immortal-trailblazers-charge",
+    "seen": "2026-12-02T16:13:46Z",
+    "changes": {
+      "eu": {
+        "type": "gone",
+        "key": "p:2160003",
+        "kind": "item",
+        "slug": "diablo-immortal-trailblazers-charge",
+        "title": "Trailblazer’s Charge",
+        "destination": "/family/diablo-immortal/items/2160003/trailblazers-charge",
+        "seen": "2026-12-02T16:13:46Z",
+        "price": {
+          "fullAmount": "€93.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "EUR",
+          "raw": 93.99,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "1821ab86d1facc84fd7545bd94e12e06fed9d2b9"
+      },
+      "us": {
+        "type": "gone",
+        "key": "p:2160003",
+        "kind": "item",
+        "slug": "diablo-immortal-trailblazers-charge",
+        "title": "Trailblazer’s Charge",
+        "destination": "/family/diablo-immortal/items/2160003/trailblazers-charge",
+        "seen": "2026-12-02T16:13:46Z",
+        "price": {
+          "fullAmount": "$99.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "USD",
+          "raw": 99.99,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "0e9f8a7998c1c9b5134eea1c81e2babd5b05bc55"
+      }
+    },
+    "at": "2026-12-02T16:14:24Z",
+    "digested": [
+      "[\"shop\",null]"
+    ],
+    "paired": true
+  },
+  {
+    "type": "gone",
+    "family": "diablo-immortal",
+    "key": "p:2160243",
+    "slug": "diablo-immortal-trailblazers-edge",
+    "seen": "2026-12-02T16:13:46Z",
+    "changes": {
+      "eu": {
+        "type": "gone",
+        "key": "p:2160243",
+        "kind": "item",
+        "slug": "diablo-immortal-trailblazers-edge",
+        "title": "Trailblazer’s Edge",
+        "destination": "/family/diablo-immortal/items/2160243/trailblazers-edge",
+        "seen": "2026-12-02T16:13:46Z",
+        "price": {
+          "fullAmount": "€46.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "EUR",
+          "raw": 46.99,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "1821ab86d1facc84fd7545bd94e12e06fed9d2b9"
+      },
+      "us": {
+        "type": "gone",
+        "key": "p:2160243",
+        "kind": "item",
+        "slug": "diablo-immortal-trailblazers-edge",
+        "title": "Trailblazer’s Edge",
+        "destination": "/family/diablo-immortal/items/2160243/trailblazers-edge",
+        "seen": "2026-12-02T16:13:46Z",
+        "price": {
+          "fullAmount": "$49.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "USD",
+          "raw": 49.99,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "0e9f8a7998c1c9b5134eea1c81e2babd5b05bc55"
+      }
+    },
+    "at": "2026-12-02T16:14:24Z",
+    "digested": [
+      "[\"shop\",null]"
+    ],
+    "paired": true
   }
 ]
