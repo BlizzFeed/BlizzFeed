@@ -17443,11 +17443,17 @@
   },
   {
     "id": "24316569",
-    "title": "Talebound’s Twisted Tales and Deadly Fates Arrive December 1",
-    "url": "https://worldofwarcraft.blizzard.com/en-gb/news/24316569/talebounds-twisted-tales-and-deadly-fates-arrive-december-1",
-    "date": "2026-11-17T17:59:00Z",
+    "title": "Now Live! Talebound’s Twisted Tales and Deadly Fates Await",
+    "url": "https://worldofwarcraft.blizzard.com/en-gb/news/24316569/now-live-talebounds-twisted-tales-and-deadly-fates-await",
+    "date": "2026-12-02T09:45:00Z",
     "summary": "Step into the macabre world of Talebound, where you become part of the dark chronicles of a mysterious Storyteller, chillingly brought to life.",
-    "image": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/to/TO8OYB26UI991794498514303.jpg"
+    "image": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/to/TO8OYB26UI991794498514303.jpg",
+    "replaced": {
+      "title": "Talebound’s Twisted Tales and Deadly Fates Arrive December 1",
+      "summary": "Step into the macabre world of Talebound, where you become part of the dark chronicles of a mysterious Storyteller, chillingly brought to life.",
+      "image": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/to/TO8OYB26UI991794498514303.jpg",
+      "at": "2026-12-02T16:48:32Z"
+    }
   },
   {
     "id": "24316570",
@@ -17513,7 +17519,7 @@
     "id": "24317679",
     "title": "Midnight: Echoes of the Worldcore is Now Live",
     "url": "https://worldofwarcraft.blizzard.com/en-gb/news/24317679/midnight-echoes-of-the-worldcore-is-now-live",
-    "date": "2026-12-02T09:45:00Z",
+    "date": "2026-12-02T09:50:00Z",
     "summary": "Azeroth’s history is waiting beneath the Coreway. Return to Dornogal, face the Storyteller’s macabre tales in Talebound, and join Li Li Stormstout for a Lorewalk through the stories that shaped Azeroth.",
     "image": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/6q/6Q9UQ4KY8SEV1796162463361.png",
     "replaced": {
