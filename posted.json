@@ -1,1 +1,36 @@
-[]
+[
+  {
+    "type": "new",
+    "family": "diablo-immortal",
+    "key": "p:2162009",
+    "slug": "diablo-immortal-champions-bounty-bound-gem-fragment",
+    "seen": "2026-12-03T16:03:37Z",
+    "changes": {
+      "eu": {
+        "type": "new",
+        "key": "p:2162009",
+        "kind": "item",
+        "slug": "diablo-immortal-champions-bounty-bound-gem-fragment",
+        "title": "Champion's Bounty - Bound Gem Fragment",
+        "destination": "/family/diablo-immortal/items/2162009/champions-bounty-bound-gem-fragment",
+        "seen": "2026-12-03T16:03:37Z",
+        "price": null,
+        "commit": "7326f8b7f5a2c9275ddf0247be8fe9ce11450ac2"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:2162009",
+        "kind": "item",
+        "slug": "diablo-immortal-champions-bounty-bound-gem-fragment",
+        "title": "Champion's Bounty - Bound Gem Fragment",
+        "destination": "/family/diablo-immortal/items/2162009/champions-bounty-bound-gem-fragment",
+        "seen": "2026-12-03T16:03:37Z",
+        "price": null,
+        "commit": "9e92e0dff1afe1f85ea76ba6903d5a749046648e"
+      }
+    },
+    "at": "2026-12-03T16:04:13Z",
+    "digested": [],
+    "paired": true
+  }
+]
