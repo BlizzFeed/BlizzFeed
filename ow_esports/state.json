@@ -665,11 +665,11 @@
       "published": "2026-12-02T09:21:28Z",
       "kind": "stream",
       "premiere": false,
-      "duration": 0,
-      "live": "live",
+      "duration": 28158,
+      "live": "ended",
       "scheduled": "2026-12-03T16:00:00Z",
       "started": "2026-12-03T16:00:09Z",
-      "ended": null,
+      "ended": "2026-12-03T23:49:27Z",
       "thumbnail": "https://i.ytimg.com/vi/p3-esEeMNQg/maxresdefault.jpg?v=6b0fe318",
       "first_seen": "2026-12-02T09:23:39Z"
     }
