@@ -1639,8 +1639,9 @@
       "price": null,
       "expiresAtMs": null,
       "first_seen": "2026-11-26T16:06:32Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-03T16:13:33Z"
     },
     "p:2160007": {
       "key": "p:2160007",
