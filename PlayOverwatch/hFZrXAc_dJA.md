@@ -1,10 +1,14 @@
-# Hudson Hero Trailer Premieres Dec 3 | Overwatch
+# Shot in the Dark | Hudson Hero Trailer | Overwatch
 
-Tune in to Hudson’s Hero Trailer when it premieres Dec 3 at 9am PT.
+The Null Sector invasion may be behind us, but the harm it caused Omnics still lingers on.
 
-And join him on his next case when Season 6 starts Dec 8.
+Join Hudson as he reflects on the case of his missing partner, Rigby, in our newest Hero Trailer, ‘Shot in the Dark’.
 
-Overwatch is free to play on PC and console, now including Nintendo Switch™ 2!
+And after, fight alongside our newest Damage Hero when Hudson and Season 6: Chasing Shadows arrive on Dec 8.
+
+Overwatch is free to play on PC and console, now including Nintendo Switch™ 2"!
+
+Animation created in partnership with Illusionist Animation Studio.
 _
 Follow #Overwatch for the latest news:
 Instagram: https://www.instagram.com/playoverwatch
