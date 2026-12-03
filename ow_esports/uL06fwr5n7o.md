@@ -8,7 +8,7 @@ A full year of competition has led to this - the 2026 OWCS World Finals are LIVE
 👉Follow OWCS on all of our channels! https://linktr.ee/owcs 
 👉Read our World Finals Viewers Guide: https://esports.overwatch.com/en-us/news/owcs-2026-world-finals-viewers-guide
 👉View updated schedule and score details: https://esports.overwatch.com/en-us/s...
-👉Join the OWCS Discord: discord.gg/overwatchesports
+👉Join the OWCS Discord: https://discord.gg/overwatchesports
 👉Play in FACEIT's Daily and Weekly Tournaments to increase your FACEIT Elo, win FACEIT Points, and more! https://www.faceit.com/en/ow2/tournam... 
 👉Check the OWE website for news, schedule updates and more! https://esports.overwatch.com/en-us
 
