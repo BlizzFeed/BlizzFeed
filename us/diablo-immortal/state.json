@@ -1639,8 +1639,8 @@
       "price": null,
       "expiresAtMs": null,
       "first_seen": "2026-11-26T16:06:32Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "p:2160007": {
       "key": "p:2160007",
@@ -1936,6 +1936,31 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-02T16:08:41Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:2162009": {
+      "key": "p:2162009",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "diablo-immortal-champions-bounty-bound-gem-fragment",
+      "title": "Champion's Bounty - Bound Gem Fragment",
+      "description": "",
+      "categoryId": null,
+      "itemId": 2162009,
+      "productIds": [
+        2162009
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/diablo-immortal/items/2162009/champions-bounty-bound-gem-fragment",
+      "image": "//catalog.blzstatic.com//4e/ab1468a790c9366324c042966e3538de-DIA_DI_NA_Patch4.3.1_FreeBundle_1920x1080_enus_EE011.png",
+      "sections": [
+        "Free Gift"
+      ],
+      "badge": null,
+      "price": null,
+      "expiresAtMs": null,
+      "first_seen": "2026-12-03T16:03:37Z",
       "status": "listed",
       "misses": 0
     }
