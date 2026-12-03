@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "type": "badge",
+    "family": "world-of-warcraft",
+    "key": "blt5a753836a2ab2c9b",
+    "slug": "world-of-warcraft-hexed-witchwick-collection",
+    "seen": "2026-12-03T18:28:34Z",
+    "changes": {
+      "eu": {
+        "type": "badge",
+        "key": "blt5a753836a2ab2c9b",
+        "kind": "item",
+        "slug": "world-of-warcraft-hexed-witchwick-collection",
+        "title": "Hexed Witchwick Collection",
+        "destination": "/product/world-of-warcraft-hexed-witchwick-collection?p=2127751",
+        "seen": "2026-12-03T18:28:34Z",
+        "price": {
+          "fullAmount": "€50.00",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "EUR",
+          "raw": 50,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "from": "New",
+        "to": null,
+        "maybe_new": false,
+        "commit": "9762626fc099752f37033bec5f5e8c8599645b73"
+      },
+      "us": {
+        "type": "badge",
+        "key": "blt5a753836a2ab2c9b",
+        "kind": "item",
+        "slug": "world-of-warcraft-hexed-witchwick-collection",
+        "title": "Hexed Witchwick Collection",
+        "destination": "/product/world-of-warcraft-hexed-witchwick-collection?p=2127751",
+        "seen": "2026-12-03T18:28:34Z",
+        "price": {
+          "fullAmount": "$50.00",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "USD",
+          "raw": 50,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "from": "New",
+        "to": null,
+        "maybe_new": false,
+        "commit": "fb4e123c6286987823585d65a33568c7686765b3"
+      }
+    },
+    "at": "2026-12-03T18:29:12Z",
+    "digested": [],
+    "paired": true
+  }
+]
