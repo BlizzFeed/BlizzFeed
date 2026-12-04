@@ -33,14 +33,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-11-11T23:09:38Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "€59.99",
-          "discountAmount": null
-        },
-        "until": "2026-12-04T17:07:35.000Z"
-      }
+      "misses": 0
     },
     "bltb8de298c16fdd208": {
       "key": "bltb8de298c16fdd208",
