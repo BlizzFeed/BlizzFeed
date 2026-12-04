@@ -1684,6 +1684,66 @@
       "first_seen": "2026-12-04T21:32:34Z",
       "status": "listed",
       "misses": 0
+    },
+    "p:1453849": {
+      "key": "p:1453849",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "diablo-iv-fathers-sanctimony",
+      "title": "Father's Sanctimony",
+      "description": "Bundle (6 items) | Druid",
+      "categoryId": null,
+      "itemId": 1453849,
+      "productIds": [
+        1453828,
+        1453827,
+        1453829,
+        1453824,
+        1453826,
+        1453825
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/diablo-iv/items/1453849/fathers-sanctimony",
+      "image": "//catalog.blzstatic.com//fff/effb7db528483fb1e488bc49fa30fa94-Bundle_HArmor_dru_stor188_Splash.png",
+      "sections": [
+        "Father's Judgement"
+      ],
+      "badge": null,
+      "price": null,
+      "expiresAtMs": null,
+      "first_seen": "2026-12-04T21:37:27Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:1453852": {
+      "key": "p:1453852",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "diablo-iv-fathers-indignation",
+      "title": "Father's Indignation",
+      "description": "Bundle (6 items) | Sorcerer",
+      "categoryId": null,
+      "itemId": 1453852,
+      "productIds": [
+        1453845,
+        1453843,
+        1453846,
+        1453847,
+        1453842,
+        1453844
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/diablo-iv/items/1453852/fathers-indignation",
+      "image": "//catalog.blzstatic.com//f82/3daf7259d37ada5298f7a19196fd1b68-65400d1e671336a92be2c87467f33f4a.png",
+      "sections": [
+        "Father's Judgement"
+      ],
+      "badge": null,
+      "price": null,
+      "expiresAtMs": null,
+      "first_seen": "2026-12-04T21:37:27Z",
+      "status": "listed",
+      "misses": 0
     }
   },
   "suspect": false
