@@ -1,1 +1,369 @@
-[]
+[
+  {
+    "type": "price",
+    "family": "world-of-warcraft",
+    "key": "blt5c565694d77a7838",
+    "slug": "world-of-warcraft-transmog-lanathels-crimson-couture",
+    "seen": "2026-12-04T16:27:28Z",
+    "changes": {
+      "eu": {
+        "type": "price",
+        "key": "blt5c565694d77a7838",
+        "kind": "item",
+        "slug": "world-of-warcraft-transmog-lanathels-crimson-couture",
+        "title": "Lana'thel's Crimson Couture",
+        "destination": "/product/world-of-warcraft-transmog-lanathels-crimson-couture?p=1995058",
+        "seen": "2026-12-04T16:27:28Z",
+        "price": {
+          "fullAmount": null,
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": null,
+          "raw": 0,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "from": "€20.00",
+        "to": null,
+        "commit": "c1ad54fa4271478e39d3acde9601866dff421244"
+      }
+    },
+    "at": "2026-12-04T16:28:04Z",
+    "digested": [
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "price",
+    "family": "world-of-warcraft",
+    "key": "bltdb2cbc052e308628",
+    "slug": "world-of-warcraft-dreadlords-regalia-pack",
+    "seen": "2026-12-04T16:27:28Z",
+    "changes": {
+      "eu": {
+        "type": "price",
+        "key": "bltdb2cbc052e308628",
+        "kind": "item",
+        "slug": "world-of-warcraft-dreadlords-regalia-pack",
+        "title": "The Dreadlord's Regalia Pack",
+        "destination": "/product/world-of-warcraft-dreadlords-regalia-pack?p=1995053",
+        "seen": "2026-12-04T16:27:28Z",
+        "price": {
+          "fullAmount": null,
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": null,
+          "raw": 0,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "from": "€20.00",
+        "to": null,
+        "commit": "c1ad54fa4271478e39d3acde9601866dff421244"
+      }
+    },
+    "at": "2026-12-04T16:28:04Z",
+    "digested": [
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "price",
+    "family": "world-of-warcraft",
+    "key": "blt76278791b674c4a2",
+    "slug": "world-of-warcraft-midnight",
+    "seen": "2026-12-04T16:27:28Z",
+    "changes": {
+      "us": {
+        "type": "price",
+        "key": "blt76278791b674c4a2",
+        "kind": "item",
+        "slug": "world-of-warcraft-midnight",
+        "title": "World of Warcraft®: Midnight",
+        "destination": "/product/world-of-warcraft-midnight",
+        "seen": "2026-12-04T16:27:28Z",
+        "price": {
+          "fullAmount": null,
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": null,
+          "raw": 0,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "from": "$49.99",
+        "to": null,
+        "commit": "53326de1f7237c0615fba02b708c80bf125e96a4"
+      }
+    },
+    "at": "2026-12-04T16:28:04Z",
+    "digested": [
+      "[\"shop\",null]",
+      "[\"feed\",\"wow-news-us\"]"
+    ]
+  },
+  {
+    "type": "price",
+    "family": "world-of-warcraft",
+    "key": "bltbde78c135b69ac5e",
+    "slug": "world-of-warcraft-mount-hearthkeepers-wandering-caravan",
+    "seen": "2026-12-04T16:27:28Z",
+    "changes": {
+      "us": {
+        "type": "price",
+        "key": "bltbde78c135b69ac5e",
+        "kind": "item",
+        "slug": "world-of-warcraft-mount-hearthkeepers-wandering-caravan",
+        "title": "Hearthkeeper’s Wandering Caravan ",
+        "destination": "/product/world-of-warcraft-mount-hearthkeepers-wandering-caravan?p=2114623",
+        "seen": "2026-12-04T16:27:28Z",
+        "price": {
+          "fullAmount": null,
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": null,
+          "raw": 0,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "from": "$25.00",
+        "to": null,
+        "commit": "53326de1f7237c0615fba02b708c80bf125e96a4"
+      }
+    },
+    "at": "2026-12-04T16:28:04Z",
+    "digested": [
+      "[\"shop\",null]",
+      "[\"feed\",\"wow-news-us\"]"
+    ]
+  },
+  {
+    "type": "price",
+    "family": "world-of-warcraft",
+    "key": "blt3ca8ded256d517b6",
+    "slug": "world-of-warcraft-mount-timbered-sky-snake",
+    "seen": "2026-12-04T16:27:28Z",
+    "changes": {
+      "us": {
+        "type": "price",
+        "key": "blt3ca8ded256d517b6",
+        "kind": "item",
+        "slug": "world-of-warcraft-mount-timbered-sky-snake",
+        "title": "Timbered Sky Snake",
+        "destination": "/product/world-of-warcraft-mount-timbered-sky-snake?p=1876998",
+        "seen": "2026-12-04T16:27:28Z",
+        "price": {
+          "fullAmount": null,
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": null,
+          "raw": 0,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "from": "$25.00",
+        "to": null,
+        "commit": "53326de1f7237c0615fba02b708c80bf125e96a4"
+      }
+    },
+    "at": "2026-12-04T16:28:04Z",
+    "digested": [
+      "[\"shop\",null]",
+      "[\"feed\",\"wow-news-us\"]"
+    ]
+  },
+  {
+    "type": "price",
+    "family": "world-of-warcraft",
+    "key": "blt7b049b5aa693e5de",
+    "slug": "world-of-warcraft-mount-luminous-starseeker",
+    "seen": "2026-12-04T16:27:28Z",
+    "changes": {
+      "us": {
+        "type": "price",
+        "key": "blt7b049b5aa693e5de",
+        "kind": "item",
+        "slug": "world-of-warcraft-mount-luminous-starseeker",
+        "title": "Luminous Starseeker",
+        "destination": "/product/world-of-warcraft-mount-luminous-starseeker?p=25460",
+        "seen": "2026-12-04T16:27:28Z",
+        "price": {
+          "fullAmount": null,
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": null,
+          "raw": 0,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "from": "$25.00",
+        "to": null,
+        "commit": "53326de1f7237c0615fba02b708c80bf125e96a4"
+      }
+    },
+    "at": "2026-12-04T16:28:04Z",
+    "digested": [
+      "[\"shop\",null]",
+      "[\"feed\",\"wow-news-us\"]"
+    ]
+  },
+  {
+    "type": "price",
+    "family": "world-of-warcraft",
+    "key": "blt2dd259a3758c4013",
+    "slug": "world-of-warcraft-mount-sapphire-skyblazer",
+    "seen": "2026-12-04T16:27:28Z",
+    "changes": {
+      "us": {
+        "type": "price",
+        "key": "blt2dd259a3758c4013",
+        "kind": "item",
+        "slug": "world-of-warcraft-mount-sapphire-skyblazer",
+        "title": "Sapphire Skyblazer",
+        "destination": "/product/world-of-warcraft-mount-sapphire-skyblazer?p=250961",
+        "seen": "2026-12-04T16:27:28Z",
+        "price": {
+          "fullAmount": null,
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": null,
+          "raw": 0,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "from": "$25.00",
+        "to": null,
+        "commit": "53326de1f7237c0615fba02b708c80bf125e96a4"
+      }
+    },
+    "at": "2026-12-04T16:28:04Z",
+    "digested": [
+      "[\"shop\",null]",
+      "[\"feed\",\"wow-news-us\"]"
+    ]
+  },
+  {
+    "type": "price",
+    "family": "diablo-iii",
+    "key": "blt9b2b7302f2ddb036",
+    "slug": "diablo-iii-rise-of-the-necromancer",
+    "seen": "2026-12-04T16:27:28Z",
+    "changes": {
+      "eu": {
+        "type": "price",
+        "key": "blt9b2b7302f2ddb036",
+        "kind": "item",
+        "slug": "diablo-iii-rise-of-the-necromancer",
+        "title": "Diablo® III: Rise of the Necromancer",
+        "destination": "/product/diablo-iii-rise-of-the-necromancer?p=22764",
+        "seen": "2026-12-04T16:27:28Z",
+        "price": {
+          "fullAmount": null,
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": null,
+          "raw": 0,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "from": "€14.99",
+        "to": null,
+        "commit": "db668ad7123d02518c07587af70b735d2b72bc09"
+      }
+    },
+    "at": "2026-12-04T16:28:04Z",
+    "digested": []
+  },
+  {
+    "type": "price",
+    "family": "diablo-iii",
+    "key": "blt3b24a4738f0450ba",
+    "slug": "diablo-iii-ros",
+    "seen": "2026-12-04T16:27:28Z",
+    "changes": {
+      "us": {
+        "type": "price",
+        "key": "blt3b24a4738f0450ba",
+        "kind": "item",
+        "slug": "diablo-iii-ros",
+        "title": "Diablo® III Reaper of Souls™",
+        "destination": "/product/diablo-iii-ros",
+        "seen": "2026-12-04T16:27:28Z",
+        "price": {
+          "fullAmount": null,
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": null,
+          "raw": 0,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "from": "$19.99",
+        "to": null,
+        "commit": "601872e15b72aa7a34faaf2063156f97ab0b9af0"
+      }
+    },
+    "at": "2026-12-04T16:28:04Z",
+    "digested": []
+  },
+  {
+    "type": "gone",
+    "family": "hearthstone",
+    "key": "blt89701fcc8b2a1208",
+    "slug": "hearthstone-battlegrounds-season-pass",
+    "seen": "2026-12-04T16:27:28Z",
+    "changes": {
+      "eu": {
+        "type": "gone",
+        "key": "blt89701fcc8b2a1208",
+        "kind": "item",
+        "slug": "hearthstone-battlegrounds-season-pass",
+        "title": "Battlegrounds Season Pass +",
+        "destination": "/product/hearthstone-battlegrounds-season-pass",
+        "seen": "2026-12-04T16:27:28Z",
+        "price": {
+          "fullAmount": "€14.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "EUR",
+          "raw": 14.99,
+          "labelFormat": "From {0}",
+          "discountId": null
+        },
+        "commit": "148d2654f47862fd78784770871e07d0ceecdf37"
+      }
+    },
+    "at": "2026-12-04T16:28:04Z",
+    "digested": []
+  },
+  {
+    "type": "gone",
+    "family": "hearthstone",
+    "key": "p:2122674",
+    "slug": "hearthstone-diablo-lord-of-terror-bundle",
+    "seen": "2026-12-04T16:27:28Z",
+    "changes": {
+      "us": {
+        "type": "gone",
+        "key": "p:2122674",
+        "kind": "item",
+        "slug": "hearthstone-diablo-lord-of-terror-bundle",
+        "title": "Hearthstone®: Diamond Diablo®, Lord of Terror Bundle",
+        "destination": "/family/hearthstone/items/2122674/diablo-lord-of-terror-bundle",
+        "seen": "2026-12-04T16:27:28Z",
+        "price": {
+          "fullAmount": "$49.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "USD",
+          "raw": 49.99,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "2961c739002617ee363b29ba5252b0b80153673b"
+      }
+    },
+    "at": "2026-12-04T16:28:04Z",
+    "digested": []
+  }
+]
