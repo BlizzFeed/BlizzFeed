@@ -667,11 +667,11 @@
       ],
       "badge": null,
       "price": {
-        "fullAmount": null,
+        "fullAmount": "€15.00",
         "discountAmount": null,
         "discountPercentage": null,
-        "currency": null,
-        "raw": 0,
+        "currency": "EUR",
+        "raw": 15,
         "labelFormat": "",
         "discountId": null
       },
@@ -681,10 +681,10 @@
       "misses": 0,
       "settle": {
         "from": {
-          "fullAmount": "€15.00",
+          "fullAmount": null,
           "discountAmount": null
         },
-        "until": "2026-12-04T17:07:35.000Z"
+        "until": "2026-12-04T17:17:39.000Z"
       }
     },
     "blte3f81eae205cece3": {
