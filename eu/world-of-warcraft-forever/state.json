@@ -22,18 +22,25 @@
       ],
       "badge": "New",
       "price": {
-        "fullAmount": "€29.99",
+        "fullAmount": "€59.99",
         "discountAmount": null,
         "discountPercentage": null,
         "currency": "EUR",
-        "raw": 29.99,
+        "raw": 59.99,
         "labelFormat": "From {0}",
         "discountId": null
       },
       "expiresAtMs": null,
       "first_seen": "2026-11-11T23:09:38Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "from": {
+          "fullAmount": "€29.99",
+          "discountAmount": null
+        },
+        "until": "2026-12-04T17:02:43.000Z"
+      }
     },
     "bltb8de298c16fdd208": {
       "key": "bltb8de298c16fdd208",
@@ -67,7 +74,7 @@
         "discountAmount": null,
         "discountPercentage": 15.39,
         "currency": "EUR",
-        "raw": 65.94,
+        "raw": 131.88,
         "labelFormat": "From {0}",
         "discountId": null
       },
