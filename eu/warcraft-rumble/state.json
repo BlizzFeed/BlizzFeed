@@ -138,14 +138,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": null,
-          "discountAmount": null
-        },
-        "until": "2026-12-04T17:12:56.000Z"
-      }
+      "misses": 0
     },
     "blt236393c7dfd616ed": {
       "key": "blt236393c7dfd616ed",
@@ -178,14 +171,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": null,
-          "discountAmount": null
-        },
-        "until": "2026-12-04T17:12:56.000Z"
-      }
+      "misses": 0
     },
     "blta09df630b0615aaf": {
       "key": "blta09df630b0615aaf",
@@ -218,14 +204,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": null,
-          "discountAmount": null
-        },
-        "until": "2026-12-04T17:12:56.000Z"
-      }
+      "misses": 0
     },
     "blt1a25bc503c9f0301": {
       "key": "blt1a25bc503c9f0301",
@@ -258,14 +237,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": null,
-          "discountAmount": null
-        },
-        "until": "2026-12-04T17:12:56.000Z"
-      }
+      "misses": 0
     },
     "bltde4253a11d02e53b": {
       "key": "bltde4253a11d02e53b",
@@ -298,14 +270,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": null,
-          "discountAmount": null
-        },
-        "until": "2026-12-04T17:12:56.000Z"
-      }
+      "misses": 0
     },
     "blta6a7736ea2bea722": {
       "key": "blta6a7736ea2bea722",
@@ -338,14 +303,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": null,
-          "discountAmount": null
-        },
-        "until": "2026-12-04T17:12:56.000Z"
-      }
+      "misses": 0
     },
     "blta8464c6e8d080df8": {
       "key": "blta8464c6e8d080df8",
@@ -383,14 +341,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": null,
-          "discountAmount": null
-        },
-        "until": "2026-12-04T17:12:56.000Z"
-      }
+      "misses": 0
     }
   },
   "suspect": false
