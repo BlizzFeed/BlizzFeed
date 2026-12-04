@@ -248,8 +248,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "unlisted",
-      "misses": 3
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-04T16:27:28Z"
     },
     "blt050d03d03026402b": {
       "key": "blt050d03d03026402b",
