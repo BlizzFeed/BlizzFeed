@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "type": "banner",
+    "family": "world-of-warcraft-classic",
+    "key": "blt9824bee996a449de",
+    "slug": "world-of-warcraft-celebration-pass",
+    "seen": "2026-12-04T19:42:34Z",
+    "changes": {
+      "eu": {
+        "type": "banner",
+        "key": "blt9824bee996a449de",
+        "kind": "banner",
+        "slug": "world-of-warcraft-celebration-pass",
+        "title": "This offer won’t last forever. Get it by December 7!",
+        "destination": "/product/world-of-warcraft-celebration-pass",
+        "seen": "2026-12-04T19:42:34Z",
+        "button": "Buy Now",
+        "product": null,
+        "what": "changed",
+        "changed": [
+          "subHeadline"
+        ],
+        "from": {
+          "subHeadline": "Celebrate WoW: Forever with a special price on 365 days of WoW Game Time!"
+        },
+        "to": {
+          "subHeadline": "This offer won’t last forever. Get it by December 7!"
+        },
+        "commit": "5abaf752cae1a29cfd1e8da039b12ee339844865"
+      }
+    },
+    "at": "2026-12-04T19:43:12Z",
+    "digested": []
+  }
+]
