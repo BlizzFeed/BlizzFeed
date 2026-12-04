@@ -1654,6 +1654,36 @@
       "first_seen": "2026-12-04T20:02:39Z",
       "status": "listed",
       "misses": 0
+    },
+    "p:1453848": {
+      "key": "p:1453848",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "diablo-iv-fathers-vengeance",
+      "title": "Father's Vengeance",
+      "description": "Bundle (6 items) | Barbarian",
+      "categoryId": null,
+      "itemId": 1453848,
+      "productIds": [
+        1453819,
+        1453823,
+        1453818,
+        1453820,
+        1453821,
+        1453822
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/diablo-iv/items/1453848/fathers-vengeance",
+      "image": "//catalog.blzstatic.com//fb5/d0d894bfbe003f5c0355578b98503405-17a59585c29cd47c99868321e92d6e37.png",
+      "sections": [
+        "Father's Judgement"
+      ],
+      "badge": null,
+      "price": null,
+      "expiresAtMs": null,
+      "first_seen": "2026-12-04T21:32:34Z",
+      "status": "listed",
+      "misses": 0
     }
   },
   "suspect": false
