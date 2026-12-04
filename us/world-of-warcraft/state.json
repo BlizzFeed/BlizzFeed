@@ -3547,11 +3547,11 @@
       ],
       "badge": null,
       "price": {
-        "fullAmount": "$50.00",
+        "fullAmount": "$25.00",
         "discountAmount": null,
         "discountPercentage": null,
         "currency": "USD",
-        "raw": 50,
+        "raw": 25,
         "labelFormat": "From {0}",
         "discountId": null
       },
@@ -3561,10 +3561,10 @@
       "misses": 0,
       "settle": {
         "from": {
-          "fullAmount": "$25.00",
+          "fullAmount": "$50.00",
           "discountAmount": null
         },
-        "until": "2026-12-04T17:17:39.000Z"
+        "until": "2026-12-04T17:22:49.000Z"
       }
     },
     "blt77976f6c60f9b8b7": {
