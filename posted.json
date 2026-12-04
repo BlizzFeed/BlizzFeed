@@ -180,10 +180,22 @@
         "seen": "2026-12-04T21:42:49Z",
         "price": null,
         "commit": "df7226cac64e771bcbadb19d298c64b03df45f30"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:1708960",
+        "kind": "item",
+        "slug": "diablo-iv-fathers-blasphemy",
+        "title": "Father's Blasphemy",
+        "destination": "/family/diablo-iv/items/1708960/fathers-blasphemy",
+        "seen": "2026-12-04T21:47:32Z",
+        "price": null,
+        "commit": "1644d083e574cbbbaacffa597ece9e3ffde5f868"
       }
     },
     "at": "2026-12-04T21:43:25Z",
-    "digested": []
+    "digested": [],
+    "paired": true
   },
   {
     "type": "new",
@@ -205,6 +217,28 @@
       }
     },
     "at": "2026-12-04T21:43:25Z",
+    "digested": []
+  },
+  {
+    "type": "new",
+    "family": "diablo-iv",
+    "key": "p:1453850",
+    "slug": "diablo-iv-fathers-conceit",
+    "seen": "2026-12-04T21:47:32Z",
+    "changes": {
+      "us": {
+        "type": "new",
+        "key": "p:1453850",
+        "kind": "item",
+        "slug": "diablo-iv-fathers-conceit",
+        "title": "Father's Conceit",
+        "destination": "/family/diablo-iv/items/1453850/fathers-conceit",
+        "seen": "2026-12-04T21:47:32Z",
+        "price": null,
+        "commit": "1644d083e574cbbbaacffa597ece9e3ffde5f868"
+      }
+    },
+    "at": "2026-12-04T21:50:59Z",
     "digested": []
   }
 ]
