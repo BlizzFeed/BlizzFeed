@@ -214,10 +214,22 @@
         "seen": "2026-12-04T21:42:49Z",
         "price": null,
         "commit": "144f3c91f4f66333b7c42b370b8082f39fea8927"
+      },
+      "eu": {
+        "type": "new",
+        "key": "p:1453851",
+        "kind": "item",
+        "slug": "diablo-iv-fathers-acrimony",
+        "title": "Father's Acrimony",
+        "destination": "/family/diablo-iv/items/1453851/fathers-acrimony",
+        "seen": "2026-12-04T21:57:45Z",
+        "price": null,
+        "commit": "eeaee991893d118ca3f2957dcfae28ff16c5f27a"
       }
     },
     "at": "2026-12-04T21:43:25Z",
-    "digested": []
+    "digested": [],
+    "paired": true
   },
   {
     "type": "new",
@@ -236,9 +248,21 @@
         "seen": "2026-12-04T21:47:32Z",
         "price": null,
         "commit": "1644d083e574cbbbaacffa597ece9e3ffde5f868"
+      },
+      "eu": {
+        "type": "new",
+        "key": "p:1453850",
+        "kind": "item",
+        "slug": "diablo-iv-fathers-conceit",
+        "title": "Father's Conceit",
+        "destination": "/family/diablo-iv/items/1453850/fathers-conceit",
+        "seen": "2026-12-04T21:57:45Z",
+        "price": null,
+        "commit": "eeaee991893d118ca3f2957dcfae28ff16c5f27a"
       }
     },
     "at": "2026-12-04T21:50:59Z",
-    "digested": []
+    "digested": [],
+    "paired": true
   }
 ]
