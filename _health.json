@@ -1,35 +1,7 @@
 {
-  "eu/diablo-ii": {
-    "failures": 2,
-    "since": "2026-12-04T21:48:39Z"
-  },
-  "eu/diablo-iii": {
-    "failures": 2,
-    "since": "2026-12-04T21:49:00Z"
-  },
-  "eu/diablo-immortal": {
-    "failures": 2,
-    "since": "2026-12-04T21:49:42Z"
-  },
-  "eu/diablo-iv": {
-    "failures": 2,
-    "since": "2026-12-04T21:49:21Z"
-  },
   "eu/starcraft-ii": {
     "failures": 3,
     "since": "2026-10-14T19:02:45Z"
-  },
-  "eu/warcraft-rts": {
-    "failures": 2,
-    "since": "2026-12-04T21:48:17Z"
-  },
-  "eu/warcraft-rumble": {
-    "failures": 2,
-    "since": "2026-12-04T21:48:38Z"
-  },
-  "eu/world-of-warcraft-classic": {
-    "failures": 2,
-    "since": "2026-12-04T21:47:55Z"
   },
   "us/starcraft-ii": {
     "failures": 3,
