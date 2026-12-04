@@ -52,12 +52,24 @@
         "seen": "2026-12-04T21:32:34Z",
         "price": null,
         "commit": "17a288ec7e1ac6ba6de345cd917a6f101d828904"
+      },
+      "eu": {
+        "type": "new",
+        "key": "p:1453849",
+        "kind": "item",
+        "slug": "diablo-iv-fathers-sanctimony",
+        "title": "Father's Sanctimony",
+        "destination": "/family/diablo-iv/items/1453849/fathers-sanctimony",
+        "seen": "2026-12-04T21:37:27Z",
+        "price": null,
+        "commit": "3f272eafd04e667ceb580030ed0e6f3ee415ea5d"
       }
     },
     "at": "2026-12-04T21:33:11Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -76,11 +88,23 @@
         "seen": "2026-12-04T21:32:34Z",
         "price": null,
         "commit": "17a288ec7e1ac6ba6de345cd917a6f101d828904"
+      },
+      "eu": {
+        "type": "new",
+        "key": "p:1453852",
+        "kind": "item",
+        "slug": "diablo-iv-fathers-indignation",
+        "title": "Father's Indignation",
+        "destination": "/family/diablo-iv/items/1453852/fathers-indignation",
+        "seen": "2026-12-04T21:37:27Z",
+        "price": null,
+        "commit": "3f272eafd04e667ceb580030ed0e6f3ee415ea5d"
       }
     },
     "at": "2026-12-04T21:33:11Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   }
 ]
