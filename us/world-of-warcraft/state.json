@@ -3446,14 +3446,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "$50.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-04T17:22:49.000Z"
-      }
+      "misses": 0
     },
     "blt77976f6c60f9b8b7": {
       "key": "blt77976f6c60f9b8b7",
