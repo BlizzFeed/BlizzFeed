@@ -140,18 +140,25 @@
       ],
       "badge": null,
       "price": {
-        "fullAmount": "$19.99",
+        "fullAmount": null,
         "discountAmount": null,
         "discountPercentage": null,
-        "currency": "USD",
-        "raw": 19.99,
-        "labelFormat": "From {0}",
+        "currency": null,
+        "raw": 0,
+        "labelFormat": "",
         "discountId": null
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "from": {
+          "fullAmount": "$19.99",
+          "discountAmount": null
+        },
+        "until": "2026-12-04T16:57:28.000Z"
+      }
     },
     "blt9b2b7302f2ddb036": {
       "key": "blt9b2b7302f2ddb036",
