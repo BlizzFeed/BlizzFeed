@@ -1595,8 +1595,8 @@
       "price": null,
       "expiresAtMs": null,
       "first_seen": "2026-12-04T21:32:34Z",
-      "status": "missing",
-      "misses": 1
+      "status": "listed",
+      "misses": 0
     },
     "p:1453852": {
       "key": "p:1453852",
@@ -1625,6 +1625,36 @@
       "price": null,
       "expiresAtMs": null,
       "first_seen": "2026-12-04T21:32:34Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:1453851": {
+      "key": "p:1453851",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "diablo-iv-fathers-acrimony",
+      "title": "Father's Acrimony",
+      "description": "Bundle (6 items) | Rogue",
+      "categoryId": null,
+      "itemId": 1453851,
+      "productIds": [
+        1453839,
+        1453841,
+        1453836,
+        1453837,
+        1453838,
+        1453840
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/diablo-iv/items/1453851/fathers-acrimony",
+      "image": "//catalog.blzstatic.com//fa7/ef51c920194eaee9c517b534cd8279bc-Bundle_HArmor_rog_stor191_Splash.png",
+      "sections": [
+        "Father's Judgement"
+      ],
+      "badge": null,
+      "price": null,
+      "expiresAtMs": null,
+      "first_seen": "2026-12-04T21:42:49Z",
       "status": "listed",
       "misses": 0
     }
