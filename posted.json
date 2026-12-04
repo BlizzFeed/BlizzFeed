@@ -33,9 +33,9 @@
         "key": "blt9824bee996a449de",
         "kind": "banner",
         "slug": "world-of-warcraft-celebration-pass",
-        "title": "This offer won’t last forever. Get  it by  December 7!",
+        "title": "This offer won’t last forever. Get it by December 7!",
         "destination": "/product/world-of-warcraft-celebration-pass",
-        "seen": "2026-12-04T19:57:53Z",
+        "seen": "2026-12-04T20:07:28Z",
         "button": "Buy Now",
         "product": null,
         "what": "changed",
@@ -43,12 +43,12 @@
           "subHeadline"
         ],
         "from": {
-          "subHeadline": "This offer won’t last forever. Get it by December 7!"
-        },
-        "to": {
           "subHeadline": "This offer won’t last forever. Get  it by  December 7!"
         },
-        "commit": "1acb93cd8cbea911edcd6880ff6ceaad4c490df5"
+        "to": {
+          "subHeadline": "This offer won’t last forever. Get it by December 7!"
+        },
+        "commit": "efc20c9a7635ddd43f153395a230a88f970994e9"
       }
     },
     "at": "2026-12-04T19:43:12Z",
@@ -183,6 +183,33 @@
             "commit": "325a813810622a6ab2c383f51ca916dd086dddf4"
           }
         }
+      },
+      {
+        "seen": "2026-12-04T20:07:28Z",
+        "changes": {
+          "us": {
+            "type": "banner",
+            "key": "blt9824bee996a449de",
+            "kind": "banner",
+            "slug": "world-of-warcraft-celebration-pass",
+            "title": "This offer won’t last forever. Get it by December 7!",
+            "destination": "/product/world-of-warcraft-celebration-pass",
+            "seen": "2026-12-04T20:07:28Z",
+            "button": "Buy Now",
+            "product": null,
+            "what": "changed",
+            "changed": [
+              "subHeadline"
+            ],
+            "from": {
+              "subHeadline": "This offer won’t last forever. Get  it by  December 7!"
+            },
+            "to": {
+              "subHeadline": "This offer won’t last forever. Get it by December 7!"
+            },
+            "commit": "efc20c9a7635ddd43f153395a230a88f970994e9"
+          }
+        }
       }
     ],
     "paired": true
@@ -268,13 +295,33 @@
           "discountId": null
         },
         "commit": "3bcd243e5e23732ce2fa3a7b4095358962c52173"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:1968858",
+        "kind": "item",
+        "slug": "diablo-iv-mothers-protection-collection-pack",
+        "title": "Mother's Protection Collection Pack",
+        "destination": "/family/diablo-iv/items/1968858/mothers-protection-collection-pack",
+        "seen": "2026-12-04T20:07:28Z",
+        "price": {
+          "fullAmount": "17,500 Platinum",
+          "discountAmount": "5,700 Platinum",
+          "discountPercentage": 67,
+          "currency": "XFB",
+          "raw": 5700,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "90c8e1add7c8ef72f93a16166179282744e0a564"
       }
     },
     "at": "2026-12-04T20:03:19Z",
     "digested": [
       "[\"feed\",\"diablo-4-news\"]",
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -293,13 +340,25 @@
         "seen": "2026-12-04T20:02:39Z",
         "price": null,
         "commit": "3bcd243e5e23732ce2fa3a7b4095358962c52173"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:1156558",
+        "kind": "item",
+        "slug": "diablo-iv-mothers-warmth",
+        "title": "Mother's Warmth",
+        "destination": "/family/diablo-iv/items/1156558/mothers-warmth",
+        "seen": "2026-12-04T20:07:28Z",
+        "price": null,
+        "commit": "90c8e1add7c8ef72f93a16166179282744e0a564"
       }
     },
     "at": "2026-12-04T20:03:19Z",
     "digested": [
       "[\"feed\",\"diablo-4-news\"]",
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -318,13 +377,25 @@
         "seen": "2026-12-04T20:02:39Z",
         "price": null,
         "commit": "3bcd243e5e23732ce2fa3a7b4095358962c52173"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:1156560",
+        "kind": "item",
+        "slug": "diablo-iv-mothers-embrace",
+        "title": "Mother's Embrace",
+        "destination": "/family/diablo-iv/items/1156560/mothers-embrace",
+        "seen": "2026-12-04T20:07:28Z",
+        "price": null,
+        "commit": "90c8e1add7c8ef72f93a16166179282744e0a564"
       }
     },
     "at": "2026-12-04T20:03:19Z",
     "digested": [
       "[\"feed\",\"diablo-4-news\"]",
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -343,13 +414,25 @@
         "seen": "2026-12-04T20:02:39Z",
         "price": null,
         "commit": "3bcd243e5e23732ce2fa3a7b4095358962c52173"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:1156561",
+        "kind": "item",
+        "slug": "diablo-iv-mothers-kiss",
+        "title": "Mother's Kiss",
+        "destination": "/family/diablo-iv/items/1156561/mothers-kiss",
+        "seen": "2026-12-04T20:07:28Z",
+        "price": null,
+        "commit": "90c8e1add7c8ef72f93a16166179282744e0a564"
       }
     },
     "at": "2026-12-04T20:03:19Z",
     "digested": [
       "[\"feed\",\"diablo-4-news\"]",
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -368,13 +451,25 @@
         "seen": "2026-12-04T20:02:39Z",
         "price": null,
         "commit": "3bcd243e5e23732ce2fa3a7b4095358962c52173"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:1156562",
+        "kind": "item",
+        "slug": "diablo-iv-mothers-whisper",
+        "title": "Mother's Whisper",
+        "destination": "/family/diablo-iv/items/1156562/mothers-whisper",
+        "seen": "2026-12-04T20:07:28Z",
+        "price": null,
+        "commit": "90c8e1add7c8ef72f93a16166179282744e0a564"
       }
     },
     "at": "2026-12-04T20:03:19Z",
     "digested": [
       "[\"feed\",\"diablo-4-news\"]",
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -393,13 +488,25 @@
         "seen": "2026-12-04T20:02:39Z",
         "price": null,
         "commit": "3bcd243e5e23732ce2fa3a7b4095358962c52173"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:1156563",
+        "kind": "item",
+        "slug": "diablo-iv-mothers-mercy",
+        "title": "Mother's Mercy",
+        "destination": "/family/diablo-iv/items/1156563/mothers-mercy",
+        "seen": "2026-12-04T20:07:28Z",
+        "price": null,
+        "commit": "90c8e1add7c8ef72f93a16166179282744e0a564"
       }
     },
     "at": "2026-12-04T20:03:19Z",
     "digested": [
       "[\"feed\",\"diablo-4-news\"]",
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -418,13 +525,25 @@
         "seen": "2026-12-04T20:02:39Z",
         "price": null,
         "commit": "3bcd243e5e23732ce2fa3a7b4095358962c52173"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:1849917",
+        "kind": "item",
+        "slug": "diablo-iv-mothers-memory",
+        "title": "Mother's Memory",
+        "destination": "/family/diablo-iv/items/1849917/mothers-memory",
+        "seen": "2026-12-04T20:07:28Z",
+        "price": null,
+        "commit": "90c8e1add7c8ef72f93a16166179282744e0a564"
       }
     },
     "at": "2026-12-04T20:03:19Z",
     "digested": [
       "[\"feed\",\"diablo-4-news\"]",
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -443,13 +562,25 @@
         "seen": "2026-12-04T20:02:39Z",
         "price": null,
         "commit": "3bcd243e5e23732ce2fa3a7b4095358962c52173"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:1914621",
+        "kind": "item",
+        "slug": "diablo-iv-lily",
+        "title": "Lily",
+        "destination": "/family/diablo-iv/items/1914621/lily",
+        "seen": "2026-12-04T20:07:28Z",
+        "price": null,
+        "commit": "90c8e1add7c8ef72f93a16166179282744e0a564"
       }
     },
     "at": "2026-12-04T20:03:19Z",
     "digested": [
       "[\"feed\",\"diablo-4-news\"]",
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -468,13 +599,25 @@
         "seen": "2026-12-04T20:02:39Z",
         "price": null,
         "commit": "3bcd243e5e23732ce2fa3a7b4095358962c52173"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:1453904",
+        "kind": "item",
+        "slug": "diablo-iv-in-mothers-name",
+        "title": "In Mother's Name",
+        "destination": "/family/diablo-iv/items/1453904/in-mothers-name",
+        "seen": "2026-12-04T20:07:28Z",
+        "price": null,
+        "commit": "90c8e1add7c8ef72f93a16166179282744e0a564"
       }
     },
     "at": "2026-12-04T20:03:19Z",
     "digested": [
       "[\"feed\",\"diablo-4-news\"]",
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -501,13 +644,33 @@
           "discountId": null
         },
         "commit": "3bcd243e5e23732ce2fa3a7b4095358962c52173"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:1968754",
+        "kind": "item",
+        "slug": "diablo-iv-fathers-judgement-collection-pack",
+        "title": "Father's Judgement Collection Pack",
+        "destination": "/family/diablo-iv/items/1968754/fathers-judgement-collection-pack",
+        "seen": "2026-12-04T20:07:28Z",
+        "price": {
+          "fullAmount": "14,600 Platinum",
+          "discountAmount": "5,700 Platinum",
+          "discountPercentage": 60,
+          "currency": "XFB",
+          "raw": 5700,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "90c8e1add7c8ef72f93a16166179282744e0a564"
       }
     },
     "at": "2026-12-04T20:03:19Z",
     "digested": [
       "[\"feed\",\"diablo-4-news\"]",
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -534,13 +697,33 @@
           "discountId": null
         },
         "commit": "3bcd243e5e23732ce2fa3a7b4095358962c52173"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:2141018",
+        "kind": "item",
+        "slug": "diablo-iv-silver-city-collection-pack",
+        "title": "Silver City Collection Pack",
+        "destination": "/family/diablo-iv/items/2141018/silver-city-collection-pack",
+        "seen": "2026-12-04T20:07:28Z",
+        "price": {
+          "fullAmount": "19,600 Platinum",
+          "discountAmount": "5,700 Platinum",
+          "discountPercentage": 70,
+          "currency": "XFB",
+          "raw": 5700,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "90c8e1add7c8ef72f93a16166179282744e0a564"
       }
     },
     "at": "2026-12-04T20:03:19Z",
     "digested": [
       "[\"feed\",\"diablo-4-news\"]",
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -559,13 +742,25 @@
         "seen": "2026-12-04T20:02:39Z",
         "price": null,
         "commit": "3bcd243e5e23732ce2fa3a7b4095358962c52173"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:1871327",
+        "kind": "item",
+        "slug": "diablo-iv-acolyte-of-imperius",
+        "title": "Acolyte of Imperius",
+        "destination": "/family/diablo-iv/items/1871327/acolyte-of-imperius",
+        "seen": "2026-12-04T20:07:28Z",
+        "price": null,
+        "commit": "90c8e1add7c8ef72f93a16166179282744e0a564"
       }
     },
     "at": "2026-12-04T20:03:19Z",
     "digested": [
       "[\"feed\",\"diablo-4-news\"]",
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -584,13 +779,25 @@
         "seen": "2026-12-04T20:02:39Z",
         "price": null,
         "commit": "3bcd243e5e23732ce2fa3a7b4095358962c52173"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:1871307",
+        "kind": "item",
+        "slug": "diablo-iv-acolyte-of-itherael",
+        "title": "Acolyte of Itherael",
+        "destination": "/family/diablo-iv/items/1871307/acolyte-of-itherael",
+        "seen": "2026-12-04T20:07:28Z",
+        "price": null,
+        "commit": "90c8e1add7c8ef72f93a16166179282744e0a564"
       }
     },
     "at": "2026-12-04T20:03:19Z",
     "digested": [
       "[\"feed\",\"diablo-4-news\"]",
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -609,13 +816,25 @@
         "seen": "2026-12-04T20:02:39Z",
         "price": null,
         "commit": "3bcd243e5e23732ce2fa3a7b4095358962c52173"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:1871310",
+        "kind": "item",
+        "slug": "diablo-iv-acolyte-of-malthael",
+        "title": "Acolyte of Malthael",
+        "destination": "/family/diablo-iv/items/1871310/acolyte-of-malthael",
+        "seen": "2026-12-04T20:07:28Z",
+        "price": null,
+        "commit": "90c8e1add7c8ef72f93a16166179282744e0a564"
       }
     },
     "at": "2026-12-04T20:03:19Z",
     "digested": [
       "[\"feed\",\"diablo-4-news\"]",
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -634,13 +853,25 @@
         "seen": "2026-12-04T20:02:39Z",
         "price": null,
         "commit": "3bcd243e5e23732ce2fa3a7b4095358962c52173"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:1871331",
+        "kind": "item",
+        "slug": "diablo-iv-acolyte-of-tyrael",
+        "title": "Acolyte of Tyrael",
+        "destination": "/family/diablo-iv/items/1871331/acolyte-of-tyrael",
+        "seen": "2026-12-04T20:07:28Z",
+        "price": null,
+        "commit": "90c8e1add7c8ef72f93a16166179282744e0a564"
       }
     },
     "at": "2026-12-04T20:03:19Z",
     "digested": [
       "[\"feed\",\"diablo-4-news\"]",
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -659,13 +890,25 @@
         "seen": "2026-12-04T20:02:39Z",
         "price": null,
         "commit": "3bcd243e5e23732ce2fa3a7b4095358962c52173"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:1871315",
+        "kind": "item",
+        "slug": "diablo-iv-acolyte-of-auriel",
+        "title": "Acolyte of Auriel",
+        "destination": "/family/diablo-iv/items/1871315/acolyte-of-auriel",
+        "seen": "2026-12-04T20:07:28Z",
+        "price": null,
+        "commit": "90c8e1add7c8ef72f93a16166179282744e0a564"
       }
     },
     "at": "2026-12-04T20:03:19Z",
     "digested": [
       "[\"feed\",\"diablo-4-news\"]",
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -684,13 +927,25 @@
         "seen": "2026-12-04T20:02:39Z",
         "price": null,
         "commit": "3bcd243e5e23732ce2fa3a7b4095358962c52173"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:1871335",
+        "kind": "item",
+        "slug": "diablo-iv-acolyte-of-inarius",
+        "title": "Acolyte of Inarius",
+        "destination": "/family/diablo-iv/items/1871335/acolyte-of-inarius",
+        "seen": "2026-12-04T20:07:28Z",
+        "price": null,
+        "commit": "90c8e1add7c8ef72f93a16166179282744e0a564"
       }
     },
     "at": "2026-12-04T20:03:19Z",
     "digested": [
       "[\"feed\",\"diablo-4-news\"]",
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -709,12 +964,24 @@
         "seen": "2026-12-04T20:02:39Z",
         "price": null,
         "commit": "3bcd243e5e23732ce2fa3a7b4095358962c52173"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:1871337",
+        "kind": "item",
+        "slug": "diablo-iv-pride-of-the-acolytes",
+        "title": "Pride of the Acolytes",
+        "destination": "/family/diablo-iv/items/1871337/pride-of-the-acolytes",
+        "seen": "2026-12-04T20:07:28Z",
+        "price": null,
+        "commit": "90c8e1add7c8ef72f93a16166179282744e0a564"
       }
     },
     "at": "2026-12-04T20:03:19Z",
     "digested": [
       "[\"feed\",\"diablo-4-news\"]",
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   }
 ]
