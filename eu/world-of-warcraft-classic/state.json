@@ -1364,18 +1364,25 @@
       ],
       "badge": null,
       "price": {
-        "fullAmount": "€30.00",
+        "fullAmount": "€60.00",
         "discountAmount": null,
         "discountPercentage": null,
         "currency": "EUR",
-        "raw": 30,
+        "raw": 60,
         "labelFormat": "From {0}",
         "discountId": null
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "from": {
+          "fullAmount": "€30.00",
+          "discountAmount": null
+        },
+        "until": "2026-12-04T17:02:43.000Z"
+      }
     },
     "blta657928f34861156": {
       "key": "blta657928f34861156",
