@@ -1771,6 +1771,66 @@
       "first_seen": "2026-12-04T21:42:49Z",
       "status": "listed",
       "misses": 0
+    },
+    "p:1453850": {
+      "key": "p:1453850",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "diablo-iv-fathers-conceit",
+      "title": "Father's Conceit",
+      "description": "Bundle (6 items) | Necromancer",
+      "categoryId": null,
+      "itemId": 1453850,
+      "productIds": [
+        1453832,
+        1453835,
+        1453834,
+        1453831,
+        1453830,
+        1453833
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/diablo-iv/items/1453850/fathers-conceit",
+      "image": "//catalog.blzstatic.com//6b/38cb91ebffdafb2616c73c9d26366e56-Bundle_ArmorVar_nec_stor188_Splash.png",
+      "sections": [
+        "Father's Judgement"
+      ],
+      "badge": null,
+      "price": null,
+      "expiresAtMs": null,
+      "first_seen": "2026-12-04T21:57:45Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:1453851": {
+      "key": "p:1453851",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "diablo-iv-fathers-acrimony",
+      "title": "Father's Acrimony",
+      "description": "Bundle (6 items) | Rogue",
+      "categoryId": null,
+      "itemId": 1453851,
+      "productIds": [
+        1453839,
+        1453841,
+        1453836,
+        1453837,
+        1453838,
+        1453840
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/diablo-iv/items/1453851/fathers-acrimony",
+      "image": "//catalog.blzstatic.com//fa7/ef51c920194eaee9c517b534cd8279bc-Bundle_HArmor_rog_stor191_Splash.png",
+      "sections": [
+        "Father's Judgement"
+      ],
+      "badge": null,
+      "price": null,
+      "expiresAtMs": null,
+      "first_seen": "2026-12-04T21:57:45Z",
+      "status": "listed",
+      "misses": 0
     }
   },
   "suspect": false
