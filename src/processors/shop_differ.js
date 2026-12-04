@@ -11,6 +11,7 @@ const GREY_COPIES = 2;
 const CHECK_COPIES = 3;
 const SETTLE_MS = 30 * 60 * 1000; // a change undoing one posted within this long is checked against extra copies
 const LEAVE_SWEEPS = 3; // sweeps in a row an item reads "no sale" before it leaves a running campaign alone
+const BLANK_GRACE_MS = 30 * 60 * 1000; // a priced item shown without a price is a glitch unless it stays that way this long
 const CLOSED_GRACE_MS = 30 * 60 * 1000; // stale copies of an ended sale last about 15 minutes; after this the same ID is a new sale
 export const META_FILE = 'meta.json';
 const DETAIL_FIELDS = ['title', 'description', 'image', 'sections'];
@@ -278,16 +279,43 @@ async function settle(old, items, fetched, now, pool) {
 	return [campaigns, judged];
 }
 
+/** The fetched items, with a price that went blank put back to the saved one. Blizzard sometimes serves a price-less page for minutes; only a blank that lasts BLANK_GRACE_MS is believed. */
+function holdBlanks(items, fetched, now) {
+	const held = { ...fetched };
+	for (const [key, item] of Object.entries(fetched)) {
+		const prev = items[key];
+		if (!regular(item) || prev?.status !== 'listed') {
+			continue;
+		}
+		const settle = { ...prev.settle };
+		if (prev.price?.fullAmount && !item.price?.fullAmount) {
+			settle.blank_since ??= now;
+			if (Date.parse(now) - Date.parse(settle.blank_since) < BLANK_GRACE_MS) {
+				held[key] = { ...item, price: prev.price };
+			}
+		} else {
+			delete settle.blank_since;
+		}
+		if (Object.keys(settle).length) {
+			prev.settle = settle;
+		} else {
+			delete prev.settle;
+		}
+	}
+	return held;
+}
+
 /** [new state, changes]. old is null on a family's first run, which reports nothing.
  * confirm(item) resolves to true when the item's own page still shows a price.
  * copies(n) resolves to n more parsed copies of the family page, and rejects when it can't. */
-export async function sweep(old, fetched, now, missesNeeded, confirm, copies) {
+export async function sweep(old, fetchedRaw, now, missesNeeded, confirm, copies) {
 	if (old === null) {
-		const items = Object.fromEntries(Object.entries(fetched).map(([key, i]) => [key, { ...i, first_seen: now, status: 'listed', misses: 0 }]));
+		const items = Object.fromEntries(Object.entries(fetchedRaw).map(([key, i]) => [key, { ...i, first_seen: now, status: 'listed', misses: 0 }]));
 		return [{ items, suspect: false }, []];
 	}
 	const items = Object.fromEntries(Object.entries(old.items).map(([key, i]) => [key, { ...i }]));
 	const listed = Object.keys(items).filter((key) => items[key].status === 'listed');
+	const fetched = holdBlanks(items, fetchedRaw, now);
 	const vanished = listed.filter((key) => !(key in fetched));
 	if (vanished.length > SUSPECT_DROP * listed.length && !old.suspect) {
 		return [{ ...old, suspect: true }, []]; // believed if the next fetch agrees

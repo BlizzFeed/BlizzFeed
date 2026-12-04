@@ -328,3 +328,18 @@ test('a change undoing one posted in the last 30 minutes posts only when every e
 	[, changes] = await run(state, plain, LATER); // a day on, it is a first change again
 	assert.deepEqual(types(changes), ['sale_end']);
 });
+
+test('a price going blank is held as a glitch, and only believed once it lasts half an hour', async () => {
+	let state = await baseline(item('a'));
+	const blank = page(item('a', { price: { fullAmount: null, discountAmount: null } }), ...STABLE);
+	let changes;
+	[state, changes] = await run(state, blank, T1);
+	assert.deepEqual(changes, []);
+	assert.equal(state.items.a.price.fullAmount, '9.99');
+	[state, changes] = await run(state, page(item('a'), ...STABLE), SOON); // back to normal: nothing to report, and the clock resets
+	assert.deepEqual(changes, []);
+	assert.equal(state.items.a.settle, undefined);
+	[state] = await run(state, blank, SOON);
+	[, changes] = await run(state, blank, LATER);
+	assert.deepEqual(types(changes), ['price']);
+});
