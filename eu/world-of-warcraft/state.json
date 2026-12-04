@@ -3376,14 +3376,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "€50.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-04T17:17:39.000Z"
-      }
+      "misses": 0
     },
     "blt01ffc87a96c04fb1": {
       "key": "blt01ffc87a96c04fb1",
