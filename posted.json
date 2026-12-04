@@ -33,9 +33,9 @@
         "key": "blt9824bee996a449de",
         "kind": "banner",
         "slug": "world-of-warcraft-celebration-pass",
-        "title": "This offer won’t last forever. Get it by December 7!",
+        "title": "This offer won’t last forever. Get  it by  December 7!",
         "destination": "/product/world-of-warcraft-celebration-pass",
-        "seen": "2026-12-04T19:52:43Z",
+        "seen": "2026-12-04T19:57:53Z",
         "button": "Buy Now",
         "product": null,
         "what": "changed",
@@ -43,12 +43,12 @@
           "subHeadline"
         ],
         "from": {
-          "subHeadline": "Celebrate WoW: Forever with a special price on 365 days of WoW Game Time!"
-        },
-        "to": {
           "subHeadline": "This offer won’t last forever. Get it by December 7!"
         },
-        "commit": "7d2b3f88d231f789766a17265858895bb0a664a6"
+        "to": {
+          "subHeadline": "This offer won’t last forever. Get  it by  December 7!"
+        },
+        "commit": "1acb93cd8cbea911edcd6880ff6ceaad4c490df5"
       }
     },
     "at": "2026-12-04T19:43:12Z",
@@ -129,8 +129,91 @@
             "commit": "7d2b3f88d231f789766a17265858895bb0a664a6"
           }
         }
+      },
+      {
+        "seen": "2026-12-04T19:57:53Z",
+        "changes": {
+          "us": {
+            "type": "banner",
+            "key": "blt9824bee996a449de",
+            "kind": "banner",
+            "slug": "world-of-warcraft-celebration-pass",
+            "title": "This offer won’t last forever. Get  it by  December 7!",
+            "destination": "/product/world-of-warcraft-celebration-pass",
+            "seen": "2026-12-04T19:57:53Z",
+            "button": "Buy Now",
+            "product": null,
+            "what": "changed",
+            "changed": [
+              "subHeadline"
+            ],
+            "from": {
+              "subHeadline": "This offer won’t last forever. Get it by December 7!"
+            },
+            "to": {
+              "subHeadline": "This offer won’t last forever. Get  it by  December 7!"
+            },
+            "commit": "1acb93cd8cbea911edcd6880ff6ceaad4c490df5"
+          }
+        }
       }
     ],
+    "paired": true
+  },
+  {
+    "type": "banner",
+    "family": "world-of-warcraft-forever",
+    "key": "blt9824bee996a449de",
+    "slug": "world-of-warcraft-celebration-pass",
+    "seen": "2026-12-04T19:57:53Z",
+    "changes": {
+      "eu": {
+        "type": "banner",
+        "key": "blt9824bee996a449de",
+        "kind": "banner",
+        "slug": "world-of-warcraft-celebration-pass",
+        "title": "This offer won’t last forever. Get it by December 7!",
+        "destination": "/product/world-of-warcraft-celebration-pass",
+        "seen": "2026-12-04T19:57:53Z",
+        "button": "Buy Now",
+        "product": null,
+        "what": "changed",
+        "changed": [
+          "subHeadline"
+        ],
+        "from": {
+          "subHeadline": "This offer won’t last forever. Get  it by  December 7!"
+        },
+        "to": {
+          "subHeadline": "This offer won’t last forever. Get it by December 7!"
+        },
+        "commit": "da6267b9cce4ff6452ae686a708ab8a96cfeb82a"
+      },
+      "us": {
+        "type": "banner",
+        "key": "blt9824bee996a449de",
+        "kind": "banner",
+        "slug": "world-of-warcraft-celebration-pass",
+        "title": "This offer won’t last forever. Get it by December 7!",
+        "destination": "/product/world-of-warcraft-celebration-pass",
+        "seen": "2026-12-04T19:57:53Z",
+        "button": "Buy Now",
+        "product": null,
+        "what": "changed",
+        "changed": [
+          "subHeadline"
+        ],
+        "from": {
+          "subHeadline": "This offer won’t last forever. Get  it by  December 7!"
+        },
+        "to": {
+          "subHeadline": "This offer won’t last forever. Get it by December 7!"
+        },
+        "commit": "5020cfa0e1155c03fefccd4b81483951ad039404"
+      }
+    },
+    "at": "2026-12-04T19:58:28Z",
+    "digested": [],
     "paired": true
   }
 ]
