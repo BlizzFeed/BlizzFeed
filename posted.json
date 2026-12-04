@@ -13,25 +13,80 @@
         "slug": "world-of-warcraft-transmog-lanathels-crimson-couture",
         "title": "Lana'thel's Crimson Couture",
         "destination": "/product/world-of-warcraft-transmog-lanathels-crimson-couture?p=1995058",
-        "seen": "2026-12-04T16:27:28Z",
+        "seen": "2026-12-04T16:37:35Z",
         "price": {
-          "fullAmount": null,
+          "fullAmount": "€20.00",
           "discountAmount": null,
           "discountPercentage": null,
-          "currency": null,
-          "raw": 0,
+          "currency": "EUR",
+          "raw": 20,
           "labelFormat": "",
           "discountId": null
         },
-        "from": "€20.00",
-        "to": null,
-        "commit": "c1ad54fa4271478e39d3acde9601866dff421244"
+        "from": null,
+        "to": "€20.00",
+        "commit": "4ae4a673d1d337c6da6d7d738f9b7de18466ceb0"
       }
     },
     "at": "2026-12-04T16:28:04Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "lines": [
+      {
+        "seen": "2026-12-04T16:27:28Z",
+        "changes": {
+          "eu": {
+            "type": "price",
+            "key": "blt5c565694d77a7838",
+            "kind": "item",
+            "slug": "world-of-warcraft-transmog-lanathels-crimson-couture",
+            "title": "Lana'thel's Crimson Couture",
+            "destination": "/product/world-of-warcraft-transmog-lanathels-crimson-couture?p=1995058",
+            "seen": "2026-12-04T16:27:28Z",
+            "price": {
+              "fullAmount": null,
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": null,
+              "raw": 0,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": "€20.00",
+            "to": null,
+            "commit": "c1ad54fa4271478e39d3acde9601866dff421244"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-04T16:37:35Z",
+        "changes": {
+          "eu": {
+            "type": "price",
+            "key": "blt5c565694d77a7838",
+            "kind": "item",
+            "slug": "world-of-warcraft-transmog-lanathels-crimson-couture",
+            "title": "Lana'thel's Crimson Couture",
+            "destination": "/product/world-of-warcraft-transmog-lanathels-crimson-couture?p=1995058",
+            "seen": "2026-12-04T16:37:35Z",
+            "price": {
+              "fullAmount": "€20.00",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "EUR",
+              "raw": 20,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": null,
+            "to": "€20.00",
+            "commit": "4ae4a673d1d337c6da6d7d738f9b7de18466ceb0"
+          }
+        }
+      }
+    ],
+    "paired": true
   },
   {
     "type": "price",
@@ -47,25 +102,80 @@
         "slug": "world-of-warcraft-dreadlords-regalia-pack",
         "title": "The Dreadlord's Regalia Pack",
         "destination": "/product/world-of-warcraft-dreadlords-regalia-pack?p=1995053",
-        "seen": "2026-12-04T16:27:28Z",
+        "seen": "2026-12-04T16:37:35Z",
         "price": {
-          "fullAmount": null,
+          "fullAmount": "€20.00",
           "discountAmount": null,
           "discountPercentage": null,
-          "currency": null,
-          "raw": 0,
+          "currency": "EUR",
+          "raw": 20,
           "labelFormat": "",
           "discountId": null
         },
-        "from": "€20.00",
-        "to": null,
-        "commit": "c1ad54fa4271478e39d3acde9601866dff421244"
+        "from": null,
+        "to": "€20.00",
+        "commit": "4ae4a673d1d337c6da6d7d738f9b7de18466ceb0"
       }
     },
     "at": "2026-12-04T16:28:04Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "lines": [
+      {
+        "seen": "2026-12-04T16:27:28Z",
+        "changes": {
+          "eu": {
+            "type": "price",
+            "key": "bltdb2cbc052e308628",
+            "kind": "item",
+            "slug": "world-of-warcraft-dreadlords-regalia-pack",
+            "title": "The Dreadlord's Regalia Pack",
+            "destination": "/product/world-of-warcraft-dreadlords-regalia-pack?p=1995053",
+            "seen": "2026-12-04T16:27:28Z",
+            "price": {
+              "fullAmount": null,
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": null,
+              "raw": 0,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": "€20.00",
+            "to": null,
+            "commit": "c1ad54fa4271478e39d3acde9601866dff421244"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-04T16:37:35Z",
+        "changes": {
+          "eu": {
+            "type": "price",
+            "key": "bltdb2cbc052e308628",
+            "kind": "item",
+            "slug": "world-of-warcraft-dreadlords-regalia-pack",
+            "title": "The Dreadlord's Regalia Pack",
+            "destination": "/product/world-of-warcraft-dreadlords-regalia-pack?p=1995053",
+            "seen": "2026-12-04T16:37:35Z",
+            "price": {
+              "fullAmount": "€20.00",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "EUR",
+              "raw": 20,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": null,
+            "to": "€20.00",
+            "commit": "4ae4a673d1d337c6da6d7d738f9b7de18466ceb0"
+          }
+        }
+      }
+    ],
+    "paired": true
   },
   {
     "type": "price",
@@ -618,23 +728,78 @@
         "slug": "diablo-iii-ros",
         "title": "Diablo® III Reaper of Souls™",
         "destination": "/product/diablo-iii-ros",
-        "seen": "2026-12-04T16:27:28Z",
+        "seen": "2026-12-04T16:37:35Z",
         "price": {
-          "fullAmount": null,
+          "fullAmount": "$19.99",
           "discountAmount": null,
           "discountPercentage": null,
-          "currency": null,
-          "raw": 0,
-          "labelFormat": "",
+          "currency": "USD",
+          "raw": 19.99,
+          "labelFormat": "From {0}",
           "discountId": null
         },
-        "from": "$19.99",
-        "to": null,
-        "commit": "601872e15b72aa7a34faaf2063156f97ab0b9af0"
+        "from": null,
+        "to": "$19.99",
+        "commit": "230a01edf2f4f30eab0fc9cf888b22d9b7a33c97"
       }
     },
     "at": "2026-12-04T16:28:04Z",
-    "digested": []
+    "digested": [],
+    "lines": [
+      {
+        "seen": "2026-12-04T16:27:28Z",
+        "changes": {
+          "us": {
+            "type": "price",
+            "key": "blt3b24a4738f0450ba",
+            "kind": "item",
+            "slug": "diablo-iii-ros",
+            "title": "Diablo® III Reaper of Souls™",
+            "destination": "/product/diablo-iii-ros",
+            "seen": "2026-12-04T16:27:28Z",
+            "price": {
+              "fullAmount": null,
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": null,
+              "raw": 0,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": "$19.99",
+            "to": null,
+            "commit": "601872e15b72aa7a34faaf2063156f97ab0b9af0"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-04T16:37:35Z",
+        "changes": {
+          "us": {
+            "type": "price",
+            "key": "blt3b24a4738f0450ba",
+            "kind": "item",
+            "slug": "diablo-iii-ros",
+            "title": "Diablo® III Reaper of Souls™",
+            "destination": "/product/diablo-iii-ros",
+            "seen": "2026-12-04T16:37:35Z",
+            "price": {
+              "fullAmount": "$19.99",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "USD",
+              "raw": 19.99,
+              "labelFormat": "From {0}",
+              "discountId": null
+            },
+            "from": null,
+            "to": "$19.99",
+            "commit": "230a01edf2f4f30eab0fc9cf888b22d9b7a33c97"
+          }
+        }
+      }
+    ],
+    "paired": true
   },
   {
     "type": "gone",
@@ -710,25 +875,80 @@
         "slug": "wow-classic-service-faction-change-progression",
         "title": "Classic Faction Change",
         "destination": "/product/wow-classic-service-faction-change-progression",
-        "seen": "2026-12-04T16:32:43Z",
+        "seen": "2026-12-04T16:37:35Z",
         "price": {
-          "fullAmount": "€60.00",
+          "fullAmount": "€30.00",
           "discountAmount": null,
           "discountPercentage": null,
           "currency": "EUR",
-          "raw": 60,
+          "raw": 30,
           "labelFormat": "From {0}",
           "discountId": null
         },
-        "from": "€30.00",
-        "to": "€60.00",
-        "commit": "b5109389287382f0ffddf5c91d1877a83f8a80d6"
+        "from": "€60.00",
+        "to": "€30.00",
+        "commit": "f354336efb2e7c7e24506916fe5aff66e0f3d18b"
       }
     },
     "at": "2026-12-04T16:33:36Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "lines": [
+      {
+        "seen": "2026-12-04T16:32:43Z",
+        "changes": {
+          "eu": {
+            "type": "price",
+            "key": "blt68558425edb0371e",
+            "kind": "item",
+            "slug": "wow-classic-service-faction-change-progression",
+            "title": "Classic Faction Change",
+            "destination": "/product/wow-classic-service-faction-change-progression",
+            "seen": "2026-12-04T16:32:43Z",
+            "price": {
+              "fullAmount": "€60.00",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "EUR",
+              "raw": 60,
+              "labelFormat": "From {0}",
+              "discountId": null
+            },
+            "from": "€30.00",
+            "to": "€60.00",
+            "commit": "b5109389287382f0ffddf5c91d1877a83f8a80d6"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-04T16:37:35Z",
+        "changes": {
+          "eu": {
+            "type": "price",
+            "key": "blt68558425edb0371e",
+            "kind": "item",
+            "slug": "wow-classic-service-faction-change-progression",
+            "title": "Classic Faction Change",
+            "destination": "/product/wow-classic-service-faction-change-progression",
+            "seen": "2026-12-04T16:37:35Z",
+            "price": {
+              "fullAmount": "€30.00",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "EUR",
+              "raw": 30,
+              "labelFormat": "From {0}",
+              "discountId": null
+            },
+            "from": "€60.00",
+            "to": "€30.00",
+            "commit": "f354336efb2e7c7e24506916fe5aff66e0f3d18b"
+          }
+        }
+      }
+    ],
+    "paired": true
   },
   {
     "type": "price",
@@ -744,25 +964,80 @@
         "slug": "world-of-warcraft-forever",
         "title": "World of Warcraft®: Forever ",
         "destination": "/product/world-of-warcraft-forever",
-        "seen": "2026-12-04T16:32:43Z",
+        "seen": "2026-12-04T16:37:35Z",
         "price": {
-          "fullAmount": "€59.99",
+          "fullAmount": "€29.99",
           "discountAmount": null,
           "discountPercentage": null,
           "currency": "EUR",
-          "raw": 59.99,
+          "raw": 29.99,
           "labelFormat": "From {0}",
           "discountId": null
         },
-        "from": "€29.99",
-        "to": "€59.99",
-        "commit": "d9dee1628ab4b98a2cc3d64f326a1c0681eec327"
+        "from": "€59.99",
+        "to": "€29.99",
+        "commit": "71fb6a160805ba65425a8edc334290ff9aac4dda"
       }
     },
     "at": "2026-12-04T16:33:36Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "lines": [
+      {
+        "seen": "2026-12-04T16:32:43Z",
+        "changes": {
+          "eu": {
+            "type": "price",
+            "key": "bltcfa07a20b8dd928b",
+            "kind": "item",
+            "slug": "world-of-warcraft-forever",
+            "title": "World of Warcraft®: Forever ",
+            "destination": "/product/world-of-warcraft-forever",
+            "seen": "2026-12-04T16:32:43Z",
+            "price": {
+              "fullAmount": "€59.99",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "EUR",
+              "raw": 59.99,
+              "labelFormat": "From {0}",
+              "discountId": null
+            },
+            "from": "€29.99",
+            "to": "€59.99",
+            "commit": "d9dee1628ab4b98a2cc3d64f326a1c0681eec327"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-04T16:37:35Z",
+        "changes": {
+          "eu": {
+            "type": "price",
+            "key": "bltcfa07a20b8dd928b",
+            "kind": "item",
+            "slug": "world-of-warcraft-forever",
+            "title": "World of Warcraft®: Forever ",
+            "destination": "/product/world-of-warcraft-forever",
+            "seen": "2026-12-04T16:37:35Z",
+            "price": {
+              "fullAmount": "€29.99",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "EUR",
+              "raw": 29.99,
+              "labelFormat": "From {0}",
+              "discountId": null
+            },
+            "from": "€59.99",
+            "to": "€29.99",
+            "commit": "71fb6a160805ba65425a8edc334290ff9aac4dda"
+          }
+        }
+      }
+    ],
+    "paired": true
   },
   {
     "type": "price",
@@ -778,26 +1053,81 @@
         "slug": "world-of-warcraft-pet-smoldering-valor",
         "title": "Smoldering Valor",
         "destination": "/product/world-of-warcraft-pet-smoldering-valor?p=2022334",
-        "seen": "2026-12-04T16:32:43Z",
+        "seen": "2026-12-04T16:37:35Z",
         "price": {
-          "fullAmount": null,
+          "fullAmount": "$10.00",
           "discountAmount": null,
           "discountPercentage": null,
-          "currency": null,
-          "raw": 0,
+          "currency": "USD",
+          "raw": 10,
           "labelFormat": "",
           "discountId": null
         },
-        "from": "$10.00",
-        "to": null,
-        "commit": "0ce2a51d8a5b61fff482ead6185d5eaba31fa074"
+        "from": null,
+        "to": "$10.00",
+        "commit": "c7114c88a3156d189fdba2199c2810490394c48f"
       }
     },
     "at": "2026-12-04T16:33:36Z",
     "digested": [
       "[\"shop\",null]",
       "[\"feed\",\"wow-news-us\"]"
-    ]
+    ],
+    "lines": [
+      {
+        "seen": "2026-12-04T16:32:43Z",
+        "changes": {
+          "us": {
+            "type": "price",
+            "key": "blt4e00a14f68518b78",
+            "kind": "item",
+            "slug": "world-of-warcraft-pet-smoldering-valor",
+            "title": "Smoldering Valor",
+            "destination": "/product/world-of-warcraft-pet-smoldering-valor?p=2022334",
+            "seen": "2026-12-04T16:32:43Z",
+            "price": {
+              "fullAmount": null,
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": null,
+              "raw": 0,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": "$10.00",
+            "to": null,
+            "commit": "0ce2a51d8a5b61fff482ead6185d5eaba31fa074"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-04T16:37:35Z",
+        "changes": {
+          "us": {
+            "type": "price",
+            "key": "blt4e00a14f68518b78",
+            "kind": "item",
+            "slug": "world-of-warcraft-pet-smoldering-valor",
+            "title": "Smoldering Valor",
+            "destination": "/product/world-of-warcraft-pet-smoldering-valor?p=2022334",
+            "seen": "2026-12-04T16:37:35Z",
+            "price": {
+              "fullAmount": "$10.00",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "USD",
+              "raw": 10,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": null,
+            "to": "$10.00",
+            "commit": "c7114c88a3156d189fdba2199c2810490394c48f"
+          }
+        }
+      }
+    ],
+    "paired": true
   },
   {
     "type": "price",
@@ -813,26 +1143,81 @@
         "slug": "world-of-warcraft-pet-lil-wrathion",
         "title": "Lil' Wrathion",
         "destination": "/product/world-of-warcraft-pet-lil-wrathion?p=1524122",
-        "seen": "2026-12-04T16:32:43Z",
+        "seen": "2026-12-04T16:37:35Z",
         "price": {
-          "fullAmount": null,
+          "fullAmount": "$10.00",
           "discountAmount": null,
           "discountPercentage": null,
-          "currency": null,
-          "raw": 0,
+          "currency": "USD",
+          "raw": 10,
           "labelFormat": "",
           "discountId": null
         },
-        "from": "$10.00",
-        "to": null,
-        "commit": "0ce2a51d8a5b61fff482ead6185d5eaba31fa074"
+        "from": null,
+        "to": "$10.00",
+        "commit": "c7114c88a3156d189fdba2199c2810490394c48f"
       }
     },
     "at": "2026-12-04T16:33:36Z",
     "digested": [
       "[\"shop\",null]",
       "[\"feed\",\"wow-news-us\"]"
-    ]
+    ],
+    "lines": [
+      {
+        "seen": "2026-12-04T16:32:43Z",
+        "changes": {
+          "us": {
+            "type": "price",
+            "key": "blt6bcebe639d28b2fe",
+            "kind": "item",
+            "slug": "world-of-warcraft-pet-lil-wrathion",
+            "title": "Lil' Wrathion",
+            "destination": "/product/world-of-warcraft-pet-lil-wrathion?p=1524122",
+            "seen": "2026-12-04T16:32:43Z",
+            "price": {
+              "fullAmount": null,
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": null,
+              "raw": 0,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": "$10.00",
+            "to": null,
+            "commit": "0ce2a51d8a5b61fff482ead6185d5eaba31fa074"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-04T16:37:35Z",
+        "changes": {
+          "us": {
+            "type": "price",
+            "key": "blt6bcebe639d28b2fe",
+            "kind": "item",
+            "slug": "world-of-warcraft-pet-lil-wrathion",
+            "title": "Lil' Wrathion",
+            "destination": "/product/world-of-warcraft-pet-lil-wrathion?p=1524122",
+            "seen": "2026-12-04T16:37:35Z",
+            "price": {
+              "fullAmount": "$10.00",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "USD",
+              "raw": 10,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": null,
+            "to": "$10.00",
+            "commit": "c7114c88a3156d189fdba2199c2810490394c48f"
+          }
+        }
+      }
+    ],
+    "paired": true
   },
   {
     "type": "price",
@@ -848,26 +1233,81 @@
         "slug": "world-of-warcraft-pet-fyrn",
         "title": "Fyrn",
         "destination": "/product/world-of-warcraft-pet-fyrn?p=1940202",
-        "seen": "2026-12-04T16:32:43Z",
+        "seen": "2026-12-04T16:37:35Z",
         "price": {
-          "fullAmount": null,
+          "fullAmount": "$10.00",
           "discountAmount": null,
           "discountPercentage": null,
-          "currency": null,
-          "raw": 0,
+          "currency": "USD",
+          "raw": 10,
           "labelFormat": "",
           "discountId": null
         },
-        "from": "$10.00",
-        "to": null,
-        "commit": "0ce2a51d8a5b61fff482ead6185d5eaba31fa074"
+        "from": null,
+        "to": "$10.00",
+        "commit": "c7114c88a3156d189fdba2199c2810490394c48f"
       }
     },
     "at": "2026-12-04T16:33:36Z",
     "digested": [
       "[\"shop\",null]",
       "[\"feed\",\"wow-news-us\"]"
-    ]
+    ],
+    "lines": [
+      {
+        "seen": "2026-12-04T16:32:43Z",
+        "changes": {
+          "us": {
+            "type": "price",
+            "key": "blt3825ba8456de05cd",
+            "kind": "item",
+            "slug": "world-of-warcraft-pet-fyrn",
+            "title": "Fyrn",
+            "destination": "/product/world-of-warcraft-pet-fyrn?p=1940202",
+            "seen": "2026-12-04T16:32:43Z",
+            "price": {
+              "fullAmount": null,
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": null,
+              "raw": 0,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": "$10.00",
+            "to": null,
+            "commit": "0ce2a51d8a5b61fff482ead6185d5eaba31fa074"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-04T16:37:35Z",
+        "changes": {
+          "us": {
+            "type": "price",
+            "key": "blt3825ba8456de05cd",
+            "kind": "item",
+            "slug": "world-of-warcraft-pet-fyrn",
+            "title": "Fyrn",
+            "destination": "/product/world-of-warcraft-pet-fyrn?p=1940202",
+            "seen": "2026-12-04T16:37:35Z",
+            "price": {
+              "fullAmount": "$10.00",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "USD",
+              "raw": 10,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": null,
+            "to": "$10.00",
+            "commit": "c7114c88a3156d189fdba2199c2810490394c48f"
+          }
+        }
+      }
+    ],
+    "paired": true
   },
   {
     "type": "price",
@@ -883,26 +1323,81 @@
         "slug": "world-of-warcraft-pet-whoopy",
         "title": "Whoopy",
         "destination": "/product/world-of-warcraft-pet-whoopy?p=1940220",
-        "seen": "2026-12-04T16:32:43Z",
+        "seen": "2026-12-04T16:37:35Z",
         "price": {
-          "fullAmount": null,
+          "fullAmount": "$10.00",
           "discountAmount": null,
           "discountPercentage": null,
-          "currency": null,
-          "raw": 0,
+          "currency": "USD",
+          "raw": 10,
           "labelFormat": "",
           "discountId": null
         },
-        "from": "$10.00",
-        "to": null,
-        "commit": "0ce2a51d8a5b61fff482ead6185d5eaba31fa074"
+        "from": null,
+        "to": "$10.00",
+        "commit": "c7114c88a3156d189fdba2199c2810490394c48f"
       }
     },
     "at": "2026-12-04T16:33:36Z",
     "digested": [
       "[\"shop\",null]",
       "[\"feed\",\"wow-news-us\"]"
-    ]
+    ],
+    "lines": [
+      {
+        "seen": "2026-12-04T16:32:43Z",
+        "changes": {
+          "us": {
+            "type": "price",
+            "key": "blt271d2e933d205d95",
+            "kind": "item",
+            "slug": "world-of-warcraft-pet-whoopy",
+            "title": "Whoopy",
+            "destination": "/product/world-of-warcraft-pet-whoopy?p=1940220",
+            "seen": "2026-12-04T16:32:43Z",
+            "price": {
+              "fullAmount": null,
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": null,
+              "raw": 0,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": "$10.00",
+            "to": null,
+            "commit": "0ce2a51d8a5b61fff482ead6185d5eaba31fa074"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-04T16:37:35Z",
+        "changes": {
+          "us": {
+            "type": "price",
+            "key": "blt271d2e933d205d95",
+            "kind": "item",
+            "slug": "world-of-warcraft-pet-whoopy",
+            "title": "Whoopy",
+            "destination": "/product/world-of-warcraft-pet-whoopy?p=1940220",
+            "seen": "2026-12-04T16:37:35Z",
+            "price": {
+              "fullAmount": "$10.00",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "USD",
+              "raw": 10,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": null,
+            "to": "$10.00",
+            "commit": "c7114c88a3156d189fdba2199c2810490394c48f"
+          }
+        }
+      }
+    ],
+    "paired": true
   },
   {
     "type": "price",
@@ -918,26 +1413,81 @@
         "slug": "world-of-warcraft-pet-alterac-brew-pup",
         "title": "Alterac Brew Pup",
         "destination": "/product/world-of-warcraft-pet-alterac-brew-pup?p=367",
-        "seen": "2026-12-04T16:32:43Z",
+        "seen": "2026-12-04T16:37:35Z",
         "price": {
-          "fullAmount": null,
+          "fullAmount": "$10.00",
           "discountAmount": null,
           "discountPercentage": null,
-          "currency": null,
-          "raw": 0,
+          "currency": "USD",
+          "raw": 10,
           "labelFormat": "",
           "discountId": null
         },
-        "from": "$10.00",
-        "to": null,
-        "commit": "0ce2a51d8a5b61fff482ead6185d5eaba31fa074"
+        "from": null,
+        "to": "$10.00",
+        "commit": "c7114c88a3156d189fdba2199c2810490394c48f"
       }
     },
     "at": "2026-12-04T16:33:36Z",
     "digested": [
       "[\"shop\",null]",
       "[\"feed\",\"wow-news-us\"]"
-    ]
+    ],
+    "lines": [
+      {
+        "seen": "2026-12-04T16:32:43Z",
+        "changes": {
+          "us": {
+            "type": "price",
+            "key": "bltc1b92234fddb21c6",
+            "kind": "item",
+            "slug": "world-of-warcraft-pet-alterac-brew-pup",
+            "title": "Alterac Brew Pup",
+            "destination": "/product/world-of-warcraft-pet-alterac-brew-pup?p=367",
+            "seen": "2026-12-04T16:32:43Z",
+            "price": {
+              "fullAmount": null,
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": null,
+              "raw": 0,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": "$10.00",
+            "to": null,
+            "commit": "0ce2a51d8a5b61fff482ead6185d5eaba31fa074"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-04T16:37:35Z",
+        "changes": {
+          "us": {
+            "type": "price",
+            "key": "bltc1b92234fddb21c6",
+            "kind": "item",
+            "slug": "world-of-warcraft-pet-alterac-brew-pup",
+            "title": "Alterac Brew Pup",
+            "destination": "/product/world-of-warcraft-pet-alterac-brew-pup?p=367",
+            "seen": "2026-12-04T16:37:35Z",
+            "price": {
+              "fullAmount": "$10.00",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "USD",
+              "raw": 10,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": null,
+            "to": "$10.00",
+            "commit": "c7114c88a3156d189fdba2199c2810490394c48f"
+          }
+        }
+      }
+    ],
+    "paired": true
   },
   {
     "type": "price",
@@ -953,26 +1503,81 @@
         "slug": "world-of-warcraft-pet-anima-wyrmling",
         "title": "Anima Wyrmling",
         "destination": "/product/world-of-warcraft-pet-anima-wyrmling?p=61830",
-        "seen": "2026-12-04T16:32:43Z",
+        "seen": "2026-12-04T16:37:35Z",
         "price": {
-          "fullAmount": null,
+          "fullAmount": "$10.00",
           "discountAmount": null,
           "discountPercentage": null,
-          "currency": null,
-          "raw": 0,
+          "currency": "USD",
+          "raw": 10,
           "labelFormat": "",
           "discountId": null
         },
-        "from": "$10.00",
-        "to": null,
-        "commit": "0ce2a51d8a5b61fff482ead6185d5eaba31fa074"
+        "from": null,
+        "to": "$10.00",
+        "commit": "c7114c88a3156d189fdba2199c2810490394c48f"
       }
     },
     "at": "2026-12-04T16:33:36Z",
     "digested": [
       "[\"shop\",null]",
       "[\"feed\",\"wow-news-us\"]"
-    ]
+    ],
+    "lines": [
+      {
+        "seen": "2026-12-04T16:32:43Z",
+        "changes": {
+          "us": {
+            "type": "price",
+            "key": "blt13cb4330bf5a8963",
+            "kind": "item",
+            "slug": "world-of-warcraft-pet-anima-wyrmling",
+            "title": "Anima Wyrmling",
+            "destination": "/product/world-of-warcraft-pet-anima-wyrmling?p=61830",
+            "seen": "2026-12-04T16:32:43Z",
+            "price": {
+              "fullAmount": null,
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": null,
+              "raw": 0,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": "$10.00",
+            "to": null,
+            "commit": "0ce2a51d8a5b61fff482ead6185d5eaba31fa074"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-04T16:37:35Z",
+        "changes": {
+          "us": {
+            "type": "price",
+            "key": "blt13cb4330bf5a8963",
+            "kind": "item",
+            "slug": "world-of-warcraft-pet-anima-wyrmling",
+            "title": "Anima Wyrmling",
+            "destination": "/product/world-of-warcraft-pet-anima-wyrmling?p=61830",
+            "seen": "2026-12-04T16:37:35Z",
+            "price": {
+              "fullAmount": "$10.00",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "USD",
+              "raw": 10,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": null,
+            "to": "$10.00",
+            "commit": "c7114c88a3156d189fdba2199c2810490394c48f"
+          }
+        }
+      }
+    ],
+    "paired": true
   },
   {
     "type": "price",
@@ -988,26 +1593,81 @@
         "slug": "world-of-warcraft-pet-argi",
         "title": "Argi",
         "destination": "/product/world-of-warcraft-pet-argi?p=15053",
-        "seen": "2026-12-04T16:32:43Z",
+        "seen": "2026-12-04T16:37:35Z",
         "price": {
-          "fullAmount": null,
+          "fullAmount": "$10.00",
           "discountAmount": null,
           "discountPercentage": null,
-          "currency": null,
-          "raw": 0,
+          "currency": "USD",
+          "raw": 10,
           "labelFormat": "",
           "discountId": null
         },
-        "from": "$10.00",
-        "to": null,
-        "commit": "0ce2a51d8a5b61fff482ead6185d5eaba31fa074"
+        "from": null,
+        "to": "$10.00",
+        "commit": "c7114c88a3156d189fdba2199c2810490394c48f"
       }
     },
     "at": "2026-12-04T16:33:36Z",
     "digested": [
       "[\"shop\",null]",
       "[\"feed\",\"wow-news-us\"]"
-    ]
+    ],
+    "lines": [
+      {
+        "seen": "2026-12-04T16:32:43Z",
+        "changes": {
+          "us": {
+            "type": "price",
+            "key": "blte6141b6e9324ec91",
+            "kind": "item",
+            "slug": "world-of-warcraft-pet-argi",
+            "title": "Argi",
+            "destination": "/product/world-of-warcraft-pet-argi?p=15053",
+            "seen": "2026-12-04T16:32:43Z",
+            "price": {
+              "fullAmount": null,
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": null,
+              "raw": 0,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": "$10.00",
+            "to": null,
+            "commit": "0ce2a51d8a5b61fff482ead6185d5eaba31fa074"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-04T16:37:35Z",
+        "changes": {
+          "us": {
+            "type": "price",
+            "key": "blte6141b6e9324ec91",
+            "kind": "item",
+            "slug": "world-of-warcraft-pet-argi",
+            "title": "Argi",
+            "destination": "/product/world-of-warcraft-pet-argi?p=15053",
+            "seen": "2026-12-04T16:37:35Z",
+            "price": {
+              "fullAmount": "$10.00",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "USD",
+              "raw": 10,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": null,
+            "to": "$10.00",
+            "commit": "c7114c88a3156d189fdba2199c2810490394c48f"
+          }
+        }
+      }
+    ],
+    "paired": true
   },
   {
     "type": "price",
@@ -1023,26 +1683,81 @@
         "slug": "world-of-warcraft-pet-blossoming-ancient",
         "title": "Blossoming Ancient",
         "destination": "/product/world-of-warcraft-pet-blossoming-ancient?p=365",
-        "seen": "2026-12-04T16:32:43Z",
+        "seen": "2026-12-04T16:37:35Z",
         "price": {
-          "fullAmount": null,
+          "fullAmount": "$10.00",
           "discountAmount": null,
           "discountPercentage": null,
-          "currency": null,
-          "raw": 0,
+          "currency": "USD",
+          "raw": 10,
           "labelFormat": "",
           "discountId": null
         },
-        "from": "$10.00",
-        "to": null,
-        "commit": "0ce2a51d8a5b61fff482ead6185d5eaba31fa074"
+        "from": null,
+        "to": "$10.00",
+        "commit": "c7114c88a3156d189fdba2199c2810490394c48f"
       }
     },
     "at": "2026-12-04T16:33:36Z",
     "digested": [
       "[\"shop\",null]",
       "[\"feed\",\"wow-news-us\"]"
-    ]
+    ],
+    "lines": [
+      {
+        "seen": "2026-12-04T16:32:43Z",
+        "changes": {
+          "us": {
+            "type": "price",
+            "key": "blta4533ef1c928df8e",
+            "kind": "item",
+            "slug": "world-of-warcraft-pet-blossoming-ancient",
+            "title": "Blossoming Ancient",
+            "destination": "/product/world-of-warcraft-pet-blossoming-ancient?p=365",
+            "seen": "2026-12-04T16:32:43Z",
+            "price": {
+              "fullAmount": null,
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": null,
+              "raw": 0,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": "$10.00",
+            "to": null,
+            "commit": "0ce2a51d8a5b61fff482ead6185d5eaba31fa074"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-04T16:37:35Z",
+        "changes": {
+          "us": {
+            "type": "price",
+            "key": "blta4533ef1c928df8e",
+            "kind": "item",
+            "slug": "world-of-warcraft-pet-blossoming-ancient",
+            "title": "Blossoming Ancient",
+            "destination": "/product/world-of-warcraft-pet-blossoming-ancient?p=365",
+            "seen": "2026-12-04T16:37:35Z",
+            "price": {
+              "fullAmount": "$10.00",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "USD",
+              "raw": 10,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": null,
+            "to": "$10.00",
+            "commit": "c7114c88a3156d189fdba2199c2810490394c48f"
+          }
+        }
+      }
+    ],
+    "paired": true
   },
   {
     "type": "price",
@@ -1058,26 +1773,81 @@
         "slug": "world-of-warcraft-pet-cinder-kitten",
         "title": "Cinder Kitten",
         "destination": "/product/world-of-warcraft-pet-cinder-kitten?p=360",
-        "seen": "2026-12-04T16:32:43Z",
+        "seen": "2026-12-04T16:37:35Z",
         "price": {
-          "fullAmount": null,
+          "fullAmount": "$10.00",
           "discountAmount": null,
           "discountPercentage": null,
-          "currency": null,
-          "raw": 0,
+          "currency": "USD",
+          "raw": 10,
           "labelFormat": "",
           "discountId": null
         },
-        "from": "$10.00",
-        "to": null,
-        "commit": "0ce2a51d8a5b61fff482ead6185d5eaba31fa074"
+        "from": null,
+        "to": "$10.00",
+        "commit": "c7114c88a3156d189fdba2199c2810490394c48f"
       }
     },
     "at": "2026-12-04T16:33:36Z",
     "digested": [
       "[\"shop\",null]",
       "[\"feed\",\"wow-news-us\"]"
-    ]
+    ],
+    "lines": [
+      {
+        "seen": "2026-12-04T16:32:43Z",
+        "changes": {
+          "us": {
+            "type": "price",
+            "key": "blt0d52ba667a3130a4",
+            "kind": "item",
+            "slug": "world-of-warcraft-pet-cinder-kitten",
+            "title": "Cinder Kitten",
+            "destination": "/product/world-of-warcraft-pet-cinder-kitten?p=360",
+            "seen": "2026-12-04T16:32:43Z",
+            "price": {
+              "fullAmount": null,
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": null,
+              "raw": 0,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": "$10.00",
+            "to": null,
+            "commit": "0ce2a51d8a5b61fff482ead6185d5eaba31fa074"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-04T16:37:35Z",
+        "changes": {
+          "us": {
+            "type": "price",
+            "key": "blt0d52ba667a3130a4",
+            "kind": "item",
+            "slug": "world-of-warcraft-pet-cinder-kitten",
+            "title": "Cinder Kitten",
+            "destination": "/product/world-of-warcraft-pet-cinder-kitten?p=360",
+            "seen": "2026-12-04T16:37:35Z",
+            "price": {
+              "fullAmount": "$10.00",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "USD",
+              "raw": 10,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": null,
+            "to": "$10.00",
+            "commit": "c7114c88a3156d189fdba2199c2810490394c48f"
+          }
+        }
+      }
+    ],
+    "paired": true
   },
   {
     "type": "price",
@@ -1093,26 +1863,81 @@
         "slug": "world-of-warcraft-pet-lil-ragnaros",
         "title": "Lil’ Ragnaros",
         "destination": "/product/world-of-warcraft-pet-lil-ragnaros?p=356",
-        "seen": "2026-12-04T16:32:43Z",
+        "seen": "2026-12-04T16:37:35Z",
         "price": {
-          "fullAmount": null,
+          "fullAmount": "$10.00",
           "discountAmount": null,
           "discountPercentage": null,
-          "currency": null,
-          "raw": 0,
+          "currency": "USD",
+          "raw": 10,
           "labelFormat": "",
           "discountId": null
         },
-        "from": "$10.00",
-        "to": null,
-        "commit": "0ce2a51d8a5b61fff482ead6185d5eaba31fa074"
+        "from": null,
+        "to": "$10.00",
+        "commit": "c7114c88a3156d189fdba2199c2810490394c48f"
       }
     },
     "at": "2026-12-04T16:33:36Z",
     "digested": [
       "[\"shop\",null]",
       "[\"feed\",\"wow-news-us\"]"
-    ]
+    ],
+    "lines": [
+      {
+        "seen": "2026-12-04T16:32:43Z",
+        "changes": {
+          "us": {
+            "type": "price",
+            "key": "bltbec9d522ab9807bd",
+            "kind": "item",
+            "slug": "world-of-warcraft-pet-lil-ragnaros",
+            "title": "Lil’ Ragnaros",
+            "destination": "/product/world-of-warcraft-pet-lil-ragnaros?p=356",
+            "seen": "2026-12-04T16:32:43Z",
+            "price": {
+              "fullAmount": null,
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": null,
+              "raw": 0,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": "$10.00",
+            "to": null,
+            "commit": "0ce2a51d8a5b61fff482ead6185d5eaba31fa074"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-04T16:37:35Z",
+        "changes": {
+          "us": {
+            "type": "price",
+            "key": "bltbec9d522ab9807bd",
+            "kind": "item",
+            "slug": "world-of-warcraft-pet-lil-ragnaros",
+            "title": "Lil’ Ragnaros",
+            "destination": "/product/world-of-warcraft-pet-lil-ragnaros?p=356",
+            "seen": "2026-12-04T16:37:35Z",
+            "price": {
+              "fullAmount": "$10.00",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "USD",
+              "raw": 10,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": null,
+            "to": "$10.00",
+            "commit": "c7114c88a3156d189fdba2199c2810490394c48f"
+          }
+        }
+      }
+    ],
+    "paired": true
   },
   {
     "type": "price",
@@ -1128,26 +1953,81 @@
         "slug": "world-of-warcraft-pet-soul-of-the-aspects",
         "title": "Soul of the Aspects",
         "destination": "/product/world-of-warcraft-pet-soul-of-the-aspects?p=359",
-        "seen": "2026-12-04T16:32:43Z",
+        "seen": "2026-12-04T16:37:35Z",
         "price": {
-          "fullAmount": null,
+          "fullAmount": "$10.00",
           "discountAmount": null,
           "discountPercentage": null,
-          "currency": null,
-          "raw": 0,
+          "currency": "USD",
+          "raw": 10,
           "labelFormat": "",
           "discountId": null
         },
-        "from": "$10.00",
-        "to": null,
-        "commit": "0ce2a51d8a5b61fff482ead6185d5eaba31fa074"
+        "from": null,
+        "to": "$10.00",
+        "commit": "c7114c88a3156d189fdba2199c2810490394c48f"
       }
     },
     "at": "2026-12-04T16:33:36Z",
     "digested": [
       "[\"shop\",null]",
       "[\"feed\",\"wow-news-us\"]"
-    ]
+    ],
+    "lines": [
+      {
+        "seen": "2026-12-04T16:32:43Z",
+        "changes": {
+          "us": {
+            "type": "price",
+            "key": "blt04d3f6003e59113f",
+            "kind": "item",
+            "slug": "world-of-warcraft-pet-soul-of-the-aspects",
+            "title": "Soul of the Aspects",
+            "destination": "/product/world-of-warcraft-pet-soul-of-the-aspects?p=359",
+            "seen": "2026-12-04T16:32:43Z",
+            "price": {
+              "fullAmount": null,
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": null,
+              "raw": 0,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": "$10.00",
+            "to": null,
+            "commit": "0ce2a51d8a5b61fff482ead6185d5eaba31fa074"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-04T16:37:35Z",
+        "changes": {
+          "us": {
+            "type": "price",
+            "key": "blt04d3f6003e59113f",
+            "kind": "item",
+            "slug": "world-of-warcraft-pet-soul-of-the-aspects",
+            "title": "Soul of the Aspects",
+            "destination": "/product/world-of-warcraft-pet-soul-of-the-aspects?p=359",
+            "seen": "2026-12-04T16:37:35Z",
+            "price": {
+              "fullAmount": "$10.00",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "USD",
+              "raw": 10,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": null,
+            "to": "$10.00",
+            "commit": "c7114c88a3156d189fdba2199c2810490394c48f"
+          }
+        }
+      }
+    ],
+    "paired": true
   },
   {
     "type": "price",
@@ -1359,24 +2239,99 @@
         "slug": "warcraft-orcs-and-humans",
         "title": "Warcraft®: Orcs & Humans",
         "destination": "/product/warcraft-orcs-and-humans?p=1652738",
-        "seen": "2026-12-04T16:32:43Z",
+        "seen": "2026-12-04T16:37:35Z",
         "price": {
-          "fullAmount": null,
+          "fullAmount": "$5.99",
           "discountAmount": null,
           "discountPercentage": null,
-          "currency": null,
-          "raw": 0,
+          "currency": "USD",
+          "raw": 5.99,
           "labelFormat": "",
           "discountId": null
         },
-        "from": "$5.99",
-        "to": null,
-        "commit": "25ed026b552d02d9cb0a557d8f23ed33988c4c8d"
+        "from": null,
+        "to": "$5.99",
+        "commit": "51b89554a6c195a4f0f9dbeb3dde7e88f2aa0568"
       }
     },
     "at": "2026-12-04T16:33:36Z",
     "digested": [],
-    "paired": true
+    "paired": true,
+    "lines": [
+      {
+        "seen": "2026-12-04T16:32:43Z",
+        "changes": {
+          "eu": {
+            "type": "price",
+            "key": "blt3bd54d48e60e463c",
+            "kind": "item",
+            "slug": "warcraft-orcs-and-humans",
+            "title": "Warcraft®: Orcs & Humans",
+            "destination": "/product/warcraft-orcs-and-humans?p=1652738",
+            "seen": "2026-12-04T16:32:43Z",
+            "price": {
+              "fullAmount": null,
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": null,
+              "raw": 0,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": "€5.99",
+            "to": null,
+            "commit": "5b519378b23574bbb20fde1fd43e2ca0148253ec"
+          },
+          "us": {
+            "type": "price",
+            "key": "blt3bd54d48e60e463c",
+            "kind": "item",
+            "slug": "warcraft-orcs-and-humans",
+            "title": "Warcraft®: Orcs & Humans",
+            "destination": "/product/warcraft-orcs-and-humans?p=1652738",
+            "seen": "2026-12-04T16:32:43Z",
+            "price": {
+              "fullAmount": null,
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": null,
+              "raw": 0,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": "$5.99",
+            "to": null,
+            "commit": "25ed026b552d02d9cb0a557d8f23ed33988c4c8d"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-04T16:37:35Z",
+        "changes": {
+          "us": {
+            "type": "price",
+            "key": "blt3bd54d48e60e463c",
+            "kind": "item",
+            "slug": "warcraft-orcs-and-humans",
+            "title": "Warcraft®: Orcs & Humans",
+            "destination": "/product/warcraft-orcs-and-humans?p=1652738",
+            "seen": "2026-12-04T16:37:35Z",
+            "price": {
+              "fullAmount": "$5.99",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "USD",
+              "raw": 5.99,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": null,
+            "to": "$5.99",
+            "commit": "51b89554a6c195a4f0f9dbeb3dde7e88f2aa0568"
+          }
+        }
+      }
+    ]
   },
   {
     "type": "price",
@@ -1413,24 +2368,99 @@
         "slug": "warcraft-2-battle-net-edition",
         "title": "Warcraft® II: Battle.net® Edition",
         "destination": "/product/warcraft-2-battle-net-edition?p=1652739",
-        "seen": "2026-12-04T16:32:43Z",
+        "seen": "2026-12-04T16:37:35Z",
         "price": {
-          "fullAmount": null,
+          "fullAmount": "$9.99",
           "discountAmount": null,
           "discountPercentage": null,
-          "currency": null,
-          "raw": 0,
+          "currency": "USD",
+          "raw": 9.99,
           "labelFormat": "",
           "discountId": null
         },
-        "from": "$9.99",
-        "to": null,
-        "commit": "25ed026b552d02d9cb0a557d8f23ed33988c4c8d"
+        "from": null,
+        "to": "$9.99",
+        "commit": "51b89554a6c195a4f0f9dbeb3dde7e88f2aa0568"
       }
     },
     "at": "2026-12-04T16:33:36Z",
     "digested": [],
-    "paired": true
+    "paired": true,
+    "lines": [
+      {
+        "seen": "2026-12-04T16:32:43Z",
+        "changes": {
+          "eu": {
+            "type": "price",
+            "key": "bltf107586b1424d7bc",
+            "kind": "item",
+            "slug": "warcraft-2-battle-net-edition",
+            "title": "Warcraft® II: Battle.net® Edition",
+            "destination": "/product/warcraft-2-battle-net-edition?p=1652739",
+            "seen": "2026-12-04T16:32:43Z",
+            "price": {
+              "fullAmount": null,
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": null,
+              "raw": 0,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": "€9.99",
+            "to": null,
+            "commit": "5b519378b23574bbb20fde1fd43e2ca0148253ec"
+          },
+          "us": {
+            "type": "price",
+            "key": "bltf107586b1424d7bc",
+            "kind": "item",
+            "slug": "warcraft-2-battle-net-edition",
+            "title": "Warcraft® II: Battle.net® Edition",
+            "destination": "/product/warcraft-2-battle-net-edition?p=1652739",
+            "seen": "2026-12-04T16:32:43Z",
+            "price": {
+              "fullAmount": null,
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": null,
+              "raw": 0,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": "$9.99",
+            "to": null,
+            "commit": "25ed026b552d02d9cb0a557d8f23ed33988c4c8d"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-04T16:37:35Z",
+        "changes": {
+          "us": {
+            "type": "price",
+            "key": "bltf107586b1424d7bc",
+            "kind": "item",
+            "slug": "warcraft-2-battle-net-edition",
+            "title": "Warcraft® II: Battle.net® Edition",
+            "destination": "/product/warcraft-2-battle-net-edition?p=1652739",
+            "seen": "2026-12-04T16:37:35Z",
+            "price": {
+              "fullAmount": "$9.99",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "USD",
+              "raw": 9.99,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "from": null,
+            "to": "$9.99",
+            "commit": "51b89554a6c195a4f0f9dbeb3dde7e88f2aa0568"
+          }
+        }
+      }
+    ]
   },
   {
     "type": "price",
@@ -1674,6 +2704,422 @@
     "at": "2026-12-04T16:33:36Z",
     "digested": [
       "[\"feed\",\"warcraft-rumble-news\"]",
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "price",
+    "family": "world-of-warcraft",
+    "key": "blt2245f40198551963",
+    "slug": "world-of-warcraft-wings-and-wisdom-pack",
+    "seen": "2026-12-04T16:37:35Z",
+    "changes": {
+      "eu": {
+        "type": "price",
+        "key": "blt2245f40198551963",
+        "kind": "item",
+        "slug": "world-of-warcraft-wings-and-wisdom-pack",
+        "title": "Wings & Wisdom Pack",
+        "destination": "/product/world-of-warcraft-wings-and-wisdom-pack?p=1935598",
+        "seen": "2026-12-04T16:37:35Z",
+        "price": {
+          "fullAmount": null,
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": null,
+          "raw": 0,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "from": "€35.00",
+        "to": null,
+        "commit": "4ae4a673d1d337c6da6d7d738f9b7de18466ceb0"
+      }
+    },
+    "at": "2026-12-04T16:38:49Z",
+    "digested": [
+      "[\"feed\",\"wow-news\"]",
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "price",
+    "family": "world-of-warcraft",
+    "key": "blt7ec92033e4227a9c",
+    "slug": "world-of-warcraft-mount-whoofle-bramblewing",
+    "seen": "2026-12-04T16:37:35Z",
+    "changes": {
+      "eu": {
+        "type": "price",
+        "key": "blt7ec92033e4227a9c",
+        "kind": "item",
+        "slug": "world-of-warcraft-mount-whoofle-bramblewing",
+        "title": "Whoofle Bramblewing",
+        "destination": "/product/world-of-warcraft-mount-whoofle-bramblewing?p=2115772",
+        "seen": "2026-12-04T16:37:35Z",
+        "price": {
+          "fullAmount": null,
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": null,
+          "raw": 0,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "from": "€25.00",
+        "to": null,
+        "commit": "4ae4a673d1d337c6da6d7d738f9b7de18466ceb0"
+      }
+    },
+    "at": "2026-12-04T16:38:49Z",
+    "digested": [
+      "[\"feed\",\"wow-news\"]",
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "price",
+    "family": "world-of-warcraft",
+    "key": "blta9f092668bf8e178",
+    "slug": "world-of-warcraft-mount-charming-courier",
+    "seen": "2026-12-04T16:37:35Z",
+    "changes": {
+      "eu": {
+        "type": "price",
+        "key": "blta9f092668bf8e178",
+        "kind": "item",
+        "slug": "world-of-warcraft-mount-charming-courier",
+        "title": "Charming Courier",
+        "destination": "/product/world-of-warcraft-mount-charming-courier?p=1841371",
+        "seen": "2026-12-04T16:37:35Z",
+        "price": {
+          "fullAmount": null,
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": null,
+          "raw": 0,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "from": "€25.00",
+        "to": null,
+        "commit": "4ae4a673d1d337c6da6d7d738f9b7de18466ceb0"
+      }
+    },
+    "at": "2026-12-04T16:38:49Z",
+    "digested": [
+      "[\"feed\",\"wow-news\"]",
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "price",
+    "family": "world-of-warcraft",
+    "key": "bltedf231128f8b1c4e",
+    "slug": "world-of-warcraft-mount-dread-raven",
+    "seen": "2026-12-04T16:37:35Z",
+    "changes": {
+      "eu": {
+        "type": "price",
+        "key": "bltedf231128f8b1c4e",
+        "kind": "item",
+        "slug": "world-of-warcraft-mount-dread-raven",
+        "title": "Dread Raven",
+        "destination": "/product/world-of-warcraft-mount-dread-raven?p=264518",
+        "seen": "2026-12-04T16:37:35Z",
+        "price": {
+          "fullAmount": null,
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": null,
+          "raw": 0,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "from": "€25.00",
+        "to": null,
+        "commit": "4ae4a673d1d337c6da6d7d738f9b7de18466ceb0"
+      }
+    },
+    "at": "2026-12-04T16:38:49Z",
+    "digested": [
+      "[\"feed\",\"wow-news\"]",
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "price",
+    "family": "world-of-warcraft",
+    "key": "blt35824048665b7266",
+    "slug": "world-of-warcraft-grizzly-hills-packmaster",
+    "seen": "2026-12-04T16:37:35Z",
+    "changes": {
+      "eu": {
+        "type": "price",
+        "key": "blt35824048665b7266",
+        "kind": "item",
+        "slug": "world-of-warcraft-grizzly-hills-packmaster",
+        "title": "Grizzly Hills Packmaster",
+        "destination": "/product/world-of-warcraft-grizzly-hills-packmaster?p=1841372",
+        "seen": "2026-12-04T16:37:35Z",
+        "price": {
+          "fullAmount": null,
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": null,
+          "raw": 0,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "from": "€20.00",
+        "to": null,
+        "commit": "4ae4a673d1d337c6da6d7d738f9b7de18466ceb0"
+      }
+    },
+    "at": "2026-12-04T16:38:49Z",
+    "digested": [
+      "[\"feed\",\"wow-news\"]",
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "price",
+    "family": "world-of-warcraft",
+    "key": "blt0d128ef95e6d2db6",
+    "slug": "world-of-warcraft-mount-sunwarmed-furline",
+    "seen": "2026-12-04T16:37:35Z",
+    "changes": {
+      "eu": {
+        "type": "price",
+        "key": "blt0d128ef95e6d2db6",
+        "kind": "item",
+        "slug": "world-of-warcraft-mount-sunwarmed-furline",
+        "title": "Sunwarmed Furline",
+        "destination": "/product/world-of-warcraft-mount-sunwarmed-furline?p=436201",
+        "seen": "2026-12-04T16:37:35Z",
+        "price": {
+          "fullAmount": null,
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": null,
+          "raw": 0,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "from": "€25.00",
+        "to": null,
+        "commit": "4ae4a673d1d337c6da6d7d738f9b7de18466ceb0"
+      }
+    },
+    "at": "2026-12-04T16:38:49Z",
+    "digested": [
+      "[\"feed\",\"wow-news\"]",
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "price",
+    "family": "world-of-warcraft",
+    "key": "blte0d398c075876d25",
+    "slug": "world-of-warcraft-mount-wen-lo",
+    "seen": "2026-12-04T16:37:35Z",
+    "changes": {
+      "eu": {
+        "type": "price",
+        "key": "blte0d398c075876d25",
+        "kind": "item",
+        "slug": "world-of-warcraft-mount-wen-lo",
+        "title": "Wen Lo, The River's Edge",
+        "destination": "/product/world-of-warcraft-mount-wen-lo?p=301384",
+        "seen": "2026-12-04T16:37:35Z",
+        "price": {
+          "fullAmount": null,
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": null,
+          "raw": 0,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "from": "€25.00",
+        "to": null,
+        "commit": "4ae4a673d1d337c6da6d7d738f9b7de18466ceb0"
+      }
+    },
+    "at": "2026-12-04T16:38:49Z",
+    "digested": [
+      "[\"feed\",\"wow-news\"]",
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "price",
+    "family": "world-of-warcraft-classic",
+    "key": "blt812de00f8a414d5b",
+    "slug": "wow-classic-mount-reawakened-phase-hunter",
+    "seen": "2026-12-04T16:37:35Z",
+    "changes": {
+      "eu": {
+        "type": "price",
+        "key": "blt812de00f8a414d5b",
+        "kind": "item",
+        "slug": "wow-classic-mount-reawakened-phase-hunter",
+        "title": "Re-Awakened Phase-Hunter Mount",
+        "destination": "/product/wow-classic-mount-reawakened-phase-hunter?p=166060",
+        "seen": "2026-12-04T16:37:35Z",
+        "price": {
+          "fullAmount": null,
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": null,
+          "raw": 0,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "from": "€15.00",
+        "to": null,
+        "commit": "f354336efb2e7c7e24506916fe5aff66e0f3d18b"
+      }
+    },
+    "at": "2026-12-04T16:38:49Z",
+    "digested": [
+      "[\"feed\",\"wow-news\"]",
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "price",
+    "family": "diablo-iv",
+    "key": "blt120ade6f2fd3a2ec",
+    "slug": "diablo-iv-lord-of-hatred",
+    "seen": "2026-12-04T16:37:35Z",
+    "changes": {
+      "us": {
+        "type": "price",
+        "key": "blt120ade6f2fd3a2ec",
+        "kind": "item",
+        "slug": "diablo-iv-lord-of-hatred",
+        "title": "Diablo® IV: Lord of Hatred - Ultimate Edition",
+        "destination": "/product/diablo-iv-lord-of-hatred?p=1971190",
+        "seen": "2026-12-04T16:37:35Z",
+        "price": {
+          "fullAmount": null,
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": null,
+          "raw": 0,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "from": "$89.99",
+        "to": null,
+        "commit": "68d90b68ac3642dacaf009378de1ea3283c06948"
+      }
+    },
+    "at": "2026-12-04T16:38:49Z",
+    "digested": [
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "price",
+    "family": "diablo-iv",
+    "key": "blt10d202fda7e4bf57",
+    "slug": "diablo-iv-lord-of-hatred",
+    "seen": "2026-12-04T16:37:35Z",
+    "changes": {
+      "us": {
+        "type": "price",
+        "key": "blt10d202fda7e4bf57",
+        "kind": "item",
+        "slug": "diablo-iv-lord-of-hatred",
+        "title": "Diablo® IV: Lord of Hatred - Deluxe Edition",
+        "destination": "/product/diablo-iv-lord-of-hatred?p=1971233",
+        "seen": "2026-12-04T16:37:35Z",
+        "price": {
+          "fullAmount": null,
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": null,
+          "raw": 0,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "from": "$59.99",
+        "to": null,
+        "commit": "68d90b68ac3642dacaf009378de1ea3283c06948"
+      }
+    },
+    "at": "2026-12-04T16:38:49Z",
+    "digested": [
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "price",
+    "family": "diablo-iv",
+    "key": "blt0a11974afe6fcf09",
+    "slug": "diablo-iv-lord-of-hatred",
+    "seen": "2026-12-04T16:37:35Z",
+    "changes": {
+      "us": {
+        "type": "price",
+        "key": "blt0a11974afe6fcf09",
+        "kind": "item",
+        "slug": "diablo-iv-lord-of-hatred",
+        "title": "Diablo® IV: Lord of Hatred - Standard Edition",
+        "destination": "/product/diablo-iv-lord-of-hatred?p=1971232",
+        "seen": "2026-12-04T16:37:35Z",
+        "price": {
+          "fullAmount": null,
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": null,
+          "raw": 0,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "from": "$39.99",
+        "to": null,
+        "commit": "68d90b68ac3642dacaf009378de1ea3283c06948"
+      }
+    },
+    "at": "2026-12-04T16:38:49Z",
+    "digested": [
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "price",
+    "family": "diablo-iv",
+    "key": "blt09b0524ff3a750dd",
+    "slug": "diablo-iv-platinum",
+    "seen": "2026-12-04T16:37:35Z",
+    "changes": {
+      "us": {
+        "type": "price",
+        "key": "blt09b0524ff3a750dd",
+        "kind": "item",
+        "slug": "diablo-iv-platinum",
+        "title": "Diablo® IV Platinum",
+        "destination": "/product/diablo-iv-platinum",
+        "seen": "2026-12-04T16:37:35Z",
+        "price": {
+          "fullAmount": null,
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": null,
+          "raw": 0,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "from": "$4.99",
+        "to": null,
+        "commit": "68d90b68ac3642dacaf009378de1ea3283c06948"
+      }
+    },
+    "at": "2026-12-04T16:38:49Z",
+    "digested": [
       "[\"shop\",null]"
     ]
   }
