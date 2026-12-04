@@ -11,9 +11,31 @@
         "key": "blt9824bee996a449de",
         "kind": "banner",
         "slug": "world-of-warcraft-celebration-pass",
+        "title": "This offer won’t last forever. Get  it by  December 7!",
+        "destination": "/product/world-of-warcraft-celebration-pass",
+        "seen": "2026-12-04T19:52:43Z",
+        "button": "Buy Now",
+        "product": null,
+        "what": "changed",
+        "changed": [
+          "subHeadline"
+        ],
+        "from": {
+          "subHeadline": "This offer won’t last forever. Get it by December 7!"
+        },
+        "to": {
+          "subHeadline": "This offer won’t last forever. Get  it by  December 7!"
+        },
+        "commit": "fedd839fa6d9f22e7a8938f96cb8c9485dac27e1"
+      },
+      "us": {
+        "type": "banner",
+        "key": "blt9824bee996a449de",
+        "kind": "banner",
+        "slug": "world-of-warcraft-celebration-pass",
         "title": "This offer won’t last forever. Get it by December 7!",
         "destination": "/product/world-of-warcraft-celebration-pass",
-        "seen": "2026-12-04T19:42:34Z",
+        "seen": "2026-12-04T19:52:43Z",
         "button": "Buy Now",
         "product": null,
         "what": "changed",
@@ -26,10 +48,89 @@
         "to": {
           "subHeadline": "This offer won’t last forever. Get it by December 7!"
         },
-        "commit": "5abaf752cae1a29cfd1e8da039b12ee339844865"
+        "commit": "7d2b3f88d231f789766a17265858895bb0a664a6"
       }
     },
     "at": "2026-12-04T19:43:12Z",
-    "digested": []
+    "digested": [],
+    "lines": [
+      {
+        "seen": "2026-12-04T19:42:34Z",
+        "changes": {
+          "eu": {
+            "type": "banner",
+            "key": "blt9824bee996a449de",
+            "kind": "banner",
+            "slug": "world-of-warcraft-celebration-pass",
+            "title": "This offer won’t last forever. Get it by December 7!",
+            "destination": "/product/world-of-warcraft-celebration-pass",
+            "seen": "2026-12-04T19:42:34Z",
+            "button": "Buy Now",
+            "product": null,
+            "what": "changed",
+            "changed": [
+              "subHeadline"
+            ],
+            "from": {
+              "subHeadline": "Celebrate WoW: Forever with a special price on 365 days of WoW Game Time!"
+            },
+            "to": {
+              "subHeadline": "This offer won’t last forever. Get it by December 7!"
+            },
+            "commit": "5abaf752cae1a29cfd1e8da039b12ee339844865"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-04T19:52:43Z",
+        "changes": {
+          "eu": {
+            "type": "banner",
+            "key": "blt9824bee996a449de",
+            "kind": "banner",
+            "slug": "world-of-warcraft-celebration-pass",
+            "title": "This offer won’t last forever. Get  it by  December 7!",
+            "destination": "/product/world-of-warcraft-celebration-pass",
+            "seen": "2026-12-04T19:52:43Z",
+            "button": "Buy Now",
+            "product": null,
+            "what": "changed",
+            "changed": [
+              "subHeadline"
+            ],
+            "from": {
+              "subHeadline": "This offer won’t last forever. Get it by December 7!"
+            },
+            "to": {
+              "subHeadline": "This offer won’t last forever. Get  it by  December 7!"
+            },
+            "commit": "fedd839fa6d9f22e7a8938f96cb8c9485dac27e1"
+          },
+          "us": {
+            "type": "banner",
+            "key": "blt9824bee996a449de",
+            "kind": "banner",
+            "slug": "world-of-warcraft-celebration-pass",
+            "title": "This offer won’t last forever. Get it by December 7!",
+            "destination": "/product/world-of-warcraft-celebration-pass",
+            "seen": "2026-12-04T19:52:43Z",
+            "button": "Buy Now",
+            "product": null,
+            "what": "changed",
+            "changed": [
+              "subHeadline"
+            ],
+            "from": {
+              "subHeadline": "Celebrate WoW: Forever with a special price on 365 days of WoW Game Time!"
+            },
+            "to": {
+              "subHeadline": "This offer won’t last forever. Get it by December 7!"
+            },
+            "commit": "7d2b3f88d231f789766a17265858895bb0a664a6"
+          }
+        }
+      }
+    ],
+    "paired": true
   }
 ]
