@@ -1657,6 +1657,63 @@
       "first_seen": "2026-12-04T21:42:49Z",
       "status": "listed",
       "misses": 0
+    },
+    "p:1453850": {
+      "key": "p:1453850",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "diablo-iv-fathers-conceit",
+      "title": "Father's Conceit",
+      "description": "Bundle (6 items) | Necromancer",
+      "categoryId": null,
+      "itemId": 1453850,
+      "productIds": [
+        1453832,
+        1453835,
+        1453834,
+        1453831,
+        1453830,
+        1453833
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/diablo-iv/items/1453850/fathers-conceit",
+      "image": "//catalog.blzstatic.com//6b/38cb91ebffdafb2616c73c9d26366e56-Bundle_ArmorVar_nec_stor188_Splash.png",
+      "sections": [
+        "Father's Judgement"
+      ],
+      "badge": null,
+      "price": null,
+      "expiresAtMs": null,
+      "first_seen": "2026-12-04T21:47:32Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:1708960": {
+      "key": "p:1708960",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "diablo-iv-fathers-blasphemy",
+      "title": "Father's Blasphemy",
+      "description": "Bundle (3 items) | Mount",
+      "categoryId": null,
+      "itemId": 1708960,
+      "productIds": [
+        1708957,
+        1708956,
+        1708958
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/diablo-iv/items/1708960/fathers-blasphemy",
+      "image": "//catalog.blzstatic.com//f8f/e8ce76001299729ab6f0259cf8a8fca3-18fcb334d7fc2644ee26471fdddf1c71.png",
+      "sections": [
+        "Father's Judgement"
+      ],
+      "badge": null,
+      "price": null,
+      "expiresAtMs": null,
+      "first_seen": "2026-12-04T21:47:32Z",
+      "status": "listed",
+      "misses": 0
     }
   },
   "suspect": false
