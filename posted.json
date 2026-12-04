@@ -1,61 +1,5 @@
 [
   {
-    "type": "banner",
-    "family": "world-of-warcraft-forever",
-    "key": "blt9824bee996a449de",
-    "slug": "world-of-warcraft-celebration-pass",
-    "seen": "2026-12-04T19:57:53Z",
-    "changes": {
-      "eu": {
-        "type": "banner",
-        "key": "blt9824bee996a449de",
-        "kind": "banner",
-        "slug": "world-of-warcraft-celebration-pass",
-        "title": "This offer won’t last forever. Get it by December 7!",
-        "destination": "/product/world-of-warcraft-celebration-pass",
-        "seen": "2026-12-04T19:57:53Z",
-        "button": "Buy Now",
-        "product": null,
-        "what": "changed",
-        "changed": [
-          "subHeadline"
-        ],
-        "from": {
-          "subHeadline": "This offer won’t last forever. Get  it by  December 7!"
-        },
-        "to": {
-          "subHeadline": "This offer won’t last forever. Get it by December 7!"
-        },
-        "commit": "da6267b9cce4ff6452ae686a708ab8a96cfeb82a"
-      },
-      "us": {
-        "type": "banner",
-        "key": "blt9824bee996a449de",
-        "kind": "banner",
-        "slug": "world-of-warcraft-celebration-pass",
-        "title": "This offer won’t last forever. Get it by December 7!",
-        "destination": "/product/world-of-warcraft-celebration-pass",
-        "seen": "2026-12-04T19:57:53Z",
-        "button": "Buy Now",
-        "product": null,
-        "what": "changed",
-        "changed": [
-          "subHeadline"
-        ],
-        "from": {
-          "subHeadline": "This offer won’t last forever. Get  it by  December 7!"
-        },
-        "to": {
-          "subHeadline": "This offer won’t last forever. Get it by December 7!"
-        },
-        "commit": "5020cfa0e1155c03fefccd4b81483951ad039404"
-      }
-    },
-    "at": "2026-12-04T19:58:28Z",
-    "digested": [],
-    "paired": true
-  },
-  {
     "type": "new",
     "family": "diablo-iv",
     "key": "p:1968858",
@@ -767,6 +711,62 @@
       "[\"feed\",\"diablo-4-news\"]",
       "[\"shop\",null]"
     ],
+    "paired": true
+  },
+  {
+    "type": "banner",
+    "family": "world-of-warcraft",
+    "key": "blt9824bee996a449de",
+    "slug": "world-of-warcraft-celebration-pass",
+    "seen": "2026-12-04T20:32:37Z",
+    "changes": {
+      "eu": {
+        "type": "banner",
+        "key": "blt9824bee996a449de",
+        "kind": "banner",
+        "slug": "world-of-warcraft-celebration-pass",
+        "title": "This offer won’t last forever. Get  it by  December 7!",
+        "destination": "/product/world-of-warcraft-celebration-pass",
+        "seen": "2026-12-04T20:32:37Z",
+        "button": "Buy Now",
+        "product": null,
+        "what": "changed",
+        "changed": [
+          "subHeadline"
+        ],
+        "from": {
+          "subHeadline": "This offer won’t last forever. Get it by December 7!"
+        },
+        "to": {
+          "subHeadline": "This offer won’t last forever. Get  it by  December 7!"
+        },
+        "commit": "57664a9d6c496c05dc9e712083c5f475274ab2e1"
+      },
+      "us": {
+        "type": "banner",
+        "key": "blt9824bee996a449de",
+        "kind": "banner",
+        "slug": "world-of-warcraft-celebration-pass",
+        "title": "This offer won’t last forever. Get  it by  December 7!",
+        "destination": "/product/world-of-warcraft-celebration-pass",
+        "seen": "2026-12-04T20:32:37Z",
+        "button": "Buy Now",
+        "product": null,
+        "what": "changed",
+        "changed": [
+          "subHeadline"
+        ],
+        "from": {
+          "subHeadline": "This offer won’t last forever. Get it by December 7!"
+        },
+        "to": {
+          "subHeadline": "This offer won’t last forever. Get  it by  December 7!"
+        },
+        "commit": "34a25e1f3fe3fb8db6e3cea238db5514d07fa7a9"
+      }
+    },
+    "at": "2026-12-04T20:33:14Z",
+    "digested": [],
     "paired": true
   }
 ]
