@@ -1,8 +1,4 @@
 {
-  "eu/overwatch": {
-    "failures": 1,
-    "since": "2026-12-05T08:18:21Z"
-  },
   "eu/starcraft-ii": {
     "failures": 3,
     "since": "2026-10-14T19:02:45Z"
