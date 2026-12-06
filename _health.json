@@ -1,8 +1,4 @@
 {
-  "eu/diablo-iii": {
-    "failures": 1,
-    "since": "2026-12-06T08:38:08Z"
-  },
   "eu/starcraft-ii": {
     "failures": 3,
     "since": "2026-10-14T19:02:45Z"
