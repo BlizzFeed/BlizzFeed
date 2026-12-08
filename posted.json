@@ -2266,12 +2266,32 @@
           "discountId": null
         },
         "commit": "f092142ee3b2e1378482a54a03d81f93e8746452"
+      },
+      "us": {
+        "type": "gone",
+        "key": "bltfb92efc84283a2a5",
+        "kind": "item",
+        "slug": "overwatch-battle-pass",
+        "title": "Overwatch® Premium Battle Pass: Season 5",
+        "destination": "/product/overwatch-battle-pass?p=2129810",
+        "seen": "2026-12-08T19:18:52Z",
+        "price": {
+          "fullAmount": null,
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": null,
+          "raw": 0,
+          "labelFormat": "Learn More",
+          "discountId": null
+        },
+        "commit": "f9b06e1291b8b8864fd36e5f067205860cfe1bb3"
       }
     },
     "at": "2026-12-08T19:14:18Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "gone",
@@ -2298,12 +2318,32 @@
           "discountId": null
         },
         "commit": "f092142ee3b2e1378482a54a03d81f93e8746452"
+      },
+      "us": {
+        "type": "gone",
+        "key": "p:2120813",
+        "kind": "item",
+        "slug": "overwatch-lucio-complete-mythic-weapon-skin-bundle",
+        "title": "Lucio - Complete Mythic Weapon Skin Bundle",
+        "destination": "/family/overwatch/items/2120813/lucio-complete-mythic-weapon-skin-bundle",
+        "seen": "2026-12-08T19:18:52Z",
+        "price": {
+          "fullAmount": "$39.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "USD",
+          "raw": 39.99,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "f9b06e1291b8b8864fd36e5f067205860cfe1bb3"
       }
     },
     "at": "2026-12-08T19:14:18Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "gone",
@@ -2330,12 +2370,32 @@
           "discountId": null
         },
         "commit": "f092142ee3b2e1378482a54a03d81f93e8746452"
+      },
+      "us": {
+        "type": "gone",
+        "key": "p:2120797",
+        "kind": "item",
+        "slug": "overwatch-starter-pack-2026-season-5",
+        "title": "Starter Pack 2026: Season 5",
+        "destination": "/family/overwatch/items/2120797/starter-pack-2026-season-5",
+        "seen": "2026-12-08T19:18:52Z",
+        "price": {
+          "fullAmount": "$9.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "USD",
+          "raw": 9.99,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "f9b06e1291b8b8864fd36e5f067205860cfe1bb3"
       }
     },
     "at": "2026-12-08T19:14:18Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "gone",
@@ -2362,12 +2422,32 @@
           "discountId": null
         },
         "commit": "f092142ee3b2e1378482a54a03d81f93e8746452"
+      },
+      "us": {
+        "type": "gone",
+        "key": "blt282829ef6f5dc22e",
+        "kind": "item",
+        "slug": "overwatch-battle-pass",
+        "title": "Premium Battle Pass 2026: Season 5 + 20 Tier Skips",
+        "destination": "/product/overwatch-battle-pass?p=2131879",
+        "seen": "2026-12-08T19:18:52Z",
+        "price": {
+          "fullAmount": null,
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": null,
+          "raw": 0,
+          "labelFormat": "Learn More",
+          "discountId": null
+        },
+        "commit": "f9b06e1291b8b8864fd36e5f067205860cfe1bb3"
       }
     },
     "at": "2026-12-08T19:14:18Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "gone",
@@ -2394,12 +2474,32 @@
           "discountId": null
         },
         "commit": "f092142ee3b2e1378482a54a03d81f93e8746452"
+      },
+      "us": {
+        "type": "gone",
+        "key": "blt8e8034df7b91d08c",
+        "kind": "item",
+        "slug": "2136810",
+        "title": "Taking Reign - Premium Event Pass",
+        "destination": "/family/overwatch/items/2136810",
+        "seen": "2026-12-08T19:18:52Z",
+        "price": {
+          "fullAmount": "1,000 Coins",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "XWC",
+          "raw": 1000,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "commit": "f9b06e1291b8b8864fd36e5f067205860cfe1bb3"
       }
     },
     "at": "2026-12-08T19:14:18Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "gone",
@@ -2426,12 +2526,32 @@
           "discountId": null
         },
         "commit": "f092142ee3b2e1378482a54a03d81f93e8746452"
+      },
+      "us": {
+        "type": "gone",
+        "key": "p:2120801",
+        "kind": "item",
+        "slug": "overwatch-roadhog-complete-mythic-skin-bundle",
+        "title": "Roadhog - Complete Mythic Skin Bundle",
+        "destination": "/family/overwatch/items/2120801/roadhog-complete-mythic-skin-bundle",
+        "seen": "2026-12-08T19:18:52Z",
+        "price": {
+          "fullAmount": "$39.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "USD",
+          "raw": 39.99,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "f9b06e1291b8b8864fd36e5f067205860cfe1bb3"
       }
     },
     "at": "2026-12-08T19:14:18Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "gone",
@@ -2458,12 +2578,32 @@
           "discountId": null
         },
         "commit": "f092142ee3b2e1378482a54a03d81f93e8746452"
+      },
+      "us": {
+        "type": "gone",
+        "key": "p:2142767",
+        "kind": "item",
+        "slug": "overwatch-owcs-world-finals-forged-champion-collection",
+        "title": "OWCS World Finals: Forged Champion Collection",
+        "destination": "/family/overwatch/items/2142767/owcs-world-finals-forged-champion-collection",
+        "seen": "2026-12-08T19:18:52Z",
+        "price": {
+          "fullAmount": "9,500 Coins",
+          "discountAmount": "6,900 Coins",
+          "discountPercentage": 27,
+          "currency": "XWC",
+          "raw": 6900,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "f9b06e1291b8b8864fd36e5f067205860cfe1bb3"
       }
     },
     "at": "2026-12-08T19:14:18Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "gone",
@@ -2490,12 +2630,32 @@
           "discountId": null
         },
         "commit": "f092142ee3b2e1378482a54a03d81f93e8746452"
+      },
+      "us": {
+        "type": "gone",
+        "key": "p:2139879",
+        "kind": "item",
+        "slug": "overwatch-forged-champion",
+        "title": "Forged Champion",
+        "destination": "/family/overwatch/items/2139879/forged-champion",
+        "seen": "2026-12-08T19:18:52Z",
+        "price": {
+          "fullAmount": "1,900 Coins",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "XWC",
+          "raw": 1900,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "f9b06e1291b8b8864fd36e5f067205860cfe1bb3"
       }
     },
     "at": "2026-12-08T19:14:18Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "gone",
@@ -2522,12 +2682,32 @@
           "discountId": null
         },
         "commit": "f092142ee3b2e1378482a54a03d81f93e8746452"
+      },
+      "us": {
+        "type": "gone",
+        "key": "p:2139844",
+        "kind": "item",
+        "slug": "overwatch-forged-champion",
+        "title": "Forged Champion",
+        "destination": "/family/overwatch/items/2139844/forged-champion",
+        "seen": "2026-12-08T19:18:52Z",
+        "price": {
+          "fullAmount": "1,900 Coins",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "XWC",
+          "raw": 1900,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "f9b06e1291b8b8864fd36e5f067205860cfe1bb3"
       }
     },
     "at": "2026-12-08T19:14:18Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "gone",
@@ -2554,12 +2734,32 @@
           "discountId": null
         },
         "commit": "f092142ee3b2e1378482a54a03d81f93e8746452"
+      },
+      "us": {
+        "type": "gone",
+        "key": "p:2139896",
+        "kind": "item",
+        "slug": "overwatch-forged-champion",
+        "title": "Forged Champion",
+        "destination": "/family/overwatch/items/2139896/forged-champion",
+        "seen": "2026-12-08T19:18:52Z",
+        "price": {
+          "fullAmount": "1,900 Coins",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "XWC",
+          "raw": 1900,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "f9b06e1291b8b8864fd36e5f067205860cfe1bb3"
       }
     },
     "at": "2026-12-08T19:14:18Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "gone",
@@ -2586,12 +2786,32 @@
           "discountId": null
         },
         "commit": "f092142ee3b2e1378482a54a03d81f93e8746452"
+      },
+      "us": {
+        "type": "gone",
+        "key": "p:2139880",
+        "kind": "item",
+        "slug": "overwatch-forged-champion",
+        "title": "Forged Champion",
+        "destination": "/family/overwatch/items/2139880/forged-champion",
+        "seen": "2026-12-08T19:18:52Z",
+        "price": {
+          "fullAmount": "1,900 Coins",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "XWC",
+          "raw": 1900,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "f9b06e1291b8b8864fd36e5f067205860cfe1bb3"
       }
     },
     "at": "2026-12-08T19:14:18Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "gone",
@@ -2618,12 +2838,32 @@
           "discountId": null
         },
         "commit": "f092142ee3b2e1378482a54a03d81f93e8746452"
+      },
+      "us": {
+        "type": "gone",
+        "key": "p:2139843",
+        "kind": "item",
+        "slug": "overwatch-forged-champion",
+        "title": "Forged Champion",
+        "destination": "/family/overwatch/items/2139843/forged-champion",
+        "seen": "2026-12-08T19:18:52Z",
+        "price": {
+          "fullAmount": "1,900 Coins",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "XWC",
+          "raw": 1900,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "f9b06e1291b8b8864fd36e5f067205860cfe1bb3"
       }
     },
     "at": "2026-12-08T19:14:18Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "gone",
@@ -2650,11 +2890,231 @@
           "discountId": null
         },
         "commit": "f092142ee3b2e1378482a54a03d81f93e8746452"
+      },
+      "us": {
+        "type": "gone",
+        "key": "p:2027213",
+        "kind": "item",
+        "slug": "overwatch-cozy-mega-bundle",
+        "title": "Cozy Mega Bundle",
+        "destination": "/family/overwatch/items/2027213/cozy-mega-bundle",
+        "seen": "2026-12-08T19:18:52Z",
+        "price": {
+          "fullAmount": "14,600 Coins",
+          "discountAmount": "5,900 Coins",
+          "discountPercentage": 59,
+          "currency": "XWC",
+          "raw": 5900,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "f9b06e1291b8b8864fd36e5f067205860cfe1bb3"
       }
     },
     "at": "2026-12-08T19:14:18Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
+  },
+  {
+    "type": "banner",
+    "family": "overwatch",
+    "key": "blt6e8eedf81ad0d2f5",
+    "slug": null,
+    "seen": "2026-12-08T19:18:52Z",
+    "changes": {
+      "eu": {
+        "type": "banner",
+        "key": "blt6e8eedf81ad0d2f5",
+        "kind": "banner",
+        "slug": null,
+        "title": "Sink your teeth into the Ultimate Battle Pass!",
+        "destination": "/family/overwatch/items/2120799",
+        "seen": "2026-12-08T19:18:52Z",
+        "button": "Buy Now",
+        "product": null,
+        "what": "removed",
+        "commit": "e22f3c40f1c703890abd50fab0c88268a1759603"
+      },
+      "us": {
+        "type": "banner",
+        "key": "blt6e8eedf81ad0d2f5",
+        "kind": "banner",
+        "slug": null,
+        "title": "Sink your teeth into the Ultimate Battle Pass!",
+        "destination": "/family/overwatch/items/2120799",
+        "seen": "2026-12-08T19:18:52Z",
+        "button": "Buy Now",
+        "product": null,
+        "what": "removed",
+        "commit": "f9b06e1291b8b8864fd36e5f067205860cfe1bb3"
+      }
+    },
+    "at": "2026-12-08T19:19:29Z",
+    "digested": [
+      "[\"shop\",null]"
+    ],
+    "paired": true
+  },
+  {
+    "type": "banner",
+    "family": "overwatch",
+    "key": "blteb5e2eb406ef1b34",
+    "slug": null,
+    "seen": "2026-12-08T19:18:52Z",
+    "changes": {
+      "eu": {
+        "type": "banner",
+        "key": "blteb5e2eb406ef1b34",
+        "kind": "banner",
+        "slug": null,
+        "title": "Darkness descends with the Premium Battle Pass",
+        "destination": "/family/overwatch/items/2129810",
+        "seen": "2026-12-08T19:18:52Z",
+        "button": "Buy Now",
+        "product": null,
+        "what": "removed",
+        "commit": "e22f3c40f1c703890abd50fab0c88268a1759603"
+      },
+      "us": {
+        "type": "banner",
+        "key": "blteb5e2eb406ef1b34",
+        "kind": "banner",
+        "slug": null,
+        "title": "Darkness descends with the Premium Battle Pass",
+        "destination": "/family/overwatch/items/2129810",
+        "seen": "2026-12-08T19:18:52Z",
+        "button": "Buy Now",
+        "product": null,
+        "what": "removed",
+        "commit": "f9b06e1291b8b8864fd36e5f067205860cfe1bb3"
+      }
+    },
+    "at": "2026-12-08T19:19:29Z",
+    "digested": [
+      "[\"shop\",null]"
+    ],
+    "paired": true
+  },
+  {
+    "type": "banner",
+    "family": "overwatch",
+    "key": "blt43ef79f680f79034",
+    "slug": null,
+    "seen": "2026-12-08T19:18:52Z",
+    "changes": {
+      "eu": {
+        "type": "banner",
+        "key": "blt43ef79f680f79034",
+        "kind": "banner",
+        "slug": null,
+        "title": "Get a head start with the Starter Pack!",
+        "destination": "/family/overwatch/items/2120797",
+        "seen": "2026-12-08T19:18:52Z",
+        "button": "Buy Now",
+        "product": null,
+        "what": "removed",
+        "commit": "e22f3c40f1c703890abd50fab0c88268a1759603"
+      },
+      "us": {
+        "type": "banner",
+        "key": "blt43ef79f680f79034",
+        "kind": "banner",
+        "slug": null,
+        "title": "Get a head start with the Starter Pack!",
+        "destination": "/family/overwatch/items/2120797",
+        "seen": "2026-12-08T19:18:52Z",
+        "button": "Buy Now",
+        "product": null,
+        "what": "removed",
+        "commit": "f9b06e1291b8b8864fd36e5f067205860cfe1bb3"
+      }
+    },
+    "at": "2026-12-08T19:19:29Z",
+    "digested": [
+      "[\"shop\",null]"
+    ],
+    "paired": true
+  },
+  {
+    "type": "banner",
+    "family": "overwatch",
+    "key": "bltb9394563e69b665d",
+    "slug": null,
+    "seen": "2026-12-08T19:18:52Z",
+    "changes": {
+      "eu": {
+        "type": "banner",
+        "key": "bltb9394563e69b665d",
+        "kind": "banner",
+        "slug": null,
+        "title": "Get the Taking Reign Premium Event Pass today!",
+        "destination": "/family/overwatch/items/2136810",
+        "seen": "2026-12-08T19:18:52Z",
+        "button": "Buy Now",
+        "product": null,
+        "what": "removed",
+        "commit": "e22f3c40f1c703890abd50fab0c88268a1759603"
+      },
+      "us": {
+        "type": "banner",
+        "key": "bltb9394563e69b665d",
+        "kind": "banner",
+        "slug": null,
+        "title": "Get the Taking Reign Premium Event Pass today!",
+        "destination": "/family/overwatch/items/2136810",
+        "seen": "2026-12-08T19:18:52Z",
+        "button": "Buy Now",
+        "product": null,
+        "what": "removed",
+        "commit": "f9b06e1291b8b8864fd36e5f067205860cfe1bb3"
+      }
+    },
+    "at": "2026-12-08T19:19:29Z",
+    "digested": [
+      "[\"shop\",null]"
+    ],
+    "paired": true
+  },
+  {
+    "type": "banner",
+    "family": "overwatch",
+    "key": "blt7002d93d259e8fdf",
+    "slug": null,
+    "seen": "2026-12-08T19:18:52Z",
+    "changes": {
+      "eu": {
+        "type": "banner",
+        "key": "blt7002d93d259e8fdf",
+        "kind": "banner",
+        "slug": null,
+        "title": "Get the complete Mythic Necrotic Knight Roadhog Hero Skin!",
+        "destination": "/family/overwatch/items/2120801",
+        "seen": "2026-12-08T19:18:52Z",
+        "button": "Buy Now",
+        "product": null,
+        "what": "removed",
+        "commit": "e22f3c40f1c703890abd50fab0c88268a1759603"
+      },
+      "us": {
+        "type": "banner",
+        "key": "blt7002d93d259e8fdf",
+        "kind": "banner",
+        "slug": null,
+        "title": "Get the complete Mythic Necrotic Knight Roadhog Hero Skin!",
+        "destination": "/family/overwatch/items/2120801",
+        "seen": "2026-12-08T19:18:52Z",
+        "button": "Buy Now",
+        "product": null,
+        "what": "removed",
+        "commit": "f9b06e1291b8b8864fd36e5f067205860cfe1bb3"
+      }
+    },
+    "at": "2026-12-08T19:19:29Z",
+    "digested": [
+      "[\"shop\",null]"
+    ],
+    "paired": true
   }
 ]
