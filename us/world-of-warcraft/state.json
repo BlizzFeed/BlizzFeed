@@ -6141,8 +6141,9 @@
         "Banner"
       ],
       "first_seen": "2026-11-25T18:16:36Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-08T18:13:38Z"
     },
     "blt99a31915993a5e03": {
       "key": "blt99a31915993a5e03",
@@ -6174,6 +6175,26 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T18:08:25Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "blt8d6ed5662f4ccd8d": {
+      "key": "blt8d6ed5662f4ccd8d",
+      "kind": "banner",
+      "cmsId": "blt8d6ed5662f4ccd8d",
+      "slug": "world-of-warcraft-celebration-bundle",
+      "itemId": null,
+      "title": "Embrace the spirit of exploration with themed transmogs and mounts!",
+      "productPageName": null,
+      "headline": "",
+      "subHeadline": "Embrace the spirit of exploration with themed transmogs and mounts!",
+      "buttonText": "Buy Now",
+      "destination": "/product/world-of-warcraft-celebration-bundle",
+      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt3629c6d65ab304e3/6b1088d2be9b1057c7006600/shop_carousel_30th_bundle_wow_desktop.jpg",
+      "sections": [
+        "Banner"
+      ],
+      "first_seen": "2026-12-08T18:13:38Z",
       "status": "listed",
       "misses": 0
     }
