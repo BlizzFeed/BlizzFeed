@@ -59,8 +59,9 @@
         "Banner"
       ],
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-08T19:18:52Z"
     },
     "blteb5e2eb406ef1b34": {
       "key": "blteb5e2eb406ef1b34",
@@ -79,8 +80,9 @@
         "Banner"
       ],
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-08T19:18:52Z"
     },
     "blt43ef79f680f79034": {
       "key": "blt43ef79f680f79034",
@@ -99,8 +101,9 @@
         "Banner"
       ],
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-08T19:18:52Z"
     },
     "blt48fc65f0648d6503": {
       "key": "blt48fc65f0648d6503",
@@ -2689,8 +2692,9 @@
         "Banner"
       ],
       "first_seen": "2026-11-03T19:09:00Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-08T19:18:52Z"
     },
     "blt7002d93d259e8fdf": {
       "key": "blt7002d93d259e8fdf",
@@ -2709,8 +2713,9 @@
         "Banner"
       ],
       "first_seen": "2026-11-03T19:09:00Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-08T19:18:52Z"
     },
     "blt8e8034df7b91d08c": {
       "key": "blt8e8034df7b91d08c",
@@ -5541,7 +5546,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:08:47Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     }
   },
   "suspect": false
