@@ -124,8 +124,9 @@
         "Banner"
       ],
       "first_seen": "2026-11-25T18:06:36Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-08T18:13:38Z"
     },
     "bltcca36c6fbda4e4bd": {
       "key": "bltcca36c6fbda4e4bd",
