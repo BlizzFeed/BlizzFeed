@@ -60,7 +60,7 @@
       ],
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "blteb5e2eb406ef1b34": {
       "key": "blteb5e2eb406ef1b34",
@@ -80,7 +80,7 @@
       ],
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "blt43ef79f680f79034": {
       "key": "blt43ef79f680f79034",
@@ -100,7 +100,7 @@
       ],
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "blt48fc65f0648d6503": {
       "key": "blt48fc65f0648d6503",
@@ -292,8 +292,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "missing",
-      "misses": 2
+      "status": "unlisted",
+      "misses": 3
     },
     "bltfb92efc84283a2a5": {
       "key": "bltfb92efc84283a2a5",
@@ -325,8 +325,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-08T19:13:37Z"
     },
     "p:2120813": {
       "key": "p:2120813",
@@ -359,8 +360,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-08T19:13:37Z"
     },
     "p:2120797": {
       "key": "p:2120797",
@@ -392,8 +394,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-08T19:13:37Z"
     },
     "blt282829ef6f5dc22e": {
       "key": "blt282829ef6f5dc22e",
@@ -425,8 +428,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-08T19:13:37Z"
     },
     "p:2115730": {
       "key": "p:2115730",
@@ -2686,7 +2690,7 @@
       ],
       "first_seen": "2026-11-03T19:09:00Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "blt7002d93d259e8fdf": {
       "key": "blt7002d93d259e8fdf",
@@ -2706,7 +2710,7 @@
       ],
       "first_seen": "2026-11-03T19:09:00Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "blt8e8034df7b91d08c": {
       "key": "blt8e8034df7b91d08c",
@@ -2738,8 +2742,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-11-03T19:09:00Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-08T19:13:37Z"
     },
     "p:2120801": {
       "key": "p:2120801",
@@ -2771,8 +2776,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-11-03T19:09:00Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-08T19:13:37Z"
     },
     "p:2145338": {
       "key": "p:2145338",
@@ -4015,8 +4021,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-11-17T19:06:24Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-08T19:13:37Z"
     },
     "p:2139879": {
       "key": "p:2139879",
@@ -4048,8 +4055,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-11-17T19:06:24Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-08T19:13:37Z"
     },
     "p:2139844": {
       "key": "p:2139844",
@@ -4081,8 +4089,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-11-17T19:06:24Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-08T19:13:37Z"
     },
     "p:2139896": {
       "key": "p:2139896",
@@ -4114,8 +4123,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-11-17T19:06:24Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-08T19:13:37Z"
     },
     "p:2139880": {
       "key": "p:2139880",
@@ -4147,8 +4157,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-11-17T19:06:24Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-08T19:13:37Z"
     },
     "p:2139843": {
       "key": "p:2139843",
@@ -4180,8 +4191,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-11-17T19:06:24Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-08T19:13:37Z"
     },
     "p:2027213": {
       "key": "p:2027213",
@@ -4233,8 +4245,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-11-17T19:06:24Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-08T19:13:37Z"
     },
     "bltbdffac9c668d06f1": {
       "key": "bltbdffac9c668d06f1",
@@ -4306,7 +4319,8 @@
       "destination": "/product/overwatch-ultimate-bundle?p=2139872",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt22b5d1d14768e5e6/6b131c1b03215fbae037ea62/shop_browsing_card_ow_26_s6_ubp.png",
       "sections": [
-        "Featured"
+        "Featured",
+        "Seasonal Offers"
       ],
       "badge": "New",
       "price": {
@@ -4339,7 +4353,8 @@
       "destination": "/product/overwatch-battle-pass?p=2145940",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt8bc2beccd4f554fc/6b131d72808b193ceabb2a10/shop_browsing_card_ow_26_s6_pbp.png",
       "sections": [
-        "Featured"
+        "Featured",
+        "Seasonal Offers"
       ],
       "badge": "New",
       "price": {
@@ -4372,7 +4387,8 @@
       "destination": "/family/overwatch/items/2139874",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/bltf3955fb2473b0bac/6b1314a3b9047b27e3a014ee/shop_browsing_card_ow_26_s6_mythicweapon.png",
       "sections": [
-        "Featured"
+        "Featured",
+        "Seasonal Offers"
       ],
       "badge": "New",
       "price": {
@@ -4405,7 +4421,8 @@
       "destination": "/family/overwatch/items/2139873",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt1e79500c0b4cbde4/6b1314a4a8a3272777c10eb1/shop_browsing_card_ow_26_s6_starter.png",
       "sections": [
-        "Featured"
+        "Featured",
+        "Seasonal Offers"
       ],
       "badge": "New",
       "price": {
@@ -4452,8 +4469,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:03:37Z",
-      "status": "missing",
-      "misses": 1
+      "status": "listed",
+      "misses": 0
     },
     "p:2160168": {
       "key": "p:2160168",
@@ -5523,8 +5540,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:08:47Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     }
   },
   "suspect": false
