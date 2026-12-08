@@ -3116,5 +3116,35 @@
       "[\"shop\",null]"
     ],
     "paired": true
+  },
+  {
+    "type": "gone",
+    "family": "overwatch",
+    "key": "p:2129810",
+    "slug": "overwatch-premium-battle-pass-2026-season-5",
+    "seen": "2026-12-08T19:23:33Z",
+    "changes": {
+      "eu": {
+        "type": "gone",
+        "key": "p:2129810",
+        "kind": "item",
+        "slug": "overwatch-premium-battle-pass-2026-season-5",
+        "title": "Premium Battle Pass 2026: Season 5",
+        "destination": "/family/overwatch/items/2129810/premium-battle-pass-2026-season-5",
+        "seen": "2026-12-08T19:23:33Z",
+        "price": {
+          "fullAmount": "1,000 Coins",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "XWC",
+          "raw": 1000,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "7002492a703f9a5d054cdae55369e85d6ab85987"
+      }
+    },
+    "at": "2026-12-08T19:24:12Z",
+    "digested": []
   }
 ]
