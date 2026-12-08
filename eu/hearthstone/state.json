@@ -4098,8 +4098,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-11-10T18:20:26Z",
-      "status": "unlisted",
-      "misses": 3
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-08T18:03:36Z"
     },
     "p:2136774": {
       "key": "p:2136774",
@@ -4264,8 +4265,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-01T18:47:44Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "p:2151554": {
       "key": "p:2151554",
@@ -4289,8 +4290,8 @@
       "price": null,
       "expiresAtMs": null,
       "first_seen": "2026-12-01T18:47:44Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "p:2152865": {
       "key": "p:2152865",
@@ -4323,6 +4324,98 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-01T18:47:44Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "blt50adba70ce012e09": {
+      "key": "blt50adba70ce012e09",
+      "kind": "item",
+      "cmsId": "blt50adba70ce012e09",
+      "slug": "hearthstone-celebration-bundles",
+      "title": "Hearthstone® Celebration Bundle",
+      "description": "Bundles",
+      "categoryId": "bundles",
+      "itemId": null,
+      "productIds": [
+        2155174
+      ],
+      "subscriptionIds": [],
+      "destination": "/product/hearthstone-celebration-bundles?p=2155174",
+      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/bltc9a68f518b0b8ee9/6b0daf6558c18d23179e2e9a/shop_card_30th_bundle_hs.jpg",
+      "sections": [
+        "Limited Time Bundles",
+        "Web Offers"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "€24.99",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "EUR",
+        "raw": 24.99,
+        "labelFormat": "",
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-08T18:03:36Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:2148025": {
+      "key": "p:2148025",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "hearthstone-diamond-ebon-blade-whitemane-bundle",
+      "title": "Hearthstone®: Diamond Ebon Blade Whitemane Bundle",
+      "description": "",
+      "categoryId": null,
+      "itemId": 2148025,
+      "productIds": [
+        2148025
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/hearthstone/items/2148025/diamond-ebon-blade-whitemane-bundle",
+      "image": "//catalog.blzstatic.com//f90/7e526dce657674a31642b9a45e85c7e1-HS_37p2_DiamondEbonBlade_BlogLZO01.png",
+      "sections": [
+        "Web Offers"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "€24.99",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "EUR",
+        "raw": 24.99,
+        "labelFormat": null,
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-08T18:03:36Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:2151574": {
+      "key": "p:2151574",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "hearthstone-free-battlenet-shop-gift",
+      "title": "Free Battle.net® Shop Gift!",
+      "description": "",
+      "categoryId": null,
+      "itemId": 2151574,
+      "productIds": [
+        2151574
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/hearthstone/items/2151574/free-battlenet-shop-gift",
+      "image": "//catalog.blzstatic.com//fb4/a61332c8dc25665a73f24b41d25ad74b-HS_37p0_BNet_SpecialOffers_FreeWeeklyRewards_BattleNet_Shop_Product_Cards_RandomRare-1920X1080_.png",
+      "sections": [
+        "Web Offers"
+      ],
+      "badge": null,
+      "price": null,
+      "expiresAtMs": null,
+      "first_seen": "2026-12-08T18:03:36Z",
       "status": "listed",
       "misses": 0
     }
