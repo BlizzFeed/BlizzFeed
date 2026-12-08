@@ -5545,8 +5545,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:08:47Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-08T19:23:33Z"
     }
   },
   "suspect": false
