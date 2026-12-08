@@ -59,8 +59,8 @@
         "Banner"
       ],
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "blteb5e2eb406ef1b34": {
       "key": "blteb5e2eb406ef1b34",
@@ -79,8 +79,8 @@
         "Banner"
       ],
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "blt43ef79f680f79034": {
       "key": "blt43ef79f680f79034",
@@ -99,8 +99,8 @@
         "Banner"
       ],
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "blt48fc65f0648d6503": {
       "key": "blt48fc65f0648d6503",
@@ -293,7 +293,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "bltfb92efc84283a2a5": {
       "key": "bltfb92efc84283a2a5",
@@ -326,7 +326,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "p:2120813": {
       "key": "p:2120813",
@@ -360,7 +360,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "p:2120797": {
       "key": "p:2120797",
@@ -393,7 +393,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "blt282829ef6f5dc22e": {
       "key": "blt282829ef6f5dc22e",
@@ -426,7 +426,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "p:2115730": {
       "key": "p:2115730",
@@ -2685,8 +2685,8 @@
         "Banner"
       ],
       "first_seen": "2026-11-03T19:09:00Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "blt7002d93d259e8fdf": {
       "key": "blt7002d93d259e8fdf",
@@ -2705,8 +2705,8 @@
         "Banner"
       ],
       "first_seen": "2026-11-03T19:09:00Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "blt8e8034df7b91d08c": {
       "key": "blt8e8034df7b91d08c",
@@ -2739,7 +2739,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-11-03T19:09:00Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "p:2120801": {
       "key": "p:2120801",
@@ -2772,7 +2772,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-11-03T19:09:00Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "p:2145338": {
       "key": "p:2145338",
@@ -4016,7 +4016,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-11-17T19:06:24Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "p:2139879": {
       "key": "p:2139879",
@@ -4049,7 +4049,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-11-17T19:06:24Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "p:2139844": {
       "key": "p:2139844",
@@ -4082,7 +4082,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-11-17T19:06:24Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "p:2139896": {
       "key": "p:2139896",
@@ -4115,7 +4115,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-11-17T19:06:24Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "p:2139880": {
       "key": "p:2139880",
@@ -4148,7 +4148,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-11-17T19:06:24Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "p:2139843": {
       "key": "p:2139843",
@@ -4181,7 +4181,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-11-17T19:06:24Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "p:2027213": {
       "key": "p:2027213",
@@ -4234,7 +4234,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-11-17T19:06:24Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "bltbdffac9c668d06f1": {
       "key": "bltbdffac9c668d06f1",
@@ -4306,8 +4306,7 @@
       "destination": "/product/overwatch-ultimate-bundle?p=2139872",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt22b5d1d14768e5e6/6b131c1b03215fbae037ea62/shop_browsing_card_ow_26_s6_ubp.png",
       "sections": [
-        "Featured",
-        "Seasonal Offers"
+        "Featured"
       ],
       "badge": "New",
       "price": {
@@ -4340,8 +4339,7 @@
       "destination": "/product/overwatch-battle-pass?p=2145940",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt8bc2beccd4f554fc/6b131d72808b193ceabb2a10/shop_browsing_card_ow_26_s6_pbp.png",
       "sections": [
-        "Featured",
-        "Seasonal Offers"
+        "Featured"
       ],
       "badge": "New",
       "price": {
@@ -4374,8 +4372,7 @@
       "destination": "/family/overwatch/items/2139874",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/bltf3955fb2473b0bac/6b1314a3b9047b27e3a014ee/shop_browsing_card_ow_26_s6_mythicweapon.png",
       "sections": [
-        "Featured",
-        "Seasonal Offers"
+        "Featured"
       ],
       "badge": "New",
       "price": {
@@ -4408,8 +4405,7 @@
       "destination": "/family/overwatch/items/2139873",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt1e79500c0b4cbde4/6b1314a4a8a3272777c10eb1/shop_browsing_card_ow_26_s6_starter.png",
       "sections": [
-        "Featured",
-        "Seasonal Offers"
+        "Featured"
       ],
       "badge": "New",
       "price": {
@@ -4456,8 +4452,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:03:37Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "p:2160168": {
       "key": "p:2160168",
@@ -5414,6 +5410,119 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:03:37Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "blt19060b76f0154b1d": {
+      "key": "blt19060b76f0154b1d",
+      "kind": "banner",
+      "cmsId": "blt19060b76f0154b1d",
+      "slug": null,
+      "itemId": 2139872,
+      "title": "Keep the holiday cheer going with the Ultimate Battle Pass!",
+      "productPageName": null,
+      "headline": "",
+      "subHeadline": "Keep the holiday cheer going with the Ultimate Battle Pass!",
+      "buttonText": "Buy Now",
+      "destination": "/family/overwatch/items/2139872",
+      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt4cce9e96290de7bf/6b13138cbe9b10ead00068cb/shop_carousel_ow_26_s6_ubp_desktop.png",
+      "sections": [
+        "Banner"
+      ],
+      "first_seen": "2026-12-08T19:08:47Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "blta10a1b2b35e80079": {
+      "key": "blta10a1b2b35e80079",
+      "kind": "banner",
+      "cmsId": "blta10a1b2b35e80079",
+      "slug": null,
+      "itemId": 2145940,
+      "title": "Pass the presents with the Premium Battle Pass",
+      "productPageName": null,
+      "headline": "",
+      "subHeadline": "Pass the presents with the Premium Battle Pass",
+      "buttonText": "Buy Now",
+      "destination": "/family/overwatch/items/2145940",
+      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt0089ced87c673e62/6b184a2ea8a32771c6c10ee3/shop_carousel_ow_26_s6_pbp_desktop_(1).png",
+      "sections": [
+        "Banner"
+      ],
+      "first_seen": "2026-12-08T19:08:47Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "bltf6fd62830fb4e60d": {
+      "key": "bltf6fd62830fb4e60d",
+      "kind": "banner",
+      "cmsId": "bltf6fd62830fb4e60d",
+      "slug": null,
+      "itemId": 2139873,
+      "title": "Get a head start with the Starter Pack!",
+      "productPageName": null,
+      "headline": "",
+      "subHeadline": "Get a head start with the Starter Pack!",
+      "buttonText": "Buy Now",
+      "destination": "/family/overwatch/items/2139873",
+      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blta33d599693622050/6b13130cb9047bab8ca014e8/shop_carousel_ow_26_s6_starter_desktop.png",
+      "sections": [
+        "Banner"
+      ],
+      "first_seen": "2026-12-08T19:08:47Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "blt452e4122cb67c465": {
+      "key": "blt452e4122cb67c465",
+      "kind": "banner",
+      "cmsId": "blt452e4122cb67c465",
+      "slug": null,
+      "itemId": 2139874,
+      "title": "Complete Mythic Nova Reactor Zarya Weapon Skin Bundle now available!",
+      "productPageName": null,
+      "headline": "",
+      "subHeadline": "Complete Mythic Nova Reactor Zarya Weapon Skin Bundle now available!",
+      "buttonText": "Buy Now",
+      "destination": "/family/overwatch/items/2139874",
+      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt801170608f41dea4/6b13113fe60436dba2a6d9a8/shop_carousel_ow_26_s6_mythic_desktop.png",
+      "sections": [
+        "Banner"
+      ],
+      "first_seen": "2026-12-08T19:08:47Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:2129810": {
+      "key": "p:2129810",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "overwatch-premium-battle-pass-2026-season-5",
+      "title": "Premium Battle Pass 2026: Season 5",
+      "description": "",
+      "categoryId": null,
+      "itemId": 2129810,
+      "productIds": [
+        2129810
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/overwatch/items/2129810/premium-battle-pass-2026-season-5",
+      "image": "//catalog.blzstatic.com//fa2/8aee12edf1f5c811990f60f6d3bef242-Web_1920x1080_BattlePassBundle_S251.png",
+      "sections": [
+        "Seasonal Offers"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "1,000 Coins",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "XWC",
+        "raw": 1000,
+        "labelFormat": null,
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-08T19:08:47Z",
       "status": "listed",
       "misses": 0
     }
