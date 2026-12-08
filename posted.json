@@ -2003,10 +2003,30 @@
           "discountId": null
         },
         "commit": "2fd1dd60238a05d6031b87d476f7942694123a5c"
+      },
+      "eu": {
+        "type": "new",
+        "key": "bltd98aba056593430b",
+        "kind": "item",
+        "slug": "diablo-iv-celebration-packs",
+        "title": "Diablo® IV Celebration Packs ",
+        "destination": "/product/diablo-iv-celebration-packs",
+        "seen": "2026-12-08T18:13:38Z",
+        "price": {
+          "fullAmount": "17,500 Platinum",
+          "discountAmount": "5,700 Platinum",
+          "discountPercentage": 67,
+          "currency": "XFB",
+          "raw": 5700,
+          "labelFormat": "From {0}",
+          "discountId": null
+        },
+        "commit": "95fd7b3954b30d8facd22938b2b6959553b92ecc"
       }
     },
     "at": "2026-12-08T18:04:15Z",
-    "digested": []
+    "digested": [],
+    "paired": true
   },
   {
     "type": "banner",
@@ -2027,10 +2047,24 @@
         "product": null,
         "what": "added",
         "commit": "2fd1dd60238a05d6031b87d476f7942694123a5c"
+      },
+      "eu": {
+        "type": "banner",
+        "key": "blt15a4bdd9d41ee1db",
+        "kind": "banner",
+        "slug": "diablo-iv-celebration-packs",
+        "title": "Pick up three Celebration Packs with class cosmetics, mount armor, and more!",
+        "destination": "/product/diablo-iv-celebration-packs",
+        "seen": "2026-12-08T18:13:38Z",
+        "button": "Purchase Now",
+        "product": "Diablo® IV Celebration Packs ",
+        "what": "added",
+        "commit": "95fd7b3954b30d8facd22938b2b6959553b92ecc"
       }
     },
     "at": "2026-12-08T18:04:15Z",
-    "digested": []
+    "digested": [],
+    "paired": true
   },
   {
     "type": "details",
@@ -2097,7 +2131,7 @@
         "slug": "hearthstone-celebration-bundles",
         "title": "Hearthstone® Celebration Bundle",
         "destination": "/product/hearthstone-celebration-bundles?p=2155174",
-        "seen": "2026-12-08T18:08:25Z",
+        "seen": "2026-12-08T18:13:38Z",
         "price": {
           "fullAmount": "$24.99",
           "discountAmount": null,
@@ -2112,19 +2146,378 @@
         ],
         "from": {
           "sections": [
-            "Limited Time Bundles",
-            "Web Offers"
+            "Limited Time Bundles"
           ]
         },
         "to": {
           "sections": [
-            "Limited Time Bundles"
+            "Limited Time Bundles",
+            "Web Offers"
           ]
         },
-        "commit": "36842d4481811db16be1188881eab1e8053c00d9"
+        "commit": "4899ee1f524916689e75b7fd75bc7885af93254d"
       }
     },
     "at": "2026-12-08T18:09:03Z",
+    "digested": [],
+    "lines": [
+      {
+        "seen": "2026-12-08T18:08:25Z",
+        "changes": {
+          "us": {
+            "type": "details",
+            "key": "blt50adba70ce012e09",
+            "kind": "item",
+            "slug": "hearthstone-celebration-bundles",
+            "title": "Hearthstone® Celebration Bundle",
+            "destination": "/product/hearthstone-celebration-bundles?p=2155174",
+            "seen": "2026-12-08T18:08:25Z",
+            "price": {
+              "fullAmount": "$24.99",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "USD",
+              "raw": 24.99,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "changed": [
+              "sections"
+            ],
+            "from": {
+              "sections": [
+                "Limited Time Bundles",
+                "Web Offers"
+              ]
+            },
+            "to": {
+              "sections": [
+                "Limited Time Bundles"
+              ]
+            },
+            "commit": "36842d4481811db16be1188881eab1e8053c00d9"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-08T18:13:38Z",
+        "changes": {
+          "us": {
+            "type": "details",
+            "key": "blt50adba70ce012e09",
+            "kind": "item",
+            "slug": "hearthstone-celebration-bundles",
+            "title": "Hearthstone® Celebration Bundle",
+            "destination": "/product/hearthstone-celebration-bundles?p=2155174",
+            "seen": "2026-12-08T18:13:38Z",
+            "price": {
+              "fullAmount": "$24.99",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "USD",
+              "raw": 24.99,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "changed": [
+              "sections"
+            ],
+            "from": {
+              "sections": [
+                "Limited Time Bundles"
+              ]
+            },
+            "to": {
+              "sections": [
+                "Limited Time Bundles",
+                "Web Offers"
+              ]
+            },
+            "commit": "4899ee1f524916689e75b7fd75bc7885af93254d"
+          }
+        }
+      }
+    ],
+    "paired": true
+  },
+  {
+    "type": "banner",
+    "family": "world-of-warcraft",
+    "key": "blt8d6ed5662f4ccd8d",
+    "slug": "world-of-warcraft-celebration-bundle",
+    "seen": "2026-12-08T18:13:38Z",
+    "changes": {
+      "eu": {
+        "type": "banner",
+        "key": "blt8d6ed5662f4ccd8d",
+        "kind": "banner",
+        "slug": "world-of-warcraft-celebration-bundle",
+        "title": "Embrace the spirit of exploration with themed transmogs and mounts!",
+        "destination": "/product/world-of-warcraft-celebration-bundle",
+        "seen": "2026-12-08T18:13:38Z",
+        "button": "Buy Now",
+        "product": "World of Warcraft® Celebration Bundle",
+        "what": "added",
+        "commit": "dc6af3612c44a4ead7ea55fcc203a509d6821253"
+      },
+      "us": {
+        "type": "banner",
+        "key": "blt8d6ed5662f4ccd8d",
+        "kind": "banner",
+        "slug": "world-of-warcraft-celebration-bundle",
+        "title": "Embrace the spirit of exploration with themed transmogs and mounts!",
+        "destination": "/product/world-of-warcraft-celebration-bundle",
+        "seen": "2026-12-08T18:13:38Z",
+        "button": "Buy Now",
+        "product": "World of Warcraft® Celebration Bundle",
+        "what": "added",
+        "commit": "53278c3b76e00bdb95de0f5b6e74ccd700122f33"
+      }
+    },
+    "at": "2026-12-08T18:14:14Z",
+    "digested": [],
+    "paired": true
+  },
+  {
+    "type": "banner",
+    "family": "world-of-warcraft",
+    "key": "blt9824bee996a449de",
+    "slug": "world-of-warcraft-celebration-pass",
+    "seen": "2026-12-08T18:13:38Z",
+    "changes": {
+      "eu": {
+        "type": "banner",
+        "key": "blt9824bee996a449de",
+        "kind": "banner",
+        "slug": "world-of-warcraft-celebration-pass",
+        "title": "This offer won’t last forever. Get it by December 7!",
+        "destination": "/product/world-of-warcraft-celebration-pass",
+        "seen": "2026-12-08T18:13:38Z",
+        "button": "Buy Now",
+        "product": null,
+        "what": "removed",
+        "commit": "dc6af3612c44a4ead7ea55fcc203a509d6821253"
+      },
+      "us": {
+        "type": "banner",
+        "key": "blt9824bee996a449de",
+        "kind": "banner",
+        "slug": "world-of-warcraft-celebration-pass",
+        "title": "This offer won’t last forever. Get it by December 7!",
+        "destination": "/product/world-of-warcraft-celebration-pass",
+        "seen": "2026-12-08T18:13:38Z",
+        "button": "Buy Now",
+        "product": null,
+        "what": "removed",
+        "commit": "53278c3b76e00bdb95de0f5b6e74ccd700122f33"
+      }
+    },
+    "at": "2026-12-08T18:14:14Z",
+    "digested": [],
+    "paired": true
+  },
+  {
+    "type": "gone",
+    "family": "hearthstone",
+    "key": "p:2151576",
+    "slug": "hearthstone-diamond-ebon-blade-whitemane-bundle",
+    "seen": "2026-12-08T18:13:38Z",
+    "changes": {
+      "eu": {
+        "type": "gone",
+        "key": "p:2151576",
+        "kind": "item",
+        "slug": "hearthstone-diamond-ebon-blade-whitemane-bundle",
+        "title": "Hearthstone®: Diamond Ebon Blade Whitemane Bundle",
+        "destination": "/family/hearthstone/items/2151576/diamond-ebon-blade-whitemane-bundle",
+        "seen": "2026-12-08T18:13:38Z",
+        "price": {
+          "fullAmount": "€24.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "EUR",
+          "raw": 24.99,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "f9752a1f013363215e37d3442c8dad7153e1f965"
+      },
+      "us": {
+        "type": "gone",
+        "key": "p:2151576",
+        "kind": "item",
+        "slug": "hearthstone-diamond-ebon-blade-whitemane-bundle",
+        "title": "Hearthstone®: Diamond Ebon Blade Whitemane Bundle",
+        "destination": "/family/hearthstone/items/2151576/diamond-ebon-blade-whitemane-bundle",
+        "seen": "2026-12-08T18:13:38Z",
+        "price": {
+          "fullAmount": "$24.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "USD",
+          "raw": 24.99,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "4899ee1f524916689e75b7fd75bc7885af93254d"
+      }
+    },
+    "at": "2026-12-08T18:14:14Z",
+    "digested": [],
+    "paired": true
+  },
+  {
+    "type": "gone",
+    "family": "hearthstone",
+    "key": "p:2151554",
+    "slug": "hearthstone-free-battlenet-shop-gift",
+    "seen": "2026-12-08T18:13:38Z",
+    "changes": {
+      "eu": {
+        "type": "gone",
+        "key": "p:2151554",
+        "kind": "item",
+        "slug": "hearthstone-free-battlenet-shop-gift",
+        "title": "Free Battle.net® Shop Gift!",
+        "destination": "/family/hearthstone/items/2151554/free-battlenet-shop-gift",
+        "seen": "2026-12-08T18:13:38Z",
+        "price": null,
+        "commit": "f9752a1f013363215e37d3442c8dad7153e1f965"
+      },
+      "us": {
+        "type": "gone",
+        "key": "p:2151554",
+        "kind": "item",
+        "slug": "hearthstone-free-battlenet-shop-gift",
+        "title": "Free Battle.net® Shop Gift!",
+        "destination": "/family/hearthstone/items/2151554/free-battlenet-shop-gift",
+        "seen": "2026-12-08T18:13:38Z",
+        "price": null,
+        "commit": "4899ee1f524916689e75b7fd75bc7885af93254d"
+      }
+    },
+    "at": "2026-12-08T18:14:14Z",
+    "digested": [],
+    "paired": true
+  },
+  {
+    "type": "banner",
+    "family": "overwatch",
+    "key": "blte3aab15ef6141199",
+    "slug": null,
+    "seen": "2026-12-08T18:13:38Z",
+    "changes": {
+      "eu": {
+        "type": "banner",
+        "key": "blte3aab15ef6141199",
+        "kind": "banner",
+        "slug": null,
+        "title": "Mythic Treblemaker Lucio Weapon Skin now available!",
+        "destination": "/family/overwatch/items/2120813",
+        "seen": "2026-12-08T18:13:38Z",
+        "button": "Buy Now",
+        "product": "Lucio - Complete Mythic Weapon Skin Bundle",
+        "what": "removed",
+        "commit": "464bd0e8f95dc18ee52c77d22178437a7acb04a6"
+      }
+    },
+    "at": "2026-12-08T18:14:14Z",
     "digested": []
+  },
+  {
+    "type": "gone",
+    "family": "diablo-iv",
+    "key": "p:1968858",
+    "slug": "diablo-iv-mothers-protection-collection-pack",
+    "seen": "2026-12-08T18:13:38Z",
+    "changes": {
+      "us": {
+        "type": "gone",
+        "key": "p:1968858",
+        "kind": "item",
+        "slug": "diablo-iv-mothers-protection-collection-pack",
+        "title": "Mother's Protection Collection Pack",
+        "destination": "/family/diablo-iv/items/1968858/mothers-protection-collection-pack",
+        "seen": "2026-12-08T18:13:38Z",
+        "price": {
+          "fullAmount": "17,500 Platinum",
+          "discountAmount": "5,700 Platinum",
+          "discountPercentage": 67,
+          "currency": "XFB",
+          "raw": 5700,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "e1b8f78f70e5d68a97fb8c571c1d280bd82dfb8f"
+      }
+    },
+    "at": "2026-12-08T18:14:14Z",
+    "digested": [
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "gone",
+    "family": "diablo-iv",
+    "key": "p:1968754",
+    "slug": "diablo-iv-fathers-judgement-collection-pack",
+    "seen": "2026-12-08T18:13:38Z",
+    "changes": {
+      "us": {
+        "type": "gone",
+        "key": "p:1968754",
+        "kind": "item",
+        "slug": "diablo-iv-fathers-judgement-collection-pack",
+        "title": "Father's Judgement Collection Pack",
+        "destination": "/family/diablo-iv/items/1968754/fathers-judgement-collection-pack",
+        "seen": "2026-12-08T18:13:38Z",
+        "price": {
+          "fullAmount": "14,600 Platinum",
+          "discountAmount": "5,700 Platinum",
+          "discountPercentage": 60,
+          "currency": "XFB",
+          "raw": 5700,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "e1b8f78f70e5d68a97fb8c571c1d280bd82dfb8f"
+      }
+    },
+    "at": "2026-12-08T18:14:14Z",
+    "digested": [
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "gone",
+    "family": "diablo-iv",
+    "key": "p:2141018",
+    "slug": "diablo-iv-silver-city-collection-pack",
+    "seen": "2026-12-08T18:13:38Z",
+    "changes": {
+      "us": {
+        "type": "gone",
+        "key": "p:2141018",
+        "kind": "item",
+        "slug": "diablo-iv-silver-city-collection-pack",
+        "title": "Silver City Collection Pack",
+        "destination": "/family/diablo-iv/items/2141018/silver-city-collection-pack",
+        "seen": "2026-12-08T18:13:38Z",
+        "price": {
+          "fullAmount": "19,600 Platinum",
+          "discountAmount": "5,700 Platinum",
+          "discountPercentage": 70,
+          "currency": "XFB",
+          "raw": 5700,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "e1b8f78f70e5d68a97fb8c571c1d280bd82dfb8f"
+      }
+    },
+    "at": "2026-12-08T18:14:14Z",
+    "digested": [
+      "[\"shop\",null]"
+    ]
   }
 ]
