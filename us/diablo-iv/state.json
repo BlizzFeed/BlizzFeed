@@ -224,8 +224,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "blt09b0524ff3a750dd": {
       "key": "blt09b0524ff3a750dd",
@@ -959,8 +959,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-04T20:07:28Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "p:1156558": {
       "key": "p:1156558",
@@ -1255,8 +1255,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-04T20:07:28Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "p:2141018": {
       "key": "p:2141018",
@@ -1327,8 +1327,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-04T20:07:28Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "p:1871327": {
       "key": "p:1871327",
@@ -1712,6 +1712,63 @@
       "price": null,
       "expiresAtMs": null,
       "first_seen": "2026-12-04T21:47:32Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "blt15a4bdd9d41ee1db": {
+      "key": "blt15a4bdd9d41ee1db",
+      "kind": "banner",
+      "cmsId": "blt15a4bdd9d41ee1db",
+      "slug": "diablo-iv-celebration-packs",
+      "itemId": null,
+      "title": "Pick up three Celebration Packs with class cosmetics, mount armor, and more!",
+      "productPageName": null,
+      "headline": "",
+      "subHeadline": "Pick up three Celebration Packs with class cosmetics, mount armor, and more!",
+      "buttonText": "Purchase Now",
+      "destination": "/product/diablo-iv-celebration-packs",
+      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt392ca2c994c12dad/6b10cb09808b19378ebb276b/shop_carousel_30th_bundle_d4_desktop.jpg",
+      "sections": [
+        "Banner"
+      ],
+      "first_seen": "2026-12-08T18:03:36Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "bltd98aba056593430b": {
+      "key": "bltd98aba056593430b",
+      "kind": "item",
+      "cmsId": "bltd98aba056593430b",
+      "slug": "",
+      "title": "",
+      "description": "Bundles",
+      "categoryId": "bundles",
+      "itemId": null,
+      "productIds": [
+        1968754,
+        1968858,
+        2141018
+      ],
+      "subscriptionIds": [],
+      "destination": "",
+      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt7322b64f88d9fc75/6b10afecbe9b10a7e600660c/shop_card_30th_d4.jpg",
+      "sections": [
+        "Father’s Celebration Pack",
+        "Mother’s Celebration Pack",
+        "Silver City Celebration Pack"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "17,500 Platinum",
+        "discountAmount": "5,700 Platinum",
+        "discountPercentage": 67,
+        "currency": "XFB",
+        "raw": 5700,
+        "labelFormat": "From {0}",
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-08T18:03:36Z",
       "status": "listed",
       "misses": 0
     }
