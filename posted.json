@@ -1560,10 +1560,30 @@
           "discountId": null
         },
         "commit": "13cf8e8522c1a42c0a4585b3abdd85703f72115b"
+      },
+      "us": {
+        "type": "new",
+        "key": "blt99a31915993a5e03",
+        "kind": "item",
+        "slug": "world-of-warcraft-celebration-bundle",
+        "title": "World of Warcraft® Celebration Bundle",
+        "destination": "/product/world-of-warcraft-celebration-bundle?p=2162054",
+        "seen": "2026-12-08T18:08:25Z",
+        "price": {
+          "fullAmount": "$50.00",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "USD",
+          "raw": 50,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "commit": "a31f2ae9ce9d65bccbf159ab608184f0654bf88f"
       }
     },
     "at": "2026-12-08T18:04:15Z",
-    "digested": []
+    "digested": [],
+    "paired": true
   },
   {
     "type": "details",
@@ -1576,10 +1596,10 @@
         "type": "details",
         "key": "blt812de00f8a414d5b",
         "kind": "item",
-        "slug": "",
-        "title": "",
-        "destination": "",
-        "seen": "2026-12-08T18:03:36Z",
+        "slug": "wow-classic-mount-reawakened-phase-hunter",
+        "title": "Re-Awakened Phase-Hunter Mount",
+        "destination": "/product/wow-classic-mount-reawakened-phase-hunter?p=166060",
+        "seen": "2026-12-08T18:08:25Z",
         "price": {
           "fullAmount": "$15.00",
           "discountAmount": null,
@@ -1593,16 +1613,85 @@
           "title"
         ],
         "from": {
-          "title": "Re-Awakened Phase-Hunter Mount"
-        },
-        "to": {
           "title": ""
         },
-        "commit": "76226225ad5be843938eeab9726d40fa69b693b3"
+        "to": {
+          "title": "Re-Awakened Phase-Hunter Mount"
+        },
+        "commit": "679b9ec273b9df833d83a5e654a331372b6d5dcb"
       }
     },
     "at": "2026-12-08T18:04:15Z",
-    "digested": []
+    "digested": [],
+    "lines": [
+      {
+        "seen": "2026-12-08T18:03:36Z",
+        "changes": {
+          "us": {
+            "type": "details",
+            "key": "blt812de00f8a414d5b",
+            "kind": "item",
+            "slug": "",
+            "title": "",
+            "destination": "",
+            "seen": "2026-12-08T18:03:36Z",
+            "price": {
+              "fullAmount": "$15.00",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "USD",
+              "raw": 15,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "changed": [
+              "title"
+            ],
+            "from": {
+              "title": "Re-Awakened Phase-Hunter Mount"
+            },
+            "to": {
+              "title": ""
+            },
+            "commit": "76226225ad5be843938eeab9726d40fa69b693b3"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-08T18:08:25Z",
+        "changes": {
+          "us": {
+            "type": "details",
+            "key": "blt812de00f8a414d5b",
+            "kind": "item",
+            "slug": "wow-classic-mount-reawakened-phase-hunter",
+            "title": "Re-Awakened Phase-Hunter Mount",
+            "destination": "/product/wow-classic-mount-reawakened-phase-hunter?p=166060",
+            "seen": "2026-12-08T18:08:25Z",
+            "price": {
+              "fullAmount": "$15.00",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "USD",
+              "raw": 15,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "changed": [
+              "title"
+            ],
+            "from": {
+              "title": ""
+            },
+            "to": {
+              "title": "Re-Awakened Phase-Hunter Mount"
+            },
+            "commit": "679b9ec273b9df833d83a5e654a331372b6d5dcb"
+          }
+        }
+      }
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -1826,10 +1915,30 @@
           "discountId": null
         },
         "commit": "aa4006ed20c2f7ee67ed1c2b7dc3352d1d70afe3"
+      },
+      "us": {
+        "type": "new",
+        "key": "blt88086817aa28e305",
+        "kind": "item",
+        "slug": "overwatch-celebration-bundles",
+        "title": "Overwatch® Celebration Bundles",
+        "destination": "/product/overwatch-celebration-bundles",
+        "seen": "2026-12-08T18:08:25Z",
+        "price": {
+          "fullAmount": "7,200 Coins",
+          "discountAmount": "3,000 Coins",
+          "discountPercentage": 58,
+          "currency": "XWC",
+          "raw": 3000,
+          "labelFormat": "From {0}",
+          "discountId": null
+        },
+        "commit": "4d2100c454fdf23def07312949ee7807067a0ac4"
       }
     },
     "at": "2026-12-08T18:04:15Z",
-    "digested": []
+    "digested": [],
+    "paired": true
   },
   {
     "type": "banner",
@@ -1850,10 +1959,24 @@
         "product": "Overwatch® Celebration Bundles",
         "what": "added",
         "commit": "aa4006ed20c2f7ee67ed1c2b7dc3352d1d70afe3"
+      },
+      "us": {
+        "type": "banner",
+        "key": "bltbdffac9c668d06f1",
+        "kind": "banner",
+        "slug": "overwatch-celebration-bundles",
+        "title": "Celebrate Battle.net’s 30th Anniversary with two bundles of Legendary Skins!",
+        "destination": "/product/overwatch-celebration-bundles",
+        "seen": "2026-12-08T18:08:25Z",
+        "button": "Buy Now",
+        "product": "Overwatch® Celebration Bundles",
+        "what": "added",
+        "commit": "4d2100c454fdf23def07312949ee7807067a0ac4"
       }
     },
     "at": "2026-12-08T18:04:15Z",
-    "digested": []
+    "digested": [],
+    "paired": true
   },
   {
     "type": "new",
@@ -1907,6 +2030,101 @@
       }
     },
     "at": "2026-12-08T18:04:15Z",
+    "digested": []
+  },
+  {
+    "type": "details",
+    "family": "diablo-iv",
+    "key": "bltd98aba056593430b",
+    "slug": "diablo-iv-celebration-packs",
+    "seen": "2026-12-08T18:08:25Z",
+    "changes": {
+      "us": {
+        "type": "details",
+        "key": "bltd98aba056593430b",
+        "kind": "item",
+        "slug": "diablo-iv-celebration-packs",
+        "title": "Diablo® IV Celebration Packs ",
+        "destination": "/product/diablo-iv-celebration-packs",
+        "seen": "2026-12-08T18:08:25Z",
+        "price": {
+          "fullAmount": "17,500 Platinum",
+          "discountAmount": "5,700 Platinum",
+          "discountPercentage": 67,
+          "currency": "XFB",
+          "raw": 5700,
+          "labelFormat": "From {0}",
+          "discountId": null
+        },
+        "changed": [
+          "title",
+          "sections"
+        ],
+        "from": {
+          "title": "",
+          "sections": [
+            "Father’s Celebration Pack",
+            "Mother’s Celebration Pack",
+            "Silver City Celebration Pack"
+          ]
+        },
+        "to": {
+          "title": "Diablo® IV Celebration Packs ",
+          "sections": [
+            "Add-ons & Platinum",
+            "Father’s Celebration Pack",
+            "Mother’s Celebration Pack",
+            "Silver City Celebration Pack"
+          ]
+        },
+        "commit": "152cfb678e402ade19c698dec532d14b6aaf8d0e"
+      }
+    },
+    "at": "2026-12-08T18:09:03Z",
+    "digested": []
+  },
+  {
+    "type": "details",
+    "family": "hearthstone",
+    "key": "blt50adba70ce012e09",
+    "slug": "hearthstone-celebration-bundles",
+    "seen": "2026-12-08T18:08:25Z",
+    "changes": {
+      "us": {
+        "type": "details",
+        "key": "blt50adba70ce012e09",
+        "kind": "item",
+        "slug": "hearthstone-celebration-bundles",
+        "title": "Hearthstone® Celebration Bundle",
+        "destination": "/product/hearthstone-celebration-bundles?p=2155174",
+        "seen": "2026-12-08T18:08:25Z",
+        "price": {
+          "fullAmount": "$24.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "USD",
+          "raw": 24.99,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Limited Time Bundles",
+            "Web Offers"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Limited Time Bundles"
+          ]
+        },
+        "commit": "36842d4481811db16be1188881eab1e8053c00d9"
+      }
+    },
+    "at": "2026-12-08T18:09:03Z",
     "digested": []
   }
 ]
