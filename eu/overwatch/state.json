@@ -38,8 +38,8 @@
         "Banner"
       ],
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "blt6e8eedf81ad0d2f5": {
       "key": "blt6e8eedf81ad0d2f5",
@@ -4232,6 +4232,60 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-11-17T19:06:24Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "bltbdffac9c668d06f1": {
+      "key": "bltbdffac9c668d06f1",
+      "kind": "banner",
+      "cmsId": "bltbdffac9c668d06f1",
+      "slug": "overwatch-celebration-bundles",
+      "itemId": null,
+      "title": "Celebrate Battle.net’s 30th Anniversary with two bundles of Legendary Skins!",
+      "productPageName": null,
+      "headline": "",
+      "subHeadline": "Celebrate Battle.net’s 30th Anniversary with two bundles of Legendary Skins!",
+      "buttonText": "Buy Now",
+      "destination": "/product/overwatch-celebration-bundles",
+      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/bltd4b7903abb0d59c3/6b0f6f40828cbd32a5ce6330/shop_carousel_30th_bundle_ow_cyber_city_desktop.jpg",
+      "sections": [
+        "Banner"
+      ],
+      "first_seen": "2026-12-08T18:03:36Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "blt88086817aa28e305": {
+      "key": "blt88086817aa28e305",
+      "kind": "item",
+      "cmsId": "blt88086817aa28e305",
+      "slug": "overwatch-celebration-bundles",
+      "title": "Overwatch® Celebration Bundles",
+      "description": "Bundles",
+      "categoryId": "bundles",
+      "itemId": null,
+      "productIds": [
+        2160353,
+        2160352
+      ],
+      "subscriptionIds": [],
+      "destination": "/product/overwatch-celebration-bundles",
+      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt84fcff9f836c25bc/6b108a42183c78c5d374e46b/shop_card_30th_ow.jpg",
+      "sections": [
+        "30th Anniversary Bundles"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "7,200 Coins",
+        "discountAmount": "3,000 Coins",
+        "discountPercentage": 58,
+        "currency": "XWC",
+        "raw": 3000,
+        "labelFormat": "From {0}",
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-08T18:03:36Z",
       "status": "listed",
       "misses": 0
     }
