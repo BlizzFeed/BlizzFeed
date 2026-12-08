@@ -6142,7 +6142,40 @@
       ],
       "first_seen": "2026-11-25T18:16:36Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
+    },
+    "blt99a31915993a5e03": {
+      "key": "blt99a31915993a5e03",
+      "kind": "item",
+      "cmsId": "blt99a31915993a5e03",
+      "slug": "world-of-warcraft-celebration-bundle",
+      "title": "World of Warcraft® Celebration Bundle",
+      "description": "Bundles",
+      "categoryId": "bundles",
+      "itemId": null,
+      "productIds": [
+        2162054
+      ],
+      "subscriptionIds": [],
+      "destination": "/product/world-of-warcraft-celebration-bundle?p=2162054",
+      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt042f04b74a5dc695/6b0e16fefb6ff0106ea22290/shop_card_30th_bundle_wow.jpg",
+      "sections": [
+        "Bundles"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "$50.00",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "USD",
+        "raw": 50,
+        "labelFormat": "",
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-08T18:08:25Z",
+      "status": "listed",
+      "misses": 0
     }
   },
   "suspect": false
