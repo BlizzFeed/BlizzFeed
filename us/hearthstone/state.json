@@ -4265,7 +4265,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-12-01T18:47:44Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "p:2151554": {
       "key": "p:2151554",
@@ -4290,7 +4290,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-12-01T18:47:44Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "p:2152865": {
       "key": "p:2152865",
@@ -4362,8 +4362,7 @@
       "destination": "/product/hearthstone-celebration-bundles?p=2155174",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/bltc9a68f518b0b8ee9/6b0daf6558c18d23179e2e9a/shop_card_30th_bundle_hs.jpg",
       "sections": [
-        "Limited Time Bundles",
-        "Web Offers"
+        "Limited Time Bundles"
       ],
       "badge": null,
       "price": {
@@ -4410,8 +4409,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T18:03:36Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "p:2151574": {
       "key": "p:2151574",
@@ -4435,8 +4434,8 @@
       "price": null,
       "expiresAtMs": null,
       "first_seen": "2026-12-08T18:03:36Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     }
   },
   "suspect": false
