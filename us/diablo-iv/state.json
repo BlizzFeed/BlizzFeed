@@ -225,7 +225,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "blt09b0524ff3a750dd": {
       "key": "blt09b0524ff3a750dd",
@@ -960,7 +960,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-12-04T20:07:28Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "p:1156558": {
       "key": "p:1156558",
@@ -1256,7 +1256,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-12-04T20:07:28Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "p:2141018": {
       "key": "p:2141018",
@@ -1328,7 +1328,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-12-04T20:07:28Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
     },
     "p:1871327": {
       "key": "p:1871327",
@@ -1739,8 +1739,8 @@
       "key": "bltd98aba056593430b",
       "kind": "item",
       "cmsId": "bltd98aba056593430b",
-      "slug": "",
-      "title": "",
+      "slug": "diablo-iv-celebration-packs",
+      "title": "Diablo® IV Celebration Packs ",
       "description": "Bundles",
       "categoryId": "bundles",
       "itemId": null,
@@ -1750,9 +1750,10 @@
         2141018
       ],
       "subscriptionIds": [],
-      "destination": "",
+      "destination": "/product/diablo-iv-celebration-packs",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt7322b64f88d9fc75/6b10afecbe9b10a7e600660c/shop_card_30th_d4.jpg",
       "sections": [
+        "Add-ons & Platinum",
         "Father’s Celebration Pack",
         "Mother’s Celebration Pack",
         "Silver City Celebration Pack"
