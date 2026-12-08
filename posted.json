@@ -2419,10 +2419,24 @@
         "product": "Lucio - Complete Mythic Weapon Skin Bundle",
         "what": "removed",
         "commit": "464bd0e8f95dc18ee52c77d22178437a7acb04a6"
+      },
+      "us": {
+        "type": "banner",
+        "key": "blte3aab15ef6141199",
+        "kind": "banner",
+        "slug": null,
+        "title": "Mythic Treblemaker Lucio Weapon Skin now available!",
+        "destination": "/family/overwatch/items/2120813",
+        "seen": "2026-12-08T18:18:35Z",
+        "button": "Buy Now",
+        "product": "Lucio - Complete Mythic Weapon Skin Bundle",
+        "what": "removed",
+        "commit": "664983d44253c8c4b85dc9cbf9ff4a84a8b65744"
       }
     },
     "at": "2026-12-08T18:14:14Z",
-    "digested": []
+    "digested": [],
+    "paired": true
   },
   {
     "type": "gone",
