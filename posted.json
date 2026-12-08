@@ -37,12 +37,45 @@
           ]
         },
         "commit": "fff184304f3070d005b69ed6562dcf466372a86c"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:1968858",
+        "kind": "item",
+        "slug": "diablo-iv-mothers-protection-collection-pack",
+        "title": "Mother's Protection Collection Pack",
+        "destination": "/family/diablo-iv/items/1968858/mothers-protection-collection-pack",
+        "seen": "2026-12-08T17:58:43Z",
+        "price": {
+          "fullAmount": "17,500 Platinum",
+          "discountAmount": "5,700 Platinum",
+          "discountPercentage": 67,
+          "currency": "XFB",
+          "raw": 5700,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Mother's Protection"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Mother’s Celebration Pack"
+          ]
+        },
+        "commit": "39e999617bdf104738ff0cbf49d23273d827bb54"
       }
     },
     "at": "2026-12-08T17:54:05Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "details",
@@ -74,12 +107,37 @@
           ]
         },
         "commit": "fff184304f3070d005b69ed6562dcf466372a86c"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:1156558",
+        "kind": "item",
+        "slug": "diablo-iv-mothers-warmth",
+        "title": "Mother's Warmth",
+        "destination": "/family/diablo-iv/items/1156558/mothers-warmth",
+        "seen": "2026-12-08T17:58:43Z",
+        "price": null,
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Mother's Protection"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Mother’s Celebration Pack"
+          ]
+        },
+        "commit": "39e999617bdf104738ff0cbf49d23273d827bb54"
       }
     },
     "at": "2026-12-08T17:54:05Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "details",
@@ -111,12 +169,37 @@
           ]
         },
         "commit": "fff184304f3070d005b69ed6562dcf466372a86c"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:1156560",
+        "kind": "item",
+        "slug": "diablo-iv-mothers-embrace",
+        "title": "Mother's Embrace",
+        "destination": "/family/diablo-iv/items/1156560/mothers-embrace",
+        "seen": "2026-12-08T17:58:43Z",
+        "price": null,
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Mother's Protection"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Mother’s Celebration Pack"
+          ]
+        },
+        "commit": "39e999617bdf104738ff0cbf49d23273d827bb54"
       }
     },
     "at": "2026-12-08T17:54:05Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "details",
@@ -148,12 +231,37 @@
           ]
         },
         "commit": "fff184304f3070d005b69ed6562dcf466372a86c"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:1156561",
+        "kind": "item",
+        "slug": "diablo-iv-mothers-kiss",
+        "title": "Mother's Kiss",
+        "destination": "/family/diablo-iv/items/1156561/mothers-kiss",
+        "seen": "2026-12-08T17:58:43Z",
+        "price": null,
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Mother's Protection"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Mother’s Celebration Pack"
+          ]
+        },
+        "commit": "39e999617bdf104738ff0cbf49d23273d827bb54"
       }
     },
     "at": "2026-12-08T17:54:05Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "details",
@@ -185,12 +293,37 @@
           ]
         },
         "commit": "fff184304f3070d005b69ed6562dcf466372a86c"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:1156562",
+        "kind": "item",
+        "slug": "diablo-iv-mothers-whisper",
+        "title": "Mother's Whisper",
+        "destination": "/family/diablo-iv/items/1156562/mothers-whisper",
+        "seen": "2026-12-08T17:58:43Z",
+        "price": null,
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Mother's Protection"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Mother’s Celebration Pack"
+          ]
+        },
+        "commit": "39e999617bdf104738ff0cbf49d23273d827bb54"
       }
     },
     "at": "2026-12-08T17:54:05Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "details",
@@ -222,12 +355,37 @@
           ]
         },
         "commit": "fff184304f3070d005b69ed6562dcf466372a86c"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:1156563",
+        "kind": "item",
+        "slug": "diablo-iv-mothers-mercy",
+        "title": "Mother's Mercy",
+        "destination": "/family/diablo-iv/items/1156563/mothers-mercy",
+        "seen": "2026-12-08T17:58:43Z",
+        "price": null,
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Mother's Protection"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Mother’s Celebration Pack"
+          ]
+        },
+        "commit": "39e999617bdf104738ff0cbf49d23273d827bb54"
       }
     },
     "at": "2026-12-08T17:54:05Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "details",
@@ -259,12 +417,37 @@
           ]
         },
         "commit": "fff184304f3070d005b69ed6562dcf466372a86c"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:1849917",
+        "kind": "item",
+        "slug": "diablo-iv-mothers-memory",
+        "title": "Mother's Memory",
+        "destination": "/family/diablo-iv/items/1849917/mothers-memory",
+        "seen": "2026-12-08T17:58:43Z",
+        "price": null,
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Mother's Protection"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Mother’s Celebration Pack"
+          ]
+        },
+        "commit": "39e999617bdf104738ff0cbf49d23273d827bb54"
       }
     },
     "at": "2026-12-08T17:54:05Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "details",
@@ -296,12 +479,37 @@
           ]
         },
         "commit": "fff184304f3070d005b69ed6562dcf466372a86c"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:1914621",
+        "kind": "item",
+        "slug": "diablo-iv-lily",
+        "title": "Lily",
+        "destination": "/family/diablo-iv/items/1914621/lily",
+        "seen": "2026-12-08T17:58:43Z",
+        "price": null,
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Mother's Protection"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Mother’s Celebration Pack"
+          ]
+        },
+        "commit": "39e999617bdf104738ff0cbf49d23273d827bb54"
       }
     },
     "at": "2026-12-08T17:54:05Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "details",
@@ -333,12 +541,37 @@
           ]
         },
         "commit": "fff184304f3070d005b69ed6562dcf466372a86c"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:1453904",
+        "kind": "item",
+        "slug": "diablo-iv-in-mothers-name",
+        "title": "In Mother's Name",
+        "destination": "/family/diablo-iv/items/1453904/in-mothers-name",
+        "seen": "2026-12-08T17:58:43Z",
+        "price": null,
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Mother's Protection"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Mother’s Celebration Pack"
+          ]
+        },
+        "commit": "39e999617bdf104738ff0cbf49d23273d827bb54"
       }
     },
     "at": "2026-12-08T17:54:05Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "details",
@@ -378,12 +611,45 @@
           ]
         },
         "commit": "fff184304f3070d005b69ed6562dcf466372a86c"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:1968754",
+        "kind": "item",
+        "slug": "diablo-iv-fathers-judgement-collection-pack",
+        "title": "Father's Judgement Collection Pack",
+        "destination": "/family/diablo-iv/items/1968754/fathers-judgement-collection-pack",
+        "seen": "2026-12-08T17:58:43Z",
+        "price": {
+          "fullAmount": "14,600 Platinum",
+          "discountAmount": "5,700 Platinum",
+          "discountPercentage": 60,
+          "currency": "XFB",
+          "raw": 5700,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Father's Judgement"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Father’s Celebration Pack"
+          ]
+        },
+        "commit": "39e999617bdf104738ff0cbf49d23273d827bb54"
       }
     },
     "at": "2026-12-08T17:54:05Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "details",
@@ -415,12 +681,37 @@
           ]
         },
         "commit": "fff184304f3070d005b69ed6562dcf466372a86c"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:1453848",
+        "kind": "item",
+        "slug": "diablo-iv-fathers-vengeance",
+        "title": "Father's Vengeance",
+        "destination": "/family/diablo-iv/items/1453848/fathers-vengeance",
+        "seen": "2026-12-08T17:58:43Z",
+        "price": null,
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Father's Judgement"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Father’s Celebration Pack"
+          ]
+        },
+        "commit": "39e999617bdf104738ff0cbf49d23273d827bb54"
       }
     },
     "at": "2026-12-08T17:54:05Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "details",
@@ -452,12 +743,37 @@
           ]
         },
         "commit": "fff184304f3070d005b69ed6562dcf466372a86c"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:1453849",
+        "kind": "item",
+        "slug": "diablo-iv-fathers-sanctimony",
+        "title": "Father's Sanctimony",
+        "destination": "/family/diablo-iv/items/1453849/fathers-sanctimony",
+        "seen": "2026-12-08T17:58:43Z",
+        "price": null,
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Father's Judgement"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Father’s Celebration Pack"
+          ]
+        },
+        "commit": "39e999617bdf104738ff0cbf49d23273d827bb54"
       }
     },
     "at": "2026-12-08T17:54:05Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "details",
@@ -489,12 +805,37 @@
           ]
         },
         "commit": "fff184304f3070d005b69ed6562dcf466372a86c"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:1453850",
+        "kind": "item",
+        "slug": "diablo-iv-fathers-conceit",
+        "title": "Father's Conceit",
+        "destination": "/family/diablo-iv/items/1453850/fathers-conceit",
+        "seen": "2026-12-08T17:58:43Z",
+        "price": null,
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Father's Judgement"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Father’s Celebration Pack"
+          ]
+        },
+        "commit": "39e999617bdf104738ff0cbf49d23273d827bb54"
       }
     },
     "at": "2026-12-08T17:54:05Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "details",
@@ -526,12 +867,37 @@
           ]
         },
         "commit": "fff184304f3070d005b69ed6562dcf466372a86c"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:1453851",
+        "kind": "item",
+        "slug": "diablo-iv-fathers-acrimony",
+        "title": "Father's Acrimony",
+        "destination": "/family/diablo-iv/items/1453851/fathers-acrimony",
+        "seen": "2026-12-08T17:58:43Z",
+        "price": null,
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Father's Judgement"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Father’s Celebration Pack"
+          ]
+        },
+        "commit": "39e999617bdf104738ff0cbf49d23273d827bb54"
       }
     },
     "at": "2026-12-08T17:54:05Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "details",
@@ -563,12 +929,37 @@
           ]
         },
         "commit": "fff184304f3070d005b69ed6562dcf466372a86c"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:1453852",
+        "kind": "item",
+        "slug": "diablo-iv-fathers-indignation",
+        "title": "Father's Indignation",
+        "destination": "/family/diablo-iv/items/1453852/fathers-indignation",
+        "seen": "2026-12-08T17:58:43Z",
+        "price": null,
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Father's Judgement"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Father’s Celebration Pack"
+          ]
+        },
+        "commit": "39e999617bdf104738ff0cbf49d23273d827bb54"
       }
     },
     "at": "2026-12-08T17:54:05Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "details",
@@ -600,12 +991,37 @@
           ]
         },
         "commit": "fff184304f3070d005b69ed6562dcf466372a86c"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:1708960",
+        "kind": "item",
+        "slug": "diablo-iv-fathers-blasphemy",
+        "title": "Father's Blasphemy",
+        "destination": "/family/diablo-iv/items/1708960/fathers-blasphemy",
+        "seen": "2026-12-08T17:58:43Z",
+        "price": null,
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Father's Judgement"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Father’s Celebration Pack"
+          ]
+        },
+        "commit": "39e999617bdf104738ff0cbf49d23273d827bb54"
       }
     },
     "at": "2026-12-08T17:54:05Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "details",
@@ -645,12 +1061,45 @@
           ]
         },
         "commit": "fff184304f3070d005b69ed6562dcf466372a86c"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:2141018",
+        "kind": "item",
+        "slug": "diablo-iv-silver-city-collection-pack",
+        "title": "Silver City Collection Pack",
+        "destination": "/family/diablo-iv/items/2141018/silver-city-collection-pack",
+        "seen": "2026-12-08T17:58:43Z",
+        "price": {
+          "fullAmount": "19,600 Platinum",
+          "discountAmount": "5,700 Platinum",
+          "discountPercentage": 70,
+          "currency": "XFB",
+          "raw": 5700,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Champions of the Silver City"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Silver City Celebration Pack"
+          ]
+        },
+        "commit": "39e999617bdf104738ff0cbf49d23273d827bb54"
       }
     },
     "at": "2026-12-08T17:54:05Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "details",
@@ -682,12 +1131,37 @@
           ]
         },
         "commit": "fff184304f3070d005b69ed6562dcf466372a86c"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:1871327",
+        "kind": "item",
+        "slug": "diablo-iv-acolyte-of-imperius",
+        "title": "Acolyte of Imperius",
+        "destination": "/family/diablo-iv/items/1871327/acolyte-of-imperius",
+        "seen": "2026-12-08T17:58:43Z",
+        "price": null,
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Champions of the Silver City"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Silver City Celebration Pack"
+          ]
+        },
+        "commit": "39e999617bdf104738ff0cbf49d23273d827bb54"
       }
     },
     "at": "2026-12-08T17:54:05Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "details",
@@ -719,12 +1193,37 @@
           ]
         },
         "commit": "fff184304f3070d005b69ed6562dcf466372a86c"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:1871307",
+        "kind": "item",
+        "slug": "diablo-iv-acolyte-of-itherael",
+        "title": "Acolyte of Itherael",
+        "destination": "/family/diablo-iv/items/1871307/acolyte-of-itherael",
+        "seen": "2026-12-08T17:58:43Z",
+        "price": null,
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Champions of the Silver City"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Silver City Celebration Pack"
+          ]
+        },
+        "commit": "39e999617bdf104738ff0cbf49d23273d827bb54"
       }
     },
     "at": "2026-12-08T17:54:05Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "details",
@@ -756,12 +1255,37 @@
           ]
         },
         "commit": "fff184304f3070d005b69ed6562dcf466372a86c"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:1871310",
+        "kind": "item",
+        "slug": "diablo-iv-acolyte-of-malthael",
+        "title": "Acolyte of Malthael",
+        "destination": "/family/diablo-iv/items/1871310/acolyte-of-malthael",
+        "seen": "2026-12-08T17:58:43Z",
+        "price": null,
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Champions of the Silver City"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Silver City Celebration Pack"
+          ]
+        },
+        "commit": "39e999617bdf104738ff0cbf49d23273d827bb54"
       }
     },
     "at": "2026-12-08T17:54:05Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "details",
@@ -793,12 +1317,37 @@
           ]
         },
         "commit": "fff184304f3070d005b69ed6562dcf466372a86c"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:1871331",
+        "kind": "item",
+        "slug": "diablo-iv-acolyte-of-tyrael",
+        "title": "Acolyte of Tyrael",
+        "destination": "/family/diablo-iv/items/1871331/acolyte-of-tyrael",
+        "seen": "2026-12-08T17:58:43Z",
+        "price": null,
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Champions of the Silver City"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Silver City Celebration Pack"
+          ]
+        },
+        "commit": "39e999617bdf104738ff0cbf49d23273d827bb54"
       }
     },
     "at": "2026-12-08T17:54:05Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "details",
@@ -830,12 +1379,37 @@
           ]
         },
         "commit": "fff184304f3070d005b69ed6562dcf466372a86c"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:1871315",
+        "kind": "item",
+        "slug": "diablo-iv-acolyte-of-auriel",
+        "title": "Acolyte of Auriel",
+        "destination": "/family/diablo-iv/items/1871315/acolyte-of-auriel",
+        "seen": "2026-12-08T17:58:43Z",
+        "price": null,
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Champions of the Silver City"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Silver City Celebration Pack"
+          ]
+        },
+        "commit": "39e999617bdf104738ff0cbf49d23273d827bb54"
       }
     },
     "at": "2026-12-08T17:54:05Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "details",
@@ -867,12 +1441,37 @@
           ]
         },
         "commit": "fff184304f3070d005b69ed6562dcf466372a86c"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:1871335",
+        "kind": "item",
+        "slug": "diablo-iv-acolyte-of-inarius",
+        "title": "Acolyte of Inarius",
+        "destination": "/family/diablo-iv/items/1871335/acolyte-of-inarius",
+        "seen": "2026-12-08T17:58:43Z",
+        "price": null,
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Champions of the Silver City"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Silver City Celebration Pack"
+          ]
+        },
+        "commit": "39e999617bdf104738ff0cbf49d23273d827bb54"
       }
     },
     "at": "2026-12-08T17:54:05Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "details",
@@ -904,11 +1503,36 @@
           ]
         },
         "commit": "fff184304f3070d005b69ed6562dcf466372a86c"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:1871337",
+        "kind": "item",
+        "slug": "diablo-iv-pride-of-the-acolytes",
+        "title": "Pride of the Acolytes",
+        "destination": "/family/diablo-iv/items/1871337/pride-of-the-acolytes",
+        "seen": "2026-12-08T17:58:43Z",
+        "price": null,
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Champions of the Silver City"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Silver City Celebration Pack"
+          ]
+        },
+        "commit": "39e999617bdf104738ff0cbf49d23273d827bb54"
       }
     },
     "at": "2026-12-08T17:54:05Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   }
 ]
