@@ -651,8 +651,8 @@
       "key": "blt812de00f8a414d5b",
       "kind": "item",
       "cmsId": "blt812de00f8a414d5b",
-      "slug": "wow-classic-mount-reawakened-phase-hunter",
-      "title": "Re-Awakened Phase-Hunter Mount",
+      "slug": "",
+      "title": "",
       "description": "Mounts",
       "categoryId": "mounts",
       "itemId": null,
@@ -660,7 +660,7 @@
         166060
       ],
       "subscriptionIds": [],
-      "destination": "/product/wow-classic-mount-reawakened-phase-hunter?p=166060",
+      "destination": "",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt67ae8ea5d253a816/6626ff343e4b0405ce047a84/WoW_ClassicShop_PAG_PhaseHunter_v1.png",
       "sections": [
         "Mounts"
