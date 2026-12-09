@@ -13,7 +13,35 @@
         "slug": "overwatch-king-of-diamonds",
         "title": "King of Diamonds",
         "destination": "/family/overwatch/items/2152983/king-of-diamonds",
-        "seen": "2026-12-09T05:48:38Z",
+        "seen": "2026-12-09T05:53:34Z",
+        "price": {
+          "fullAmount": "1,900 Coins",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "XWC",
+          "raw": 1900,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "changed": [
+          "image"
+        ],
+        "from": {
+          "image": "//catalog.blzstatic.com//2a/93aee82bc543afb9ee94c10d73a14c80-Web_1920x1080_S26_RoyalSuitDva.png"
+        },
+        "to": {
+          "image": "//catalog.blzstatic.com//ff0/a795cecbcda57eaa4aedcf553d2b4349-lgnd.png"
+        },
+        "commit": "89e6a48e23ab8bf18c93a686934492c712a82226"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:2152983",
+        "kind": "item",
+        "slug": "overwatch-king-of-diamonds",
+        "title": "King of Diamonds",
+        "destination": "/family/overwatch/items/2152983/king-of-diamonds",
+        "seen": "2026-12-09T05:53:34Z",
         "price": {
           "fullAmount": "1,900 Coins",
           "discountAmount": null,
@@ -32,13 +60,110 @@
         "to": {
           "image": "//catalog.blzstatic.com//2a/93aee82bc543afb9ee94c10d73a14c80-Web_1920x1080_S26_RoyalSuitDva.png"
         },
-        "commit": "448ef2da56374fc1172e231543e041399e204cf1"
+        "commit": "3acc9187d60084e25bcce4758a2ef44fd0075e7a"
       }
     },
     "at": "2026-12-09T05:49:12Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "lines": [
+      {
+        "seen": "2026-12-09T05:48:38Z",
+        "changes": {
+          "us": {
+            "type": "details",
+            "key": "p:2152983",
+            "kind": "item",
+            "slug": "overwatch-king-of-diamonds",
+            "title": "King of Diamonds",
+            "destination": "/family/overwatch/items/2152983/king-of-diamonds",
+            "seen": "2026-12-09T05:48:38Z",
+            "price": {
+              "fullAmount": "1,900 Coins",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "XWC",
+              "raw": 1900,
+              "labelFormat": null,
+              "discountId": null
+            },
+            "changed": [
+              "image"
+            ],
+            "from": {
+              "image": "//catalog.blzstatic.com//ff0/a795cecbcda57eaa4aedcf553d2b4349-lgnd.png"
+            },
+            "to": {
+              "image": "//catalog.blzstatic.com//2a/93aee82bc543afb9ee94c10d73a14c80-Web_1920x1080_S26_RoyalSuitDva.png"
+            },
+            "commit": "448ef2da56374fc1172e231543e041399e204cf1"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-09T05:53:34Z",
+        "changes": {
+          "eu": {
+            "type": "details",
+            "key": "p:2152983",
+            "kind": "item",
+            "slug": "overwatch-king-of-diamonds",
+            "title": "King of Diamonds",
+            "destination": "/family/overwatch/items/2152983/king-of-diamonds",
+            "seen": "2026-12-09T05:53:34Z",
+            "price": {
+              "fullAmount": "1,900 Coins",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "XWC",
+              "raw": 1900,
+              "labelFormat": null,
+              "discountId": null
+            },
+            "changed": [
+              "image"
+            ],
+            "from": {
+              "image": "//catalog.blzstatic.com//ff0/a795cecbcda57eaa4aedcf553d2b4349-lgnd.png"
+            },
+            "to": {
+              "image": "//catalog.blzstatic.com//2a/93aee82bc543afb9ee94c10d73a14c80-Web_1920x1080_S26_RoyalSuitDva.png"
+            },
+            "commit": "3acc9187d60084e25bcce4758a2ef44fd0075e7a"
+          },
+          "us": {
+            "type": "details",
+            "key": "p:2152983",
+            "kind": "item",
+            "slug": "overwatch-king-of-diamonds",
+            "title": "King of Diamonds",
+            "destination": "/family/overwatch/items/2152983/king-of-diamonds",
+            "seen": "2026-12-09T05:53:34Z",
+            "price": {
+              "fullAmount": "1,900 Coins",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "XWC",
+              "raw": 1900,
+              "labelFormat": null,
+              "discountId": null
+            },
+            "changed": [
+              "image"
+            ],
+            "from": {
+              "image": "//catalog.blzstatic.com//2a/93aee82bc543afb9ee94c10d73a14c80-Web_1920x1080_S26_RoyalSuitDva.png"
+            },
+            "to": {
+              "image": "//catalog.blzstatic.com//ff0/a795cecbcda57eaa4aedcf553d2b4349-lgnd.png"
+            },
+            "commit": "89e6a48e23ab8bf18c93a686934492c712a82226"
+          }
+        }
+      }
+    ],
+    "paired": true
   },
   {
     "type": "details",
@@ -54,7 +179,35 @@
         "slug": "overwatch-queen-of-hearts",
         "title": "Queen of Hearts",
         "destination": "/family/overwatch/items/2152322/queen-of-hearts",
-        "seen": "2026-12-09T05:48:38Z",
+        "seen": "2026-12-09T05:53:34Z",
+        "price": {
+          "fullAmount": "1,900 Coins",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "XWC",
+          "raw": 1900,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "changed": [
+          "image"
+        ],
+        "from": {
+          "image": "//catalog.blzstatic.com//f80/de971981a343ea07e78d989990605ba7-Web_1920x1080_S26_RoyalSuitWidowmaker.png"
+        },
+        "to": {
+          "image": "//catalog.blzstatic.com//ff0/5cf0ac0111ef80b781a60cf53086868c-lgnd.png"
+        },
+        "commit": "89e6a48e23ab8bf18c93a686934492c712a82226"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:2152322",
+        "kind": "item",
+        "slug": "overwatch-queen-of-hearts",
+        "title": "Queen of Hearts",
+        "destination": "/family/overwatch/items/2152322/queen-of-hearts",
+        "seen": "2026-12-09T05:53:34Z",
         "price": {
           "fullAmount": "1,900 Coins",
           "discountAmount": null,
@@ -73,13 +226,110 @@
         "to": {
           "image": "//catalog.blzstatic.com//f80/de971981a343ea07e78d989990605ba7-Web_1920x1080_S26_RoyalSuitWidowmaker.png"
         },
-        "commit": "448ef2da56374fc1172e231543e041399e204cf1"
+        "commit": "3acc9187d60084e25bcce4758a2ef44fd0075e7a"
       }
     },
     "at": "2026-12-09T05:49:12Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "lines": [
+      {
+        "seen": "2026-12-09T05:48:38Z",
+        "changes": {
+          "us": {
+            "type": "details",
+            "key": "p:2152322",
+            "kind": "item",
+            "slug": "overwatch-queen-of-hearts",
+            "title": "Queen of Hearts",
+            "destination": "/family/overwatch/items/2152322/queen-of-hearts",
+            "seen": "2026-12-09T05:48:38Z",
+            "price": {
+              "fullAmount": "1,900 Coins",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "XWC",
+              "raw": 1900,
+              "labelFormat": null,
+              "discountId": null
+            },
+            "changed": [
+              "image"
+            ],
+            "from": {
+              "image": "//catalog.blzstatic.com//ff0/5cf0ac0111ef80b781a60cf53086868c-lgnd.png"
+            },
+            "to": {
+              "image": "//catalog.blzstatic.com//f80/de971981a343ea07e78d989990605ba7-Web_1920x1080_S26_RoyalSuitWidowmaker.png"
+            },
+            "commit": "448ef2da56374fc1172e231543e041399e204cf1"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-09T05:53:34Z",
+        "changes": {
+          "eu": {
+            "type": "details",
+            "key": "p:2152322",
+            "kind": "item",
+            "slug": "overwatch-queen-of-hearts",
+            "title": "Queen of Hearts",
+            "destination": "/family/overwatch/items/2152322/queen-of-hearts",
+            "seen": "2026-12-09T05:53:34Z",
+            "price": {
+              "fullAmount": "1,900 Coins",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "XWC",
+              "raw": 1900,
+              "labelFormat": null,
+              "discountId": null
+            },
+            "changed": [
+              "image"
+            ],
+            "from": {
+              "image": "//catalog.blzstatic.com//ff0/5cf0ac0111ef80b781a60cf53086868c-lgnd.png"
+            },
+            "to": {
+              "image": "//catalog.blzstatic.com//f80/de971981a343ea07e78d989990605ba7-Web_1920x1080_S26_RoyalSuitWidowmaker.png"
+            },
+            "commit": "3acc9187d60084e25bcce4758a2ef44fd0075e7a"
+          },
+          "us": {
+            "type": "details",
+            "key": "p:2152322",
+            "kind": "item",
+            "slug": "overwatch-queen-of-hearts",
+            "title": "Queen of Hearts",
+            "destination": "/family/overwatch/items/2152322/queen-of-hearts",
+            "seen": "2026-12-09T05:53:34Z",
+            "price": {
+              "fullAmount": "1,900 Coins",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "XWC",
+              "raw": 1900,
+              "labelFormat": null,
+              "discountId": null
+            },
+            "changed": [
+              "image"
+            ],
+            "from": {
+              "image": "//catalog.blzstatic.com//f80/de971981a343ea07e78d989990605ba7-Web_1920x1080_S26_RoyalSuitWidowmaker.png"
+            },
+            "to": {
+              "image": "//catalog.blzstatic.com//ff0/5cf0ac0111ef80b781a60cf53086868c-lgnd.png"
+            },
+            "commit": "89e6a48e23ab8bf18c93a686934492c712a82226"
+          }
+        }
+      }
+    ],
+    "paired": true
   },
   {
     "type": "details",
@@ -115,12 +365,41 @@
           "image": "//catalog.blzstatic.com//4e/1d31bf71c169b6c8d49094e6fc7fef8e-Web_1920x1080_S26_RoyalSuitTracer.png"
         },
         "commit": "448ef2da56374fc1172e231543e041399e204cf1"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:2152969",
+        "kind": "item",
+        "slug": "overwatch-jack-of-clubs",
+        "title": "Jack of Clubs",
+        "destination": "/family/overwatch/items/2152969/jack-of-clubs",
+        "seen": "2026-12-09T05:53:34Z",
+        "price": {
+          "fullAmount": "1,900 Coins",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "XWC",
+          "raw": 1900,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "changed": [
+          "image"
+        ],
+        "from": {
+          "image": "//catalog.blzstatic.com//faa/a944a2b912b7fe7a430312872606501e-lgnd.png"
+        },
+        "to": {
+          "image": "//catalog.blzstatic.com//4e/1d31bf71c169b6c8d49094e6fc7fef8e-Web_1920x1080_S26_RoyalSuitTracer.png"
+        },
+        "commit": "3acc9187d60084e25bcce4758a2ef44fd0075e7a"
       }
     },
     "at": "2026-12-09T05:49:12Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   },
   {
     "type": "details",
@@ -156,11 +435,40 @@
           "image": "//catalog.blzstatic.com//71/ce34c6dbdf48ba8baa3161f245fa869f-Web_1920x1080_S26_RoyalSuitJetPackCat.png"
         },
         "commit": "448ef2da56374fc1172e231543e041399e204cf1"
+      },
+      "eu": {
+        "type": "details",
+        "key": "p:2154438",
+        "kind": "item",
+        "slug": "overwatch-ace-of-spades",
+        "title": "Ace of Spades",
+        "destination": "/family/overwatch/items/2154438/ace-of-spades",
+        "seen": "2026-12-09T05:53:34Z",
+        "price": {
+          "fullAmount": "1,000 Coins",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "XWC",
+          "raw": 1000,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "changed": [
+          "image"
+        ],
+        "from": {
+          "image": "//catalog.blzstatic.com//4a/2e8b5291d714606616b1120c21b62f57-epic.png"
+        },
+        "to": {
+          "image": "//catalog.blzstatic.com//71/ce34c6dbdf48ba8baa3161f245fa869f-Web_1920x1080_S26_RoyalSuitJetPackCat.png"
+        },
+        "commit": "3acc9187d60084e25bcce4758a2ef44fd0075e7a"
       }
     },
     "at": "2026-12-09T05:49:12Z",
     "digested": [
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   }
 ]
