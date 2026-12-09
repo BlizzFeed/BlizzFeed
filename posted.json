@@ -1,55 +1,5 @@
 [
   {
-    "type": "gone",
-    "family": "world-of-warcraft-forever",
-    "key": "bltef6ac574cdece076",
-    "slug": "wow-forever-free-trial",
-    "seen": "2026-12-09T19:38:45Z",
-    "changes": {
-      "us": {
-        "type": "gone",
-        "key": "bltef6ac574cdece076",
-        "kind": "item",
-        "slug": "wow-forever-free-trial",
-        "title": "World of Warcraft®: Forever - Free Trial (Windows PC only)",
-        "destination": "/product/wow-forever-free-trial",
-        "seen": "2026-12-09T19:38:45Z",
-        "price": {
-          "fullAmount": null,
-          "discountAmount": null,
-          "discountPercentage": null,
-          "currency": null,
-          "raw": 0,
-          "labelFormat": "Learn More",
-          "discountId": null
-        },
-        "commit": "c847b6433f38c1e66892b5ab66c2b64293e805d3"
-      },
-      "eu": {
-        "type": "gone",
-        "key": "bltef6ac574cdece076",
-        "kind": "item",
-        "slug": "wow-forever-free-trial",
-        "title": "World of Warcraft®: Forever - Free Trial (Windows PC only)",
-        "destination": "/product/wow-forever-free-trial",
-        "seen": "2026-12-09T19:48:28Z",
-        "price": {
-          "fullAmount": null,
-          "discountAmount": null,
-          "discountPercentage": null,
-          "currency": null,
-          "raw": 0,
-          "labelFormat": "Learn More",
-          "discountId": null
-        },
-        "commit": "ba9ee340c18493c97be154fdaf629d4bcc0314f2"
-      }
-    },
-    "at": "2026-12-09T19:39:21Z",
-    "digested": [],
-    "paired": true
-  },
-  {
     "type": "banner",
     "family": "world-of-warcraft-forever",
     "key": "blt86565f279d34915d",
@@ -63,11 +13,11 @@
         "slug": "wow-forever-free-trial",
         "title": "Start your free trial and adventure through the wilds of an untamed land",
         "destination": "/product/wow-forever-free-trial",
-        "seen": "2026-12-09T19:48:28Z",
+        "seen": "2026-12-09T20:13:55Z",
         "button": "Try Now",
-        "product": null,
-        "what": "removed",
-        "commit": "ba9ee340c18493c97be154fdaf629d4bcc0314f2"
+        "product": "World of Warcraft®: Forever - Free Trial (Windows PC only)",
+        "what": "back",
+        "commit": "03d8deccd88224213a9cdeba4f1220c83f32e53d"
       },
       "us": {
         "type": "banner",
@@ -76,14 +26,128 @@
         "slug": "wow-forever-free-trial",
         "title": "Start your free trial and adventure through the wilds of an untamed land",
         "destination": "/product/wow-forever-free-trial",
-        "seen": "2026-12-09T19:48:28Z",
+        "seen": "2026-12-09T20:13:55Z",
         "button": "Try Now",
-        "product": null,
-        "what": "removed",
-        "commit": "ac3448210a323395c2b7c347ed59e6f4f6ff842a"
+        "product": "World of Warcraft®: Forever - Free Trial (Windows PC only)",
+        "what": "back",
+        "commit": "f497d8005f97a4dcb4c2cb00bb2360868a2d91eb"
       }
     },
     "at": "2026-12-09T19:49:05Z",
+    "digested": [],
+    "paired": true,
+    "lines": [
+      {
+        "seen": "2026-12-09T19:48:28Z",
+        "changes": {
+          "eu": {
+            "type": "banner",
+            "key": "blt86565f279d34915d",
+            "kind": "banner",
+            "slug": "wow-forever-free-trial",
+            "title": "Start your free trial and adventure through the wilds of an untamed land",
+            "destination": "/product/wow-forever-free-trial",
+            "seen": "2026-12-09T19:48:28Z",
+            "button": "Try Now",
+            "product": null,
+            "what": "removed",
+            "commit": "ba9ee340c18493c97be154fdaf629d4bcc0314f2"
+          },
+          "us": {
+            "type": "banner",
+            "key": "blt86565f279d34915d",
+            "kind": "banner",
+            "slug": "wow-forever-free-trial",
+            "title": "Start your free trial and adventure through the wilds of an untamed land",
+            "destination": "/product/wow-forever-free-trial",
+            "seen": "2026-12-09T19:48:28Z",
+            "button": "Try Now",
+            "product": null,
+            "what": "removed",
+            "commit": "ac3448210a323395c2b7c347ed59e6f4f6ff842a"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-09T20:13:55Z",
+        "changes": {
+          "eu": {
+            "type": "banner",
+            "key": "blt86565f279d34915d",
+            "kind": "banner",
+            "slug": "wow-forever-free-trial",
+            "title": "Start your free trial and adventure through the wilds of an untamed land",
+            "destination": "/product/wow-forever-free-trial",
+            "seen": "2026-12-09T20:13:55Z",
+            "button": "Try Now",
+            "product": "World of Warcraft®: Forever - Free Trial (Windows PC only)",
+            "what": "back",
+            "commit": "03d8deccd88224213a9cdeba4f1220c83f32e53d"
+          },
+          "us": {
+            "type": "banner",
+            "key": "blt86565f279d34915d",
+            "kind": "banner",
+            "slug": "wow-forever-free-trial",
+            "title": "Start your free trial and adventure through the wilds of an untamed land",
+            "destination": "/product/wow-forever-free-trial",
+            "seen": "2026-12-09T20:13:55Z",
+            "button": "Try Now",
+            "product": "World of Warcraft®: Forever - Free Trial (Windows PC only)",
+            "what": "back",
+            "commit": "f497d8005f97a4dcb4c2cb00bb2360868a2d91eb"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "type": "back",
+    "family": "world-of-warcraft-forever",
+    "key": "bltef6ac574cdece076",
+    "slug": "wow-forever-free-trial",
+    "seen": "2026-12-09T20:13:55Z",
+    "changes": {
+      "eu": {
+        "type": "back",
+        "key": "bltef6ac574cdece076",
+        "kind": "item",
+        "slug": "wow-forever-free-trial",
+        "title": "World of Warcraft®: Forever - Free Trial (Windows PC only)",
+        "destination": "/product/wow-forever-free-trial",
+        "seen": "2026-12-09T20:13:55Z",
+        "price": {
+          "fullAmount": null,
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": null,
+          "raw": 0,
+          "labelFormat": "Learn More",
+          "discountId": null
+        },
+        "commit": "03d8deccd88224213a9cdeba4f1220c83f32e53d"
+      },
+      "us": {
+        "type": "back",
+        "key": "bltef6ac574cdece076",
+        "kind": "item",
+        "slug": "wow-forever-free-trial",
+        "title": "World of Warcraft®: Forever - Free Trial (Windows PC only)",
+        "destination": "/product/wow-forever-free-trial",
+        "seen": "2026-12-09T20:13:55Z",
+        "price": {
+          "fullAmount": null,
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": null,
+          "raw": 0,
+          "labelFormat": "Learn More",
+          "discountId": null
+        },
+        "commit": "f497d8005f97a4dcb4c2cb00bb2360868a2d91eb"
+      }
+    },
+    "at": "2026-12-09T20:14:31Z",
     "digested": [],
     "paired": true
   }
