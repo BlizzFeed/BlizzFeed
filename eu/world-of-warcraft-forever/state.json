@@ -165,8 +165,9 @@
         "Banner"
       ],
       "first_seen": "2026-12-09T18:53:31Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-09T19:48:28Z"
     },
     "bltef6ac574cdece076": {
       "key": "bltef6ac574cdece076",
@@ -196,8 +197,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-09T18:53:31Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-09T19:48:28Z"
     }
   },
   "suspect": false
