@@ -198,6 +198,26 @@
       "first_seen": "2026-12-09T18:53:31Z",
       "status": "listed",
       "misses": 0
+    },
+    "bltbe7d01c6846ceb5f": {
+      "key": "bltbe7d01c6846ceb5f",
+      "kind": "banner",
+      "cmsId": "bltbe7d01c6846ceb5f",
+      "slug": "world-of-warcraft-forever",
+      "itemId": null,
+      "title": "Test your mettle in the fires of the first raids",
+      "productPageName": null,
+      "headline": "",
+      "subHeadline": "Test your mettle in the fires of the first raids",
+      "buttonText": "Subscribe and Play Now",
+      "destination": "/product/world-of-warcraft-forever",
+      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt3c4eac2449e6bad3/6b0f3cc2dc4e9302fcac2c64/WoW_Forever_RaidUnlockKeyVisual_SupportAssets_Launcher_Carousel_1600x500.png",
+      "sections": [
+        "Banner"
+      ],
+      "first_seen": "2026-12-09T23:28:31Z",
+      "status": "listed",
+      "misses": 0
     }
   },
   "suspect": false
