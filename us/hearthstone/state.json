@@ -429,10 +429,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "blank_since": "2026-12-09T19:23:34Z"
-      }
+      "misses": 0
     },
     "bltcb7fa0a51fb130c1": {
       "key": "bltcb7fa0a51fb130c1",
@@ -465,10 +462,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "blank_since": "2026-12-09T19:23:34Z"
-      }
+      "misses": 0
     },
     "bltc24c94f28e17ff49": {
       "key": "bltc24c94f28e17ff49",
@@ -1901,8 +1895,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "blt9fc5c267d7e0e4c9": {
       "key": "blt9fc5c267d7e0e4c9",
@@ -4419,10 +4413,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-12-08T18:03:36Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "blank_since": "2026-12-09T19:18:42Z"
-      }
+      "misses": 0
     },
     "p:2151574": {
       "key": "p:2151574",
