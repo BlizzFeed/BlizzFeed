@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "type": "banner",
+    "family": "world-of-warcraft-forever",
+    "key": "bltbe7d01c6846ceb5f",
+    "slug": "world-of-warcraft-forever",
+    "seen": "2026-12-09T23:23:43Z",
+    "changes": {
+      "us": {
+        "type": "banner",
+        "key": "bltbe7d01c6846ceb5f",
+        "kind": "banner",
+        "slug": "world-of-warcraft-forever",
+        "title": "Test your mettle in the fires of the first raids",
+        "destination": "/product/world-of-warcraft-forever",
+        "seen": "2026-12-09T23:23:43Z",
+        "button": "Subscribe and Play Now",
+        "product": "World of Warcraft®: Forever ",
+        "what": "added",
+        "commit": "bee8a72e4e30efa834bcffa60d715edfe4c520db"
+      }
+    },
+    "at": "2026-12-09T23:24:18Z",
+    "digested": []
+  }
+]
