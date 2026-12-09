@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "type": "gone",
+    "family": "world-of-warcraft-forever",
+    "key": "bltef6ac574cdece076",
+    "slug": "wow-forever-free-trial",
+    "seen": "2026-12-09T19:38:45Z",
+    "changes": {
+      "us": {
+        "type": "gone",
+        "key": "bltef6ac574cdece076",
+        "kind": "item",
+        "slug": "wow-forever-free-trial",
+        "title": "World of Warcraft®: Forever - Free Trial (Windows PC only)",
+        "destination": "/product/wow-forever-free-trial",
+        "seen": "2026-12-09T19:38:45Z",
+        "price": {
+          "fullAmount": null,
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": null,
+          "raw": 0,
+          "labelFormat": "Learn More",
+          "discountId": null
+        },
+        "commit": "c847b6433f38c1e66892b5ab66c2b64293e805d3"
+      }
+    },
+    "at": "2026-12-09T19:39:21Z",
+    "digested": []
+  }
+]
