@@ -429,8 +429,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "bltcb7fa0a51fb130c1": {
       "key": "bltcb7fa0a51fb130c1",
