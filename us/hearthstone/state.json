@@ -4413,7 +4413,10 @@
       "expiresAtMs": null,
       "first_seen": "2026-12-08T18:03:36Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "blank_since": "2026-12-09T19:18:42Z"
+      }
     },
     "p:2151574": {
       "key": "p:2151574",
