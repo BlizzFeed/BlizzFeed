@@ -147,6 +147,57 @@
       "first_seen": "2026-11-25T18:06:36Z",
       "status": "listed",
       "misses": 0
+    },
+    "blt86565f279d34915d": {
+      "key": "blt86565f279d34915d",
+      "kind": "banner",
+      "cmsId": "blt86565f279d34915d",
+      "slug": "wow-forever-free-trial",
+      "itemId": null,
+      "title": "Start your free trial and adventure through the wilds of an untamed land",
+      "productPageName": null,
+      "headline": "",
+      "subHeadline": "Start your free trial and adventure through the wilds of an untamed land",
+      "buttonText": "Try Now",
+      "destination": "/product/wow-forever-free-trial",
+      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/bltbf9c8c0654b660fc/6b0f5d75100fbbe99dd8af8a/WoW_HunterBear_BnetShop_HeaderDesktop_1600x500_(1).png",
+      "sections": [
+        "Banner"
+      ],
+      "first_seen": "2026-12-09T18:53:31Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "bltef6ac574cdece076": {
+      "key": "bltef6ac574cdece076",
+      "kind": "item",
+      "cmsId": "bltef6ac574cdece076",
+      "slug": "wow-forever-free-trial",
+      "title": "World of Warcraft®: Forever - Free Trial (Windows PC only)",
+      "description": "Free Trial",
+      "categoryId": "free-trial",
+      "itemId": null,
+      "productIds": [],
+      "subscriptionIds": [],
+      "destination": "/product/wow-forever-free-trial",
+      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt69d4afc089c8b942/6b0f414658c18d8d1c9e2ee2/WoW_HunterBear_BnetShop_ProductAssetGallery_1920x1080.png",
+      "sections": [
+        "Free Trial"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": null,
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": null,
+        "raw": 0,
+        "labelFormat": "Learn More",
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-09T18:53:31Z",
+      "status": "listed",
+      "misses": 0
     }
   },
   "suspect": false
