@@ -181,11 +181,11 @@
       ],
       "badge": null,
       "price": {
-        "fullAmount": "£8.39",
+        "fullAmount": "€9.99",
         "discountAmount": null,
         "discountPercentage": null,
-        "currency": "GBP",
-        "raw": 8.39,
+        "currency": "EUR",
+        "raw": 9.99,
         "labelFormat": "From {0}",
         "discountId": null
       },
@@ -195,10 +195,10 @@
       "misses": 0,
       "settle": {
         "from": {
-          "fullAmount": "€9.99",
+          "fullAmount": "£8.39",
           "discountAmount": null
         },
-        "until": "2026-12-10T17:00:34.000Z"
+        "until": "2026-12-10T17:05:26.000Z"
       }
     },
     "bltaed8c2dfebd418e2": {
@@ -226,11 +226,11 @@
       ],
       "badge": null,
       "price": {
-        "fullAmount": "£4.39",
+        "fullAmount": "€4.99",
         "discountAmount": null,
         "discountPercentage": null,
-        "currency": "GBP",
-        "raw": 4.39,
+        "currency": "EUR",
+        "raw": 4.99,
         "labelFormat": "From {0}",
         "discountId": null
       },
@@ -240,10 +240,10 @@
       "misses": 0,
       "settle": {
         "from": {
-          "fullAmount": "€4.99",
+          "fullAmount": "£4.39",
           "discountAmount": null
         },
-        "until": "2026-12-10T17:00:34.000Z"
+        "until": "2026-12-10T17:05:26.000Z"
       }
     },
     "blt96e4f0ad614bec41": {
