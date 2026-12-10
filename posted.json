@@ -10,10 +10,10 @@
         "type": "details",
         "key": "blt48610d16197268cf",
         "kind": "item",
-        "slug": "",
-        "title": "",
-        "destination": "",
-        "seen": "2026-12-10T18:03:53Z",
+        "slug": "world-of-warcraft-ascended-regalia-pack",
+        "title": "Ascended Regalia Pack",
+        "destination": "/product/world-of-warcraft-ascended-regalia-pack?p=1953116",
+        "seen": "2026-12-10T18:08:44Z",
         "price": {
           "fullAmount": "€30.00",
           "discountAmount": null,
@@ -27,15 +27,84 @@
           "title"
         ],
         "from": {
-          "title": "Ascended Regalia Pack"
-        },
-        "to": {
           "title": ""
         },
-        "commit": "8eddd0847ff40a6da1ec38e4d000441d66b39327"
+        "to": {
+          "title": "Ascended Regalia Pack"
+        },
+        "commit": "c8d78840586223905cdfbeefe20156bad2c3966d"
       }
     },
     "at": "2026-12-10T18:04:28Z",
-    "digested": []
+    "digested": [],
+    "lines": [
+      {
+        "seen": "2026-12-10T18:03:53Z",
+        "changes": {
+          "eu": {
+            "type": "details",
+            "key": "blt48610d16197268cf",
+            "kind": "item",
+            "slug": "",
+            "title": "",
+            "destination": "",
+            "seen": "2026-12-10T18:03:53Z",
+            "price": {
+              "fullAmount": "€30.00",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "EUR",
+              "raw": 30,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "changed": [
+              "title"
+            ],
+            "from": {
+              "title": "Ascended Regalia Pack"
+            },
+            "to": {
+              "title": ""
+            },
+            "commit": "8eddd0847ff40a6da1ec38e4d000441d66b39327"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-10T18:08:44Z",
+        "changes": {
+          "eu": {
+            "type": "details",
+            "key": "blt48610d16197268cf",
+            "kind": "item",
+            "slug": "world-of-warcraft-ascended-regalia-pack",
+            "title": "Ascended Regalia Pack",
+            "destination": "/product/world-of-warcraft-ascended-regalia-pack?p=1953116",
+            "seen": "2026-12-10T18:08:44Z",
+            "price": {
+              "fullAmount": "€30.00",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "EUR",
+              "raw": 30,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "changed": [
+              "title"
+            ],
+            "from": {
+              "title": ""
+            },
+            "to": {
+              "title": "Ascended Regalia Pack"
+            },
+            "commit": "c8d78840586223905cdfbeefe20156bad2c3966d"
+          }
+        }
+      }
+    ],
+    "paired": true
   }
 ]
