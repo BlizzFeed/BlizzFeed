@@ -87,6 +87,14 @@ async function fetchPayload(session, url) {
 	return response.text;
 }
 
+const REGION_CURRENCY = { eu: 'EUR', us: 'USD' };
+
+/** The first real-money currency on the page that isn't the region's. The EU host is sometimes served a whole page in SEK or GBP; the X-codes are in-game currencies. */
+export function foreignCurrency(items, region) {
+	const expected = REGION_CURRENCY[region];
+	return expected ? Object.values(items).map((i) => i.price?.currency).find((c) => c && !c.startsWith('X') && c !== expected) ?? null : null;
+}
+
 /** The family page's data payload (the Next.js RSC stream). */
 export const fetchFamily = (session, base, family) => fetchPayload(session, `${base}/family/${family}`);
 

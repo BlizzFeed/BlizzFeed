@@ -114,3 +114,11 @@ test('a session sends a cookie back to its own host, and a domain cookie to the 
 	session.remember(answer('XSRF-TOKEN=; Max-Age=0', 'deviceTrackingId=; Domain=battle.net; Expires=Thu, 01 Jan 1970 00:00:00 GMT'), 'eu.shop.battle.net');
 	assert.equal(session.cookieHeader('eu.shop.battle.net'), ''); // both expired by the server
 });
+
+test('foreignCurrency flags a real currency other than the region\'s, and ignores in-game ones', () => {
+	const page = (...currencies) => Object.fromEntries(currencies.map((currency, n) => [n, { price: currency ? { currency } : null }]));
+	assert.equal(shop.foreignCurrency(page('EUR', 'XVV', null), 'eu'), null);
+	assert.equal(shop.foreignCurrency(page('EUR', 'SEK'), 'eu'), 'SEK');
+	assert.equal(shop.foreignCurrency(page('USD', 'XWC'), 'us'), null);
+	assert.equal(shop.foreignCurrency(page('EUR'), 'us'), 'EUR');
+});

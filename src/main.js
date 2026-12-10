@@ -200,12 +200,30 @@ async function shopDryRun(region, family) {
 	}
 }
 
+const CURRENCY_TRIES = 3;
+
+/** A family page parsed, fetched again until it shows the region's own currency (a stale copy in another one isn't a price change). */
+async function fetchItems(session, region, base, slug, delaySeconds) {
+	let wrong;
+	for (let attempt = 0; attempt < CURRENCY_TRIES; attempt++) {
+		if (attempt) {
+			await wait(delaySeconds * 1000);
+		}
+		const items = shop.parseItems(await shop.fetchFamily(session, base, slug));
+		wrong = shop.foreignCurrency(items, region);
+		if (!wrong) {
+			return items;
+		}
+	}
+	throw new Error(`prices in ${wrong}, not the region's currency`);
+}
+
 /** n more parsed copies of a family page, spaced like the sweep's own fetches. */
-async function extraCopies(session, base, slug, n, delaySeconds) {
+async function extraCopies(session, region, base, slug, n, delaySeconds) {
 	const pages = [];
 	for (let i = 0; i < n; i++) {
 		await wait(delaySeconds * 1000);
-		pages.push(shop.parseItems(await shop.fetchFamily(session, base, slug)));
+		pages.push(await fetchItems(session, region, base, slug, delaySeconds));
 	}
 	return pages;
 }
@@ -226,7 +244,7 @@ async function shopSweep(region, family) {
 			const watched = { id: label, failuresBeforeAlert: config.failures_before_alert };
 			let items;
 			try {
-				items = shop.parseItems(await shop.fetchFamily(session, base, slug));
+				items = await fetchItems(session, name, base, slug, config.fetch_delay_seconds);
 				if (!Object.keys(items).length) {
 					throw new Error('no items (page changed?)');
 				}
@@ -243,7 +261,7 @@ async function shopSweep(region, family) {
 				diff.alerts.push(alert);
 			}
 			const old = shopDiffer.loadState(SHOP_DIR, name, slug);
-			const [fresh, changes] = await shopDiffer.sweep(old, items, now, config.gone_after_misses, (item) => shop.itemOnSale(session, base, slug, item), (n) => extraCopies(session, base, slug, n, config.fetch_delay_seconds));
+			const [fresh, changes] = await shopDiffer.sweep(old, items, now, config.gone_after_misses, (item) => shop.itemOnSale(session, base, slug, item), (n) => extraCopies(session, name, base, slug, n, config.fetch_delay_seconds));
 			shopDiffer.writeFamily(SHOP_DIR, name, slug, fresh, changes, old === null);
 			diff.families[label] = { baseline: old === null, items: Object.keys(items).length, changes };
 			logger.success(`[${label}] ${Object.keys(items).length} items, ${changes.length} change(s)${old === null ? ' (baseline, nothing reported)' : ''}`);
