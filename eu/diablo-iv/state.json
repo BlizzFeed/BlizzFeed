@@ -82,18 +82,25 @@
       ],
       "badge": null,
       "price": {
-        "fullAmount": "€89.99",
+        "fullAmount": "SEK999.00",
         "discountAmount": null,
         "discountPercentage": null,
-        "currency": "EUR",
-        "raw": 89.99,
+        "currency": "SEK",
+        "raw": 999,
         "labelFormat": "",
         "discountId": null
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "from": {
+          "fullAmount": "€89.99",
+          "discountAmount": null
+        },
+        "until": "2026-12-10T12:38:30.000Z"
+      }
     },
     "blt10d202fda7e4bf57": {
       "key": "blt10d202fda7e4bf57",
@@ -115,18 +122,25 @@
       ],
       "badge": null,
       "price": {
-        "fullAmount": "€59.99",
+        "fullAmount": "SEK674.00",
         "discountAmount": null,
         "discountPercentage": null,
-        "currency": "EUR",
-        "raw": 59.99,
+        "currency": "SEK",
+        "raw": 674,
         "labelFormat": "",
         "discountId": null
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "from": {
+          "fullAmount": "€59.99",
+          "discountAmount": null
+        },
+        "until": "2026-12-10T12:38:30.000Z"
+      }
     },
     "blt0a11974afe6fcf09": {
       "key": "blt0a11974afe6fcf09",
@@ -148,18 +162,25 @@
       ],
       "badge": null,
       "price": {
-        "fullAmount": "€39.99",
+        "fullAmount": "SEK449.00",
         "discountAmount": null,
         "discountPercentage": null,
-        "currency": "EUR",
-        "raw": 39.99,
+        "currency": "SEK",
+        "raw": 449,
         "labelFormat": "",
         "discountId": null
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "from": {
+          "fullAmount": "€39.99",
+          "discountAmount": null
+        },
+        "until": "2026-12-10T12:38:30.000Z"
+      }
     },
     "bltcae26533e788ec0e": {
       "key": "bltcae26533e788ec0e",
@@ -181,18 +202,25 @@
       ],
       "badge": null,
       "price": {
-        "fullAmount": "€49.99",
+        "fullAmount": "SEK599.00",
         "discountAmount": null,
         "discountPercentage": null,
-        "currency": "EUR",
-        "raw": 49.99,
+        "currency": "SEK",
+        "raw": 599,
         "labelFormat": "",
         "discountId": null
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "from": {
+          "fullAmount": "€49.99",
+          "discountAmount": null
+        },
+        "until": "2026-12-10T12:38:30.000Z"
+      }
     },
     "blt5d94c1c0d75f49c8": {
       "key": "blt5d94c1c0d75f49c8",
@@ -214,18 +242,25 @@
       ],
       "badge": null,
       "price": {
-        "fullAmount": "€69.99",
+        "fullAmount": "SEK789.00",
         "discountAmount": null,
         "discountPercentage": null,
-        "currency": "EUR",
-        "raw": 69.99,
+        "currency": "SEK",
+        "raw": 789,
         "labelFormat": "",
         "discountId": null
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "from": {
+          "fullAmount": "€69.99",
+          "discountAmount": null
+        },
+        "until": "2026-12-10T12:38:30.000Z"
+      }
     },
     "blt09b0524ff3a750dd": {
       "key": "blt09b0524ff3a750dd",
@@ -252,18 +287,25 @@
       ],
       "badge": null,
       "price": {
-        "fullAmount": "€4.99",
+        "fullAmount": "SEK59.00",
         "discountAmount": null,
         "discountPercentage": null,
-        "currency": "EUR",
-        "raw": 4.99,
+        "currency": "SEK",
+        "raw": 59,
         "labelFormat": "From {0}",
         "discountId": null
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "from": {
+          "fullAmount": "€4.99",
+          "discountAmount": null
+        },
+        "until": "2026-12-10T12:38:30.000Z"
+      }
     },
     "blt53a37c5a0638be72": {
       "key": "blt53a37c5a0638be72",
