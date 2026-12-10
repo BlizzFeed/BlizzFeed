@@ -113,14 +113,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK959.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blte8e11bfb894010cf": {
       "key": "blte8e11bfb894010cf",
@@ -153,14 +146,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK479.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blt1fd2979ff1de2bd5": {
       "key": "blt1fd2979ff1de2bd5",
@@ -193,14 +179,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK959.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blt7105e6b135417ef6": {
       "key": "blt7105e6b135417ef6",
@@ -233,14 +212,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK479.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blta8d0e146eb12dc05": {
       "key": "blta8d0e146eb12dc05",
@@ -335,14 +307,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK239.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blt1fb73c7b19775af0": {
       "key": "blt1fb73c7b19775af0",
@@ -375,14 +340,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK299.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "bltc4c47dbc12ddde64": {
       "key": "bltc4c47dbc12ddde64",
@@ -419,14 +377,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK299.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blt3c7921902c83fc75": {
       "key": "blt3c7921902c83fc75",
@@ -459,14 +410,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK299.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "bltba181714ec661d5b": {
       "key": "bltba181714ec661d5b",
@@ -499,14 +443,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK299.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blt9bd788a40c9d3a67": {
       "key": "blt9bd788a40c9d3a67",
@@ -543,14 +480,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK299.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blt0a97dca18bbc37d2": {
       "key": "blt0a97dca18bbc37d2",
@@ -583,14 +513,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK359.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blt86eb4ef294c81a32": {
       "key": "blt86eb4ef294c81a32",
@@ -623,14 +546,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK299.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blte6b6b301bb825635": {
       "key": "blte6b6b301bb825635",
@@ -663,14 +579,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK299.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blte05a14b74f928bd8": {
       "key": "blte05a14b74f928bd8",
@@ -703,14 +612,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK299.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blt36d60ef4691bdbf3": {
       "key": "blt36d60ef4691bdbf3",
@@ -743,14 +645,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK299.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blt812de00f8a414d5b": {
       "key": "blt812de00f8a414d5b",
@@ -783,14 +678,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK179.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blte3f81eae205cece3": {
       "key": "blte3f81eae205cece3",
@@ -823,14 +711,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK119.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blt88ce153b2e58605d": {
       "key": "blt88ce153b2e58605d",
@@ -863,14 +744,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK119.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blt2500896a56c1df8c": {
       "key": "blt2500896a56c1df8c",
@@ -903,14 +777,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK119.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blt8e5aa1cca598cdfb": {
       "key": "blt8e5aa1cca598cdfb",
@@ -943,14 +810,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK119.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "bltb18c1114726982d0": {
       "key": "bltb18c1114726982d0",
@@ -983,14 +843,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK119.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blt237395c2d92d51a4": {
       "key": "blt237395c2d92d51a4",
@@ -1023,14 +876,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK119.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blt7373893b77fc524d": {
       "key": "blt7373893b77fc524d",
@@ -1063,14 +909,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK119.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blt0c25669b1483d6ee": {
       "key": "blt0c25669b1483d6ee",
@@ -1103,14 +942,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK119.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "bltcd2fee37bc805c44": {
       "key": "bltcd2fee37bc805c44",
@@ -1143,14 +975,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK119.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blt97c8621f451fb980": {
       "key": "blt97c8621f451fb980",
@@ -1183,14 +1008,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK119.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "bltefc2f42ef7974084": {
       "key": "bltefc2f42ef7974084",
@@ -1223,14 +1041,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK119.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "bltaa7a0d1bb1803daf": {
       "key": "bltaa7a0d1bb1803daf",
@@ -1263,14 +1074,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK119.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blt7bb30f86fca000f2": {
       "key": "blt7bb30f86fca000f2",
@@ -1303,14 +1107,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK119.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blte3ba707cda4a5ea4": {
       "key": "blte3ba707cda4a5ea4",
@@ -1343,14 +1140,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK119.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blt6f0f887de46bef3b": {
       "key": "blt6f0f887de46bef3b",
@@ -1383,14 +1173,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK119.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blt4d03a2d45f85506f": {
       "key": "blt4d03a2d45f85506f",
@@ -1423,14 +1206,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK119.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blt2540288ca03d266a": {
       "key": "blt2540288ca03d266a",
@@ -1463,14 +1239,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK239.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blt18c45a5b98e21f96": {
       "key": "blt18c45a5b98e21f96",
@@ -1503,14 +1272,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK96.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "bltabc113510da12b57": {
       "key": "bltabc113510da12b57",
@@ -1543,14 +1305,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK719.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "bltccd3dd53ff0e50d1": {
       "key": "bltccd3dd53ff0e50d1",
@@ -1585,14 +1340,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK299.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blt68558425edb0371e": {
       "key": "blt68558425edb0371e",
@@ -1627,14 +1375,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK359.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blta657928f34861156": {
       "key": "blta657928f34861156",
@@ -1669,14 +1410,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK299.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "bltf8d9222c7eb0dd62": {
       "key": "bltf8d9222c7eb0dd62",
@@ -1712,14 +1446,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK119.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blt4043b09829578134": {
       "key": "blt4043b09829578134",
@@ -1752,14 +1479,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK239.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blta2d8bd8a05c7c620": {
       "key": "blta2d8bd8a05c7c620",
@@ -1792,14 +1512,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK719.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blt293f3b01dca48c3a": {
       "key": "blt293f3b01dca48c3a",
@@ -1834,14 +1547,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK119.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T12:43:42.000Z"
-      }
+      "misses": 0
     },
     "blt6361d134cce4bfcc": {
       "key": "blt6361d134cce4bfcc",
