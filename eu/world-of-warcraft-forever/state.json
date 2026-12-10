@@ -22,11 +22,11 @@
       ],
       "badge": "New",
       "price": {
-        "fullAmount": "£25.99",
+        "fullAmount": "€29.99",
         "discountAmount": null,
         "discountPercentage": null,
-        "currency": "GBP",
-        "raw": 25.99,
+        "currency": "EUR",
+        "raw": 29.99,
         "labelFormat": "From {0}",
         "discountId": null
       },
@@ -36,10 +36,10 @@
       "misses": 0,
       "settle": {
         "from": {
-          "fullAmount": "€29.99",
+          "fullAmount": "£25.99",
           "discountAmount": null
         },
-        "until": "2026-12-10T17:00:34.000Z"
+        "until": "2026-12-10T17:05:26.000Z"
       }
     },
     "bltb8de298c16fdd208": {
@@ -70,11 +70,11 @@
       ],
       "badge": null,
       "price": {
-        "fullAmount": "£9.30/month",
+        "fullAmount": "€10.99/month",
         "discountAmount": null,
         "discountPercentage": 15.39,
-        "currency": "GBP",
-        "raw": 55.79,
+        "currency": "EUR",
+        "raw": 65.94,
         "labelFormat": "From {0}",
         "discountId": null
       },
@@ -84,10 +84,10 @@
       "misses": 0,
       "settle": {
         "from": {
-          "fullAmount": "€10.99/month",
+          "fullAmount": "£9.30/month",
           "discountAmount": null
         },
-        "until": "2026-12-10T17:00:34.000Z"
+        "until": "2026-12-10T17:05:26.000Z"
       }
     },
     "blt6b236b4a673bf891": {
