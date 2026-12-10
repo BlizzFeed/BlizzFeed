@@ -5061,8 +5061,8 @@
         "Banner"
       ],
       "first_seen": "2026-12-10T00:28:33Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     }
   },
   "suspect": false
