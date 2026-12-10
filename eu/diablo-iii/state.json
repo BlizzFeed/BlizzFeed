@@ -51,14 +51,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK479.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T18:08:22.000Z"
-      }
+      "misses": 0
     },
     "bltf716f92174e7ee64": {
       "key": "bltf716f92174e7ee64",
@@ -91,14 +84,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK359.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T18:08:22.000Z"
-      }
+      "misses": 0
     },
     "bltbdb6a8942166a262": {
       "key": "bltbdb6a8942166a262",
@@ -131,14 +117,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK239.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T18:08:22.000Z"
-      }
+      "misses": 0
     },
     "blt3b24a4738f0450ba": {
       "key": "blt3b24a4738f0450ba",
@@ -172,14 +151,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK239.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T18:08:22.000Z"
-      }
+      "misses": 0
     },
     "blt9b2b7302f2ddb036": {
       "key": "blt9b2b7302f2ddb036",
@@ -212,14 +184,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "SEK179.00",
-          "discountAmount": null
-        },
-        "until": "2026-12-10T18:08:22.000Z"
-      }
+      "misses": 0
     },
     "blt53a37c5a0638be72": {
       "key": "blt53a37c5a0638be72",
