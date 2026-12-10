@@ -22,18 +22,25 @@
       ],
       "badge": "New",
       "price": {
-        "fullAmount": "€29.99",
+        "fullAmount": "SEK329.00",
         "discountAmount": null,
         "discountPercentage": null,
-        "currency": "EUR",
-        "raw": 29.99,
+        "currency": "SEK",
+        "raw": 329,
         "labelFormat": "From {0}",
         "discountId": null
       },
       "expiresAtMs": null,
       "first_seen": "2026-11-11T23:09:38Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "from": {
+          "fullAmount": "€29.99",
+          "discountAmount": null
+        },
+        "until": "2026-12-10T11:48:24.000Z"
+      }
     },
     "bltb8de298c16fdd208": {
       "key": "bltb8de298c16fdd208",
@@ -63,18 +70,25 @@
       ],
       "badge": null,
       "price": {
-        "fullAmount": "€10.99/month",
+        "fullAmount": "SEK131.50/month",
         "discountAmount": null,
-        "discountPercentage": 15.39,
-        "currency": "EUR",
-        "raw": 65.94,
+        "discountPercentage": 15.16,
+        "currency": "SEK",
+        "raw": 789,
         "labelFormat": "From {0}",
         "discountId": null
       },
       "expiresAtMs": null,
       "first_seen": "2026-11-11T23:09:38Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "from": {
+          "fullAmount": "€10.99/month",
+          "discountAmount": null
+        },
+        "until": "2026-12-10T11:48:24.000Z"
+      }
     },
     "blt6b236b4a673bf891": {
       "key": "blt6b236b4a673bf891",
