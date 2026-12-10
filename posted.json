@@ -1,1 +1,36 @@
-[]
+[
+  {
+    "type": "new",
+    "family": "diablo-immortal",
+    "key": "p:2162027",
+    "slug": "diablo-immortal-champions-bounty-random-set-item",
+    "seen": "2026-12-10T16:05:40Z",
+    "changes": {
+      "eu": {
+        "type": "new",
+        "key": "p:2162027",
+        "kind": "item",
+        "slug": "diablo-immortal-champions-bounty-random-set-item",
+        "title": "Champion's Bounty - Random Set Item",
+        "destination": "/family/diablo-immortal/items/2162027/champions-bounty-random-set-item",
+        "seen": "2026-12-10T16:05:40Z",
+        "price": null,
+        "commit": "80b6f5b363636798178d6e215fe1148d8fb9aea2"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:2162027",
+        "kind": "item",
+        "slug": "diablo-immortal-champions-bounty-random-set-item",
+        "title": "Champion's Bounty - Random Set Item",
+        "destination": "/family/diablo-immortal/items/2162027/champions-bounty-random-set-item",
+        "seen": "2026-12-10T16:05:40Z",
+        "price": null,
+        "commit": "0e072de2a6eaba34355d4385fece02df6393ea58"
+      }
+    },
+    "at": "2026-12-10T16:06:18Z",
+    "digested": [],
+    "paired": true
+  }
+]
