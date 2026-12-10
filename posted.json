@@ -73,5 +73,80 @@
     },
     "at": "2026-12-10T21:44:10Z",
     "digested": []
+  },
+  {
+    "type": "badge",
+    "family": "hearthstone",
+    "key": "blt1d1fbd6cc3183da4",
+    "slug": "2073449",
+    "seen": "2026-12-10T21:58:36Z",
+    "changes": {
+      "eu": {
+        "type": "badge",
+        "key": "blt1d1fbd6cc3183da4",
+        "kind": "item",
+        "slug": "2073449",
+        "title": "Hearthstone®: Kayn's Runestone Bundle",
+        "destination": "/family/hearthstone/items/2073449",
+        "seen": "2026-12-10T21:58:36Z",
+        "price": {
+          "fullAmount": "€49.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "EUR",
+          "raw": 49.99,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "from": null,
+        "to": "Great Deal",
+        "maybe_new": false,
+        "commit": "c0026731896f53dc0a8dbdef997a57034472d138"
+      }
+    },
+    "at": "2026-12-10T21:59:11Z",
+    "digested": []
+  },
+  {
+    "type": "details",
+    "family": "hearthstone",
+    "key": "blt1d1fbd6cc3183da4",
+    "slug": "2073449",
+    "seen": "2026-12-10T21:58:36Z",
+    "changes": {
+      "eu": {
+        "type": "details",
+        "key": "blt1d1fbd6cc3183da4",
+        "kind": "item",
+        "slug": "2073449",
+        "title": "Hearthstone®: Kayn's Runestone Bundle",
+        "destination": "/family/hearthstone/items/2073449",
+        "seen": "2026-12-10T21:58:36Z",
+        "price": {
+          "fullAmount": "€49.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "EUR",
+          "raw": 49.99,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "changed": [
+          "description",
+          "image"
+        ],
+        "from": {
+          "description": "Bundle (3 items)",
+          "image": "//catalog.blzstatic.com//77/5229bae7ab2d5de32c9f8a51a2a4f7d5-HS_35p2_WebshopVCBundle_BattleNet_Shop_Product_Card_SW01A.png"
+        },
+        "to": {
+          "description": "Bundle",
+          "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt9ec1b451c1e01d4c/69d69463e8f9c36d9d80042e/HS_35p2_WebshopVCBundle_BattleNet_Shop_Product_Card_SW01A.png"
+        },
+        "commit": "c0026731896f53dc0a8dbdef997a57034472d138"
+      }
+    },
+    "at": "2026-12-10T21:59:11Z",
+    "digested": []
   }
 ]
