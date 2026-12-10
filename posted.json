@@ -50,9 +50,21 @@
         "seen": "2026-12-10T16:10:49Z",
         "price": null,
         "commit": "ff18cd7e5fe300ebff7d09218d4fd5b37e8daff6"
+      },
+      "us": {
+        "type": "gone",
+        "key": "p:2162009",
+        "kind": "item",
+        "slug": "diablo-immortal-champions-bounty-bound-gem-fragment",
+        "title": "Champion's Bounty - Bound Gem Fragment",
+        "destination": "/family/diablo-immortal/items/2162009/champions-bounty-bound-gem-fragment",
+        "seen": "2026-12-10T16:15:56Z",
+        "price": null,
+        "commit": "8e76381559b712121290933f01eaacb96d725ffe"
       }
     },
     "at": "2026-12-10T16:11:25Z",
-    "digested": []
+    "digested": [],
+    "paired": true
   }
 ]
