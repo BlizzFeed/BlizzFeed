@@ -1966,8 +1966,9 @@
       "price": null,
       "expiresAtMs": null,
       "first_seen": "2026-12-03T16:03:37Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-10T16:10:49Z"
     },
     "p:2162027": {
       "key": "p:2162027",
