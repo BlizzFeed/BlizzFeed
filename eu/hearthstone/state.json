@@ -3472,39 +3472,6 @@
       "misses": 3,
       "gone_since": "2026-10-13T17:15:25Z"
     },
-    "blt1d1fbd6cc3183da4": {
-      "key": "blt1d1fbd6cc3183da4",
-      "kind": "item",
-      "cmsId": "blt1d1fbd6cc3183da4",
-      "slug": "2073449",
-      "title": "Hearthstone®: Kayn's Runestone Bundle",
-      "description": "Bundle",
-      "categoryId": "bundle",
-      "itemId": 2073449,
-      "productIds": [
-        2073449
-      ],
-      "subscriptionIds": [],
-      "destination": "/family/hearthstone/items/2073449",
-      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt9ec1b451c1e01d4c/69d69463e8f9c36d9d80042e/HS_35p2_WebshopVCBundle_BattleNet_Shop_Product_Card_SW01A.png",
-      "sections": [
-        "Web Offers"
-      ],
-      "badge": "Great Deal",
-      "price": {
-        "fullAmount": "€49.99",
-        "discountAmount": null,
-        "discountPercentage": null,
-        "currency": "EUR",
-        "raw": 49.99,
-        "labelFormat": "",
-        "discountId": null
-      },
-      "expiresAtMs": null,
-      "first_seen": "2026-10-09T03:10:55Z",
-      "status": "listed",
-      "misses": 0
-    },
     "p:2121953": {
       "key": "p:2121953",
       "kind": "item",
@@ -4438,6 +4405,41 @@
         "Banner"
       ],
       "first_seen": "2026-12-10T00:28:33Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:2073449": {
+      "key": "p:2073449",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "hearthstone-kayns-runestone-bundle",
+      "title": "Hearthstone®: Kayn's Runestone Bundle",
+      "description": "Bundle (3 items)",
+      "categoryId": null,
+      "itemId": 2073449,
+      "productIds": [
+        2073548,
+        2073547,
+        2073546
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/hearthstone/items/2073449/kayns-runestone-bundle",
+      "image": "//catalog.blzstatic.com//77/5229bae7ab2d5de32c9f8a51a2a4f7d5-HS_35p2_WebshopVCBundle_BattleNet_Shop_Product_Card_SW01A.png",
+      "sections": [
+        "Web Offers"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "€49.99",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "EUR",
+        "raw": 49.99,
+        "labelFormat": null,
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
       "misses": 0
     }
