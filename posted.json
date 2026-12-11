@@ -13,14 +13,53 @@
         "slug": "hearthstone-celebration-bundles",
         "title": "Celebrate Battle.net’s 30th Anniversary with Talanji Hero Skin and 3 card packs!",
         "destination": "/product/hearthstone-celebration-bundles",
-        "seen": "2026-12-11T21:23:29Z",
+        "seen": "2026-12-11T21:28:45Z",
         "button": "Buy Now",
         "product": "Hearthstone® Celebration Bundle",
-        "what": "removed",
-        "commit": "6fca2efe51b33a3ebd4bb31f07edfe3ef8452048"
+        "what": "back",
+        "commit": "5ad1547f24ae30a134cd4f74bff0ab7015adc83b"
       }
     },
     "at": "2026-12-11T21:24:39Z",
-    "digested": []
+    "digested": [],
+    "lines": [
+      {
+        "seen": "2026-12-11T21:23:29Z",
+        "changes": {
+          "us": {
+            "type": "banner",
+            "key": "blt3a9710d5c5461e33",
+            "kind": "banner",
+            "slug": "hearthstone-celebration-bundles",
+            "title": "Celebrate Battle.net’s 30th Anniversary with Talanji Hero Skin and 3 card packs!",
+            "destination": "/product/hearthstone-celebration-bundles",
+            "seen": "2026-12-11T21:23:29Z",
+            "button": "Buy Now",
+            "product": "Hearthstone® Celebration Bundle",
+            "what": "removed",
+            "commit": "6fca2efe51b33a3ebd4bb31f07edfe3ef8452048"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-11T21:28:45Z",
+        "changes": {
+          "us": {
+            "type": "banner",
+            "key": "blt3a9710d5c5461e33",
+            "kind": "banner",
+            "slug": "hearthstone-celebration-bundles",
+            "title": "Celebrate Battle.net’s 30th Anniversary with Talanji Hero Skin and 3 card packs!",
+            "destination": "/product/hearthstone-celebration-bundles",
+            "seen": "2026-12-11T21:28:45Z",
+            "button": "Buy Now",
+            "product": "Hearthstone® Celebration Bundle",
+            "what": "back",
+            "commit": "5ad1547f24ae30a134cd4f74bff0ab7015adc83b"
+          }
+        }
+      }
+    ],
+    "paired": true
   }
 ]
