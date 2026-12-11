@@ -2415,8 +2415,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "blt80d0caf88328a2f6": {
       "key": "blt80d0caf88328a2f6",
