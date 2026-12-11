@@ -1,4 +1,4 @@
-# Golden TITANS Packs
+# 
 
 - Key: blt9fc5c267d7e0e4c9
 - Status: listed

@@ -1,4 +1,4 @@
-# Festival of Legends Packs
+# 
 
 - Key: bltcae0f1bc30211b07
 - Status: listed

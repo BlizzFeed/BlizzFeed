@@ -1,4 +1,4 @@
-# Golden Fractured in Alterac Valley Packs
+# 
 
 - Key: bltcb77d54aeb0881a0
 - Status: listed
