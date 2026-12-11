@@ -1,59 +1,7 @@
 {
-  "eu/diablo-ii": {
-    "failures": 1,
-    "since": "2026-12-11T19:43:58Z"
-  },
-  "eu/diablo-iii": {
-    "failures": 1,
-    "since": "2026-12-11T19:44:01Z"
-  },
-  "eu/diablo-immortal": {
-    "failures": 1,
-    "since": "2026-12-11T19:44:09Z"
-  },
-  "eu/diablo-iv": {
-    "failures": 1,
-    "since": "2026-12-11T19:44:06Z"
-  },
-  "eu/hearthstone": {
-    "failures": 1,
-    "since": "2026-12-11T19:44:13Z"
-  },
-  "eu/heroes-of-the-storm": {
-    "failures": 1,
-    "since": "2026-12-11T19:44:16Z"
-  },
-  "eu/overwatch": {
-    "failures": 1,
-    "since": "2026-12-11T19:44:20Z"
-  },
   "eu/starcraft-ii": {
     "failures": 3,
     "since": "2026-10-14T19:02:45Z"
-  },
-  "eu/starcraft-remastered": {
-    "failures": 1,
-    "since": "2026-12-11T19:44:26Z"
-  },
-  "eu/warcraft-rts": {
-    "failures": 1,
-    "since": "2026-12-11T19:43:51Z"
-  },
-  "eu/warcraft-rumble": {
-    "failures": 1,
-    "since": "2026-12-11T19:43:54Z"
-  },
-  "eu/world-of-warcraft": {
-    "failures": 1,
-    "since": "2026-12-11T19:43:40Z"
-  },
-  "eu/world-of-warcraft-classic": {
-    "failures": 1,
-    "since": "2026-12-11T19:43:44Z"
-  },
-  "eu/world-of-warcraft-forever": {
-    "failures": 1,
-    "since": "2026-12-11T19:43:47Z"
   },
   "us/starcraft-ii": {
     "failures": 3,
