@@ -1135,8 +1135,8 @@
       "key": "blt5e93db282ff45d29",
       "kind": "item",
       "cmsId": "blt5e93db282ff45d29",
-      "slug": "",
-      "title": "",
+      "slug": "hearthstone-golden-wild-packs",
+      "title": "Golden Wild Packs",
       "description": "Wild",
       "categoryId": "wild",
       "itemId": null,
@@ -1147,7 +1147,7 @@
         1588027
       ],
       "subscriptionIds": [],
-      "destination": "",
+      "destination": "/product/hearthstone-golden-wild-packs",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt53dfb9830c99fac5/65bbff8e88b8abfc8f59bfe6/HS_28p4_Badlands_GoldenWildPack_BattleNet-Shop-Headers_BROWSING-CARD_1920x1080_Static_JL01a.png",
       "sections": [
         "Wild Cards"
@@ -1588,8 +1588,8 @@
       "key": "blt44304b621c3a4d8f",
       "kind": "item",
       "cmsId": "blt44304b621c3a4d8f",
-      "slug": "",
-      "title": "",
+      "slug": "hearthstone-caverns-of-time-packs",
+      "title": "Caverns of Time Packs",
       "description": "Wild",
       "categoryId": "wild",
       "itemId": null,
@@ -1601,7 +1601,7 @@
         1426953
       ],
       "subscriptionIds": [],
-      "destination": "",
+      "destination": "/product/hearthstone-caverns-of-time-packs",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt4662573d7431ea62/64e7bee025a75451131c9f23/HS_27p2_Caverns_of_Time_Standard_Battlenet_BrowseCard_1920x1080_RN01.jpg",
       "sections": [
         "Wild Cards"
@@ -1625,8 +1625,8 @@
       "key": "bltb3ad027a26860a3a",
       "kind": "item",
       "cmsId": "bltb3ad027a26860a3a",
-      "slug": "",
-      "title": "",
+      "slug": "hearthstone-golden-caverns-of-time-packs",
+      "title": "Golden Caverns of Time Packs",
       "description": "Wild",
       "categoryId": "wild",
       "itemId": null,
@@ -1637,7 +1637,7 @@
         1426978
       ],
       "subscriptionIds": [],
-      "destination": "",
+      "destination": "/product/hearthstone-golden-caverns-of-time-packs",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/bltf29f1190f1bcc433/64e7c04ff3415d6d48247183/HS_27p2_Caverns_of_Time_Golden_Battlenet_BrowseCard_1920x1080_RN01.jpg",
       "sections": [
         "Wild Cards"
@@ -1727,8 +1727,8 @@
       "key": "blt606087bfc8c63cc5",
       "kind": "item",
       "cmsId": "blt606087bfc8c63cc5",
-      "slug": "",
-      "title": "",
+      "slug": "hearthstone-showdown-in-the-badlands-packs",
+      "title": "Showdown in the Badlands Packs",
       "description": "Card Packs",
       "categoryId": "card-packs",
       "itemId": null,
@@ -1740,7 +1740,7 @@
         1537101
       ],
       "subscriptionIds": [],
-      "destination": "",
+      "destination": "/product/hearthstone-showdown-in-the-badlands-packs",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/bltc7a6d8df46b9f1ff/654aed826864f7001a911643/HS_28p0_StandardPack_BattleNet_BrowsingCard_1920x1080_RN01.jpg",
       "sections": [
         "Wild Cards"
@@ -1764,8 +1764,8 @@
       "key": "blt5091a3955e804580",
       "kind": "item",
       "cmsId": "blt5091a3955e804580",
-      "slug": "",
-      "title": "",
+      "slug": "hearthstone-showdown-in-the-badlands-golden-packs",
+      "title": "Golden Showdown in the Badlands Packs",
       "description": "Card Packs",
       "categoryId": "card-packs",
       "itemId": null,
@@ -1776,7 +1776,7 @@
         1537103
       ],
       "subscriptionIds": [],
-      "destination": "",
+      "destination": "/product/hearthstone-showdown-in-the-badlands-golden-packs",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt07a035640d552bef/654aee096864f70d22911647/HS_28p0_GoldenPack_BattleNet_BrowsingCard_1920x1080_RN01.jpg",
       "sections": [
         "Wild Cards"
@@ -1866,8 +1866,8 @@
       "key": "blt444e854bf8c1fb81",
       "kind": "item",
       "cmsId": "blt444e854bf8c1fb81",
-      "slug": "",
-      "title": "",
+      "slug": "hearthstone-titans-packs",
+      "title": "TITANS Packs",
       "description": "Card Packs",
       "categoryId": "card-packs",
       "itemId": null,
@@ -1879,7 +1879,7 @@
         1367254
       ],
       "subscriptionIds": [],
-      "destination": "",
+      "destination": "/product/hearthstone-titans-packs",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt329f6c47756a74d6/64c056faa73ec5e5edddc39d/HS_27p0_Titans_StandardPack_BattleNet_BrowsingCard_1920x1080.png",
       "sections": [
         "Wild Cards"
@@ -1903,8 +1903,8 @@
       "key": "blt9fc5c267d7e0e4c9",
       "kind": "item",
       "cmsId": "blt9fc5c267d7e0e4c9",
-      "slug": "",
-      "title": "",
+      "slug": "hearthstone-titans-golden-packs",
+      "title": "Golden TITANS Packs",
       "description": "Card Packs",
       "categoryId": "card-packs",
       "itemId": null,
@@ -1915,7 +1915,7 @@
         1392971
       ],
       "subscriptionIds": [],
-      "destination": "",
+      "destination": "/product/hearthstone-titans-golden-packs",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blte2a50054ac25cf97/64b5be50cb8a39b64ddd8058/HS_27p0_Titans_GoldenPack_BattleNet_BrowsingCard_1920x1080.png",
       "sections": [
         "Wild Cards"
@@ -2005,8 +2005,8 @@
       "key": "bltcae0f1bc30211b07",
       "kind": "item",
       "cmsId": "bltcae0f1bc30211b07",
-      "slug": "",
-      "title": "",
+      "slug": "hearthstone-festival-of-legends-packs",
+      "title": "Festival of Legends Packs",
       "description": "Card Packs",
       "categoryId": "card-packs",
       "itemId": null,
@@ -2018,7 +2018,7 @@
         1152710
       ],
       "subscriptionIds": [],
-      "destination": "",
+      "destination": "/product/hearthstone-festival-of-legends-packs",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/bltf95730e8ad95b4ed/642c945af1cde55bbe9726ad/HS_26p0_FoL_StandardPack_BattleNet_Shop_BrowsingCard_1920x1080_MM.jpg",
       "sections": [
         "Wild Cards"
@@ -2042,8 +2042,8 @@
       "key": "blt26fa6b2cd34c5260",
       "kind": "item",
       "cmsId": "blt26fa6b2cd34c5260",
-      "slug": "",
-      "title": "",
+      "slug": "hearthstone-festival-of-legends-golden-packs",
+      "title": "Golden Festival of Legends Packs",
       "description": "Card Packs",
       "categoryId": "card-packs",
       "itemId": null,
@@ -2054,7 +2054,7 @@
         1152702
       ],
       "subscriptionIds": [],
-      "destination": "",
+      "destination": "/product/hearthstone-festival-of-legends-golden-packs",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt12250130e84cf1b1/642c7ad10a35fd6e61e9c2d8/HS_26p0_FoL_GoldenPack_BattleNet_Shop_BrowsingCard_1920x1080_MM.jpg",
       "sections": [
         "Wild Cards"
@@ -2111,8 +2111,8 @@
       "key": "blt16e610ecd83ced40",
       "kind": "item",
       "cmsId": "blt16e610ecd83ced40",
-      "slug": "",
-      "title": "",
+      "slug": "hearthstone-march-of-the-lich-king-packs",
+      "title": "March of the Lich King Packs",
       "description": "Card Packs",
       "categoryId": "card-packs",
       "itemId": null,
@@ -2124,7 +2124,7 @@
         1024304
       ],
       "subscriptionIds": [],
-      "destination": "",
+      "destination": "/product/hearthstone-march-of-the-lich-king-packs",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/bltbb04fa7b8b0b888c/6385746df9f61910b423584d/HS_24p6_PP_RegularPack_PRODUCT-THUMB-960x540.jpg",
       "sections": [
         "Wild Cards"
@@ -2148,8 +2148,8 @@
       "key": "blt46b9188cb405cb1f",
       "kind": "item",
       "cmsId": "blt46b9188cb405cb1f",
-      "slug": "",
-      "title": "",
+      "slug": "hearthstone-march-of-the-lich-king-signature-golden-packs",
+      "title": "March of the Lich King Signature Golden Packs",
       "description": "Card Packs",
       "categoryId": "card-packs",
       "itemId": null,
@@ -2160,7 +2160,7 @@
         1024327
       ],
       "subscriptionIds": [],
-      "destination": "",
+      "destination": "/product/hearthstone-march-of-the-lich-king-signature-golden-packs",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/bltf4f6c50bd2b16355/63857494273de01068bb279e/HS_24p6_PP_SignaturePack_PRODUCT-THUMB-960x540.jpg",
       "sections": [
         "Wild Cards"
@@ -2434,8 +2434,8 @@
       "key": "bltcb77d54aeb0881a0",
       "kind": "item",
       "cmsId": "bltcb77d54aeb0881a0",
-      "slug": "",
-      "title": "",
+      "slug": "hearthstone-golden-fractured-in-alterac-valley",
+      "title": "Golden Fractured in Alterac Valley Packs",
       "description": "Wild",
       "categoryId": "wild",
       "itemId": null,
@@ -2446,7 +2446,7 @@
         747058
       ],
       "subscriptionIds": [],
-      "destination": "",
+      "destination": "/product/hearthstone-golden-fractured-in-alterac-valley",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt1dbc4499ff9a871b/6323bfa3f581050de0035fee/HS_24p4_GoldenPacks_Battlenet_Golden-Alterac-Valley_PRODUCT-THUMB-960x540.jpg",
       "sections": [
         "Wild Cards"
