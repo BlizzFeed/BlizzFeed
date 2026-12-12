@@ -4345,8 +4345,8 @@
         "Banner"
       ],
       "first_seen": "2026-12-08T18:03:36Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "blt50adba70ce012e09": {
       "key": "blt50adba70ce012e09",
