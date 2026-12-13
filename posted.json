@@ -13,14 +13,53 @@
         "slug": "hearthstone-celebration-bundles",
         "title": "Celebrate Battle.net’s 30th Anniversary with Talanji Hero Skin and 3 card packs!",
         "destination": "/product/hearthstone-celebration-bundles",
-        "seen": "2026-12-13T13:53:22Z",
+        "seen": "2026-12-13T13:58:32Z",
         "button": "Buy Now",
         "product": "Hearthstone® Celebration Bundle",
-        "what": "removed",
-        "commit": "49be4bda40c9305337f7b2e6a9f8f31336b6bf5f"
+        "what": "back",
+        "commit": "494ab896ec1af0044fe67d13a39e925d80f6346b"
       }
     },
     "at": "2026-12-13T13:54:32Z",
-    "digested": []
+    "digested": [],
+    "lines": [
+      {
+        "seen": "2026-12-13T13:53:22Z",
+        "changes": {
+          "us": {
+            "type": "banner",
+            "key": "blt3a9710d5c5461e33",
+            "kind": "banner",
+            "slug": "hearthstone-celebration-bundles",
+            "title": "Celebrate Battle.net’s 30th Anniversary with Talanji Hero Skin and 3 card packs!",
+            "destination": "/product/hearthstone-celebration-bundles",
+            "seen": "2026-12-13T13:53:22Z",
+            "button": "Buy Now",
+            "product": "Hearthstone® Celebration Bundle",
+            "what": "removed",
+            "commit": "49be4bda40c9305337f7b2e6a9f8f31336b6bf5f"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-13T13:58:32Z",
+        "changes": {
+          "us": {
+            "type": "banner",
+            "key": "blt3a9710d5c5461e33",
+            "kind": "banner",
+            "slug": "hearthstone-celebration-bundles",
+            "title": "Celebrate Battle.net’s 30th Anniversary with Talanji Hero Skin and 3 card packs!",
+            "destination": "/product/hearthstone-celebration-bundles",
+            "seen": "2026-12-13T13:58:32Z",
+            "button": "Buy Now",
+            "product": "Hearthstone® Celebration Bundle",
+            "what": "back",
+            "commit": "494ab896ec1af0044fe67d13a39e925d80f6346b"
+          }
+        }
+      }
+    ],
+    "paired": true
   }
 ]
