@@ -4471,8 +4471,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-15T18:07:37Z",
-      "status": "missing",
-      "misses": 1
+      "status": "listed",
+      "misses": 0
     },
     "p:2151573": {
       "key": "p:2151573",
@@ -4496,8 +4496,8 @@
       "price": null,
       "expiresAtMs": null,
       "first_seen": "2026-12-15T18:07:37Z",
-      "status": "missing",
-      "misses": 1
+      "status": "listed",
+      "misses": 0
     }
   },
   "suspect": false
