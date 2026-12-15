@@ -4438,7 +4438,65 @@
       "expiresAtMs": null,
       "first_seen": "2026-12-08T18:03:36Z",
       "status": "missing",
-      "misses": 1
+      "misses": 2
+    },
+    "p:2130313": {
+      "key": "p:2130313",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "hearthstone-vereesa-windrunner-bundle",
+      "title": "Hearthstone®: Vereesa Windrunner Bundle",
+      "description": "",
+      "categoryId": null,
+      "itemId": 2130313,
+      "productIds": [
+        2130313
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/hearthstone/items/2130313/vereesa-windrunner-bundle",
+      "image": "//catalog.blzstatic.com//3a/5212235d6e56eea043ea4c8521864bdf-HS_37p2_VereesaBundle_BattleNet_Shop_FeatureLZO02A.png",
+      "sections": [
+        "Web Offers"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "$19.99",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "USD",
+        "raw": 19.99,
+        "labelFormat": null,
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-15T18:07:37Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:2151573": {
+      "key": "p:2151573",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "hearthstone-free-battlenet-shop-gift",
+      "title": "Free Battle.net® Shop Gift!",
+      "description": "",
+      "categoryId": null,
+      "itemId": 2151573,
+      "productIds": [
+        2151573
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/hearthstone/items/2151573/free-battlenet-shop-gift",
+      "image": "//catalog.blzstatic.com//fa9/f7132e66ef33dd5ff81b16f62904140d-HS_37p0_BNet_SpecialOffers_FreeWeeklyRewards_BattleNet_Shop_Product_Cards_RandomEpic-1920X1080_.png",
+      "sections": [
+        "Web Offers"
+      ],
+      "badge": null,
+      "price": null,
+      "expiresAtMs": null,
+      "first_seen": "2026-12-15T18:07:37Z",
+      "status": "listed",
+      "misses": 0
     }
   },
   "suspect": false
