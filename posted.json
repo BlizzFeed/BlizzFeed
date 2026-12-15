@@ -66,5 +66,381 @@
     "at": "2026-12-15T18:48:15Z",
     "digested": [],
     "paired": true
+  },
+  {
+    "type": "new",
+    "family": "overwatch",
+    "key": "p:2160132",
+    "slug": "overwatch-angel-c0re-mega-bundle",
+    "seen": "2026-12-15T19:02:39Z",
+    "changes": {
+      "us": {
+        "type": "new",
+        "key": "p:2160132",
+        "kind": "item",
+        "slug": "overwatch-angel-c0re-mega-bundle",
+        "title": "ANGEL-C0RE Mega Bundle",
+        "destination": "/family/overwatch/items/2160132/angel-c0re-mega-bundle",
+        "seen": "2026-12-15T19:02:39Z",
+        "price": {
+          "fullAmount": "11,500 Coins",
+          "discountAmount": "6,900 Coins",
+          "discountPercentage": 40,
+          "currency": "XWC",
+          "raw": 6900,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "d95df4838126b0c991b231bcced409a4f8f90330"
+      }
+    },
+    "at": "2026-12-15T19:03:15Z",
+    "digested": [
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "new",
+    "family": "overwatch",
+    "key": "p:2154537",
+    "slug": "overwatch-angel-c0re",
+    "seen": "2026-12-15T19:02:39Z",
+    "changes": {
+      "us": {
+        "type": "new",
+        "key": "p:2154537",
+        "kind": "item",
+        "slug": "overwatch-angel-c0re",
+        "title": "ANGEL-C0RE",
+        "destination": "/family/overwatch/items/2154537/angel-c0re",
+        "seen": "2026-12-15T19:02:39Z",
+        "price": {
+          "fullAmount": "1,900 Coins",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "XWC",
+          "raw": 1900,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "d95df4838126b0c991b231bcced409a4f8f90330"
+      }
+    },
+    "at": "2026-12-15T19:03:15Z",
+    "digested": [
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "new",
+    "family": "overwatch",
+    "key": "p:2154412",
+    "slug": "overwatch-angel-c0re",
+    "seen": "2026-12-15T19:02:39Z",
+    "changes": {
+      "us": {
+        "type": "new",
+        "key": "p:2154412",
+        "kind": "item",
+        "slug": "overwatch-angel-c0re",
+        "title": "ANGEL-C0RE",
+        "destination": "/family/overwatch/items/2154412/angel-c0re",
+        "seen": "2026-12-15T19:02:39Z",
+        "price": {
+          "fullAmount": "1,900 Coins",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "XWC",
+          "raw": 1900,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "d95df4838126b0c991b231bcced409a4f8f90330"
+      }
+    },
+    "at": "2026-12-15T19:03:15Z",
+    "digested": [
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "new",
+    "family": "overwatch",
+    "key": "p:2154409",
+    "slug": "overwatch-angel-c0re",
+    "seen": "2026-12-15T19:02:39Z",
+    "changes": {
+      "us": {
+        "type": "new",
+        "key": "p:2154409",
+        "kind": "item",
+        "slug": "overwatch-angel-c0re",
+        "title": "ANGEL-C0RE",
+        "destination": "/family/overwatch/items/2154409/angel-c0re",
+        "seen": "2026-12-15T19:02:39Z",
+        "price": {
+          "fullAmount": "1,900 Coins",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "XWC",
+          "raw": 1900,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "d95df4838126b0c991b231bcced409a4f8f90330"
+      }
+    },
+    "at": "2026-12-15T19:03:15Z",
+    "digested": [
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "new",
+    "family": "overwatch",
+    "key": "p:2154413",
+    "slug": "overwatch-angel-c0re",
+    "seen": "2026-12-15T19:02:39Z",
+    "changes": {
+      "us": {
+        "type": "new",
+        "key": "p:2154413",
+        "kind": "item",
+        "slug": "overwatch-angel-c0re",
+        "title": "ANGEL-C0RE",
+        "destination": "/family/overwatch/items/2154413/angel-c0re",
+        "seen": "2026-12-15T19:02:39Z",
+        "price": {
+          "fullAmount": "1,900 Coins",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "XWC",
+          "raw": 1900,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "d95df4838126b0c991b231bcced409a4f8f90330"
+      }
+    },
+    "at": "2026-12-15T19:03:15Z",
+    "digested": [
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "new",
+    "family": "overwatch",
+    "key": "p:2154408",
+    "slug": "overwatch-angel-c0re",
+    "seen": "2026-12-15T19:02:39Z",
+    "changes": {
+      "us": {
+        "type": "new",
+        "key": "p:2154408",
+        "kind": "item",
+        "slug": "overwatch-angel-c0re",
+        "title": "ANGEL-C0RE",
+        "destination": "/family/overwatch/items/2154408/angel-c0re",
+        "seen": "2026-12-15T19:02:39Z",
+        "price": {
+          "fullAmount": "1,900 Coins",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "XWC",
+          "raw": 1900,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "d95df4838126b0c991b231bcced409a4f8f90330"
+      }
+    },
+    "at": "2026-12-15T19:03:15Z",
+    "digested": [
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "details",
+    "family": "overwatch",
+    "key": "blted29536f6e440db9",
+    "slug": "overwatch-ultimate-bundle",
+    "seen": "2026-12-15T19:02:39Z",
+    "changes": {
+      "us": {
+        "type": "details",
+        "key": "blted29536f6e440db9",
+        "kind": "item",
+        "slug": "overwatch-ultimate-bundle",
+        "title": "Overwatch® – Ultimate Battle Pass Bundle: Season 6",
+        "destination": "/product/overwatch-ultimate-bundle?p=2139872",
+        "seen": "2026-12-15T19:02:39Z",
+        "price": {
+          "fullAmount": "$39.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "USD",
+          "raw": 39.99,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Featured",
+            "Seasonal Offers"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Seasonal Offers"
+          ]
+        },
+        "commit": "d95df4838126b0c991b231bcced409a4f8f90330"
+      }
+    },
+    "at": "2026-12-15T19:03:15Z",
+    "digested": [
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "details",
+    "family": "overwatch",
+    "key": "blt3bb9eb402526c5ad",
+    "slug": "overwatch-battle-pass",
+    "seen": "2026-12-15T19:02:39Z",
+    "changes": {
+      "us": {
+        "type": "details",
+        "key": "blt3bb9eb402526c5ad",
+        "kind": "item",
+        "slug": "overwatch-battle-pass",
+        "title": "Overwatch® Premium Battle Pass: Season 6",
+        "destination": "/product/overwatch-battle-pass?p=2145940",
+        "seen": "2026-12-15T19:02:39Z",
+        "price": {
+          "fullAmount": null,
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": null,
+          "raw": 0,
+          "labelFormat": "Learn More",
+          "discountId": null
+        },
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Featured",
+            "Seasonal Offers"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Seasonal Offers"
+          ]
+        },
+        "commit": "d95df4838126b0c991b231bcced409a4f8f90330"
+      }
+    },
+    "at": "2026-12-15T19:03:15Z",
+    "digested": [
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "details",
+    "family": "overwatch",
+    "key": "blt46fd2fd900af4898",
+    "slug": "2139874",
+    "seen": "2026-12-15T19:02:39Z",
+    "changes": {
+      "us": {
+        "type": "details",
+        "key": "blt46fd2fd900af4898",
+        "kind": "item",
+        "slug": "2139874",
+        "title": "Zarya - Complete Mythic Weapon Skin Bundle",
+        "destination": "/family/overwatch/items/2139874",
+        "seen": "2026-12-15T19:02:39Z",
+        "price": {
+          "fullAmount": "$39.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "USD",
+          "raw": 39.99,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Featured",
+            "Seasonal Offers"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Seasonal Offers"
+          ]
+        },
+        "commit": "d95df4838126b0c991b231bcced409a4f8f90330"
+      }
+    },
+    "at": "2026-12-15T19:03:15Z",
+    "digested": [
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "details",
+    "family": "overwatch",
+    "key": "blt695e29e10d82640e",
+    "slug": "2139873",
+    "seen": "2026-12-15T19:02:39Z",
+    "changes": {
+      "us": {
+        "type": "details",
+        "key": "blt695e29e10d82640e",
+        "kind": "item",
+        "slug": "2139873",
+        "title": "Starter Pack 2026: Season 6",
+        "destination": "/family/overwatch/items/2139873",
+        "seen": "2026-12-15T19:02:39Z",
+        "price": {
+          "fullAmount": "$9.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "USD",
+          "raw": 9.99,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "changed": [
+          "sections"
+        ],
+        "from": {
+          "sections": [
+            "Featured",
+            "Seasonal Offers"
+          ]
+        },
+        "to": {
+          "sections": [
+            "Seasonal Offers"
+          ]
+        },
+        "commit": "d95df4838126b0c991b231bcced409a4f8f90330"
+      }
+    },
+    "at": "2026-12-15T19:03:15Z",
+    "digested": [
+      "[\"shop\",null]"
+    ]
   }
 ]
