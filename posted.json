@@ -24,10 +24,30 @@
           "discountId": null
         },
         "commit": "24ad305def5d820f2a2aa6413642391d03d3edd5"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:2130313",
+        "kind": "item",
+        "slug": "hearthstone-vereesa-windrunner-bundle",
+        "title": "Hearthstone®: Vereesa Windrunner Bundle",
+        "destination": "/family/hearthstone/items/2130313/vereesa-windrunner-bundle",
+        "seen": "2026-12-15T18:07:37Z",
+        "price": {
+          "fullAmount": "$19.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "USD",
+          "raw": 19.99,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "8e6678b985c74875864d1bedf6498ef8b5be272a"
       }
     },
     "at": "2026-12-15T18:03:13Z",
-    "digested": []
+    "digested": [],
+    "paired": true
   },
   {
     "type": "new",
@@ -46,9 +66,21 @@
         "seen": "2026-12-15T18:02:35Z",
         "price": null,
         "commit": "24ad305def5d820f2a2aa6413642391d03d3edd5"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:2151573",
+        "kind": "item",
+        "slug": "hearthstone-free-battlenet-shop-gift",
+        "title": "Free Battle.net® Shop Gift!",
+        "destination": "/family/hearthstone/items/2151573/free-battlenet-shop-gift",
+        "seen": "2026-12-15T18:07:37Z",
+        "price": null,
+        "commit": "8e6678b985c74875864d1bedf6498ef8b5be272a"
       }
     },
     "at": "2026-12-15T18:03:13Z",
-    "digested": []
+    "digested": [],
+    "paired": true
   }
 ]
