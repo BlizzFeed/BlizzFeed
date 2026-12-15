@@ -1,35 +1,69 @@
 [
   {
-    "type": "gone",
-    "family": "hearthstone",
-    "key": "p:2151574",
-    "slug": "hearthstone-free-battlenet-shop-gift",
-    "seen": "2026-12-15T18:12:54Z",
+    "type": "details",
+    "family": "overwatch",
+    "key": "p:2160768",
+    "slug": "overwatch-street-fighter-6-mega-bundle",
+    "seen": "2026-12-15T18:47:38Z",
     "changes": {
       "eu": {
-        "type": "gone",
-        "key": "p:2151574",
+        "type": "details",
+        "key": "p:2160768",
         "kind": "item",
-        "slug": "hearthstone-free-battlenet-shop-gift",
-        "title": "Free Battle.net® Shop Gift!",
-        "destination": "/family/hearthstone/items/2151574/free-battlenet-shop-gift",
-        "seen": "2026-12-15T18:12:54Z",
-        "price": null,
-        "commit": "fa6e612c4aab22ad548f2a9cb045438171f38283"
+        "slug": "overwatch-street-fighter-6-mega-bundle",
+        "title": "Street Fighter 6 Mega Bundle",
+        "destination": "/family/overwatch/items/2160768/street-fighter-6-mega-bundle",
+        "seen": "2026-12-15T18:47:38Z",
+        "price": {
+          "fullAmount": "20,600 Coins",
+          "discountAmount": "6,900 Coins",
+          "discountPercentage": 66,
+          "currency": "XWC",
+          "raw": 6900,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "changed": [
+          "image"
+        ],
+        "from": {
+          "image": "//catalog.blzstatic.com//fb7/534a551e3e6e5c831deacec6ff9f6153-S26_Brawl_New_Mega_Bundle_web.png"
+        },
+        "to": {
+          "image": "//catalog.blzstatic.com//32/c807f851e1ddbe65f86985550730a734-S26_Brawl_New_Mega_Bundle_web.png"
+        },
+        "commit": "604a6c9387423884d04371f3ee6bd47c1bbff97f"
       },
       "us": {
-        "type": "gone",
-        "key": "p:2151574",
+        "type": "details",
+        "key": "p:2160768",
         "kind": "item",
-        "slug": "hearthstone-free-battlenet-shop-gift",
-        "title": "Free Battle.net® Shop Gift!",
-        "destination": "/family/hearthstone/items/2151574/free-battlenet-shop-gift",
-        "seen": "2026-12-15T18:12:54Z",
-        "price": null,
-        "commit": "2784e7547a8d1f50615fbb462663e5c09acd1125"
+        "slug": "overwatch-street-fighter-6-mega-bundle",
+        "title": "Street Fighter 6 Mega Bundle",
+        "destination": "/family/overwatch/items/2160768/street-fighter-6-mega-bundle",
+        "seen": "2026-12-15T18:47:38Z",
+        "price": {
+          "fullAmount": "20,600 Coins",
+          "discountAmount": "6,900 Coins",
+          "discountPercentage": 66,
+          "currency": "XWC",
+          "raw": 6900,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "changed": [
+          "image"
+        ],
+        "from": {
+          "image": "//catalog.blzstatic.com//fb7/534a551e3e6e5c831deacec6ff9f6153-S26_Brawl_New_Mega_Bundle_web.png"
+        },
+        "to": {
+          "image": "//catalog.blzstatic.com//32/c807f851e1ddbe65f86985550730a734-S26_Brawl_New_Mega_Bundle_web.png"
+        },
+        "commit": "05bf7dd70c53d8f1400226f260eaa2a02a6b3578"
       }
     },
-    "at": "2026-12-15T18:13:31Z",
+    "at": "2026-12-15T18:48:15Z",
     "digested": [],
     "paired": true
   }
