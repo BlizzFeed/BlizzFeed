@@ -4437,8 +4437,9 @@
       "price": null,
       "expiresAtMs": null,
       "first_seen": "2026-12-08T18:03:36Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-15T18:12:54Z"
     },
     "p:2130313": {
       "key": "p:2130313",
@@ -4470,8 +4471,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-15T18:07:37Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "p:2151573": {
       "key": "p:2151573",
@@ -4495,8 +4496,8 @@
       "price": null,
       "expiresAtMs": null,
       "first_seen": "2026-12-15T18:07:37Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     }
   },
   "suspect": false
