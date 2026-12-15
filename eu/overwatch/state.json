@@ -4324,7 +4324,6 @@
       "destination": "/product/overwatch-ultimate-bundle?p=2139872",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt22b5d1d14768e5e6/6b131c1b03215fbae037ea62/shop_browsing_card_ow_26_s6_ubp.png",
       "sections": [
-        "Featured",
         "Seasonal Offers"
       ],
       "badge": "New",
@@ -4358,7 +4357,6 @@
       "destination": "/product/overwatch-battle-pass?p=2145940",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt8bc2beccd4f554fc/6b131d72808b193ceabb2a10/shop_browsing_card_ow_26_s6_pbp.png",
       "sections": [
-        "Featured",
         "Seasonal Offers"
       ],
       "badge": "New",
@@ -4392,7 +4390,6 @@
       "destination": "/family/overwatch/items/2139874",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/bltf3955fb2473b0bac/6b1314a3b9047b27e3a014ee/shop_browsing_card_ow_26_s6_mythicweapon.png",
       "sections": [
-        "Featured",
         "Seasonal Offers"
       ],
       "badge": "New",
@@ -4426,7 +4423,6 @@
       "destination": "/family/overwatch/items/2139873",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt1e79500c0b4cbde4/6b1314a4a8a3272777c10eb1/shop_browsing_card_ow_26_s6_starter.png",
       "sections": [
-        "Featured",
         "Seasonal Offers"
       ],
       "badge": "New",
@@ -5548,6 +5544,219 @@
       "status": "gone",
       "misses": 3,
       "gone_since": "2026-12-08T19:23:33Z"
+    },
+    "p:2160132": {
+      "key": "p:2160132",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "overwatch-angel-c0re-mega-bundle",
+      "title": "ANGEL-C0RE Mega Bundle",
+      "description": "Legendary | Bundle (16 items)",
+      "categoryId": null,
+      "itemId": 2160132,
+      "productIds": [
+        2152857,
+        2152281,
+        2154409,
+        2154413,
+        2154537,
+        2155180,
+        2154412,
+        2152828,
+        2152829,
+        2154408,
+        2152830,
+        2152831,
+        2162877,
+        2152842,
+        2152276,
+        2152269
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/overwatch/items/2160132/angel-c0re-mega-bundle",
+      "image": "//catalog.blzstatic.com//ffd/d8fd99d21a57e32485013ad0535821da-Web_1920x1080_S26_CyberAngels_Bundle.png",
+      "sections": [
+        "Featured"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "11,500 Coins",
+        "discountAmount": "6,900 Coins",
+        "discountPercentage": 40,
+        "currency": "XWC",
+        "raw": 6900,
+        "labelFormat": null,
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-15T19:07:34Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:2154537": {
+      "key": "p:2154537",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "overwatch-angel-c0re",
+      "title": "ANGEL-C0RE",
+      "description": "Legendary | Skins | Shion",
+      "categoryId": null,
+      "itemId": 2154537,
+      "productIds": [
+        2154537
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/overwatch/items/2154537/angel-c0re",
+      "image": "//catalog.blzstatic.com//4a/91526c10b73dd45a7eea75f9244f2815-Web_1920x1080_S26_CyberAngels_Shion.png",
+      "sections": [
+        "Featured"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "1,900 Coins",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "XWC",
+        "raw": 1900,
+        "labelFormat": null,
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-15T19:07:34Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:2154412": {
+      "key": "p:2154412",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "overwatch-angel-c0re",
+      "title": "ANGEL-C0RE",
+      "description": "Legendary | Skins | Mercy",
+      "categoryId": null,
+      "itemId": 2154412,
+      "productIds": [
+        2154412
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/overwatch/items/2154412/angel-c0re",
+      "image": "//catalog.blzstatic.com//f/9da97aa336654327a0e3cdb5b889d924-Web_1920x1080_S26_CyberAngels_Freja.png",
+      "sections": [
+        "Featured"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "1,900 Coins",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "XWC",
+        "raw": 1900,
+        "labelFormat": null,
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-15T19:07:34Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:2154409": {
+      "key": "p:2154409",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "overwatch-angel-c0re",
+      "title": "ANGEL-C0RE",
+      "description": "Legendary | Skins | Juno",
+      "categoryId": null,
+      "itemId": 2154409,
+      "productIds": [
+        2154409
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/overwatch/items/2154409/angel-c0re",
+      "image": "//catalog.blzstatic.com//f85/62044da0b0f07e25c45df05fa2826ae9-Web_1920x1080_S26_CyberAngels_Juno.png",
+      "sections": [
+        "Featured"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "1,900 Coins",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "XWC",
+        "raw": 1900,
+        "labelFormat": null,
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-15T19:07:34Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:2154413": {
+      "key": "p:2154413",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "overwatch-angel-c0re",
+      "title": "ANGEL-C0RE",
+      "description": "Legendary | Skins | Doomfist",
+      "categoryId": null,
+      "itemId": 2154413,
+      "productIds": [
+        2154413
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/overwatch/items/2154413/angel-c0re",
+      "image": "//catalog.blzstatic.com//fc3/1ad72591e4e6baf6ef3f3bd8e96dd125-Web_1920x1080_S26_CyberAngels_Doomfist.png",
+      "sections": [
+        "Featured"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "1,900 Coins",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "XWC",
+        "raw": 1900,
+        "labelFormat": null,
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-15T19:07:34Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:2154408": {
+      "key": "p:2154408",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "overwatch-angel-c0re",
+      "title": "ANGEL-C0RE",
+      "description": "Legendary | Skins | Echo",
+      "categoryId": null,
+      "itemId": 2154408,
+      "productIds": [
+        2154408
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/overwatch/items/2154408/angel-c0re",
+      "image": "//catalog.blzstatic.com//f8e/ce7ffd547aea00dec1bec0b00434285e-Web_1920x1080_S26_CyberAngels_Echo.png",
+      "sections": [
+        "Featured"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "1,900 Coins",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "XWC",
+        "raw": 1900,
+        "labelFormat": null,
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-15T19:07:34Z",
+      "status": "listed",
+      "misses": 0
     }
   },
   "suspect": false
