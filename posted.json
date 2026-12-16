@@ -13,14 +13,53 @@
         "slug": "hearthstone-celebration-bundles",
         "title": "Celebrate Battle.net’s 30th Anniversary with Talanji Hero Skin and 3 card packs!",
         "destination": "/product/hearthstone-celebration-bundles",
-        "seen": "2026-12-16T06:22:35Z",
+        "seen": "2026-12-16T06:27:32Z",
         "button": "Buy Now",
         "product": "Hearthstone® Celebration Bundle",
-        "what": "removed",
-        "commit": "a867353f5747f1701779b12b839c02f519538f1c"
+        "what": "back",
+        "commit": "9e4fc75abe652ca7361675d26168020d1ba02fca"
       }
     },
     "at": "2026-12-16T06:23:45Z",
-    "digested": []
+    "digested": [],
+    "lines": [
+      {
+        "seen": "2026-12-16T06:22:35Z",
+        "changes": {
+          "us": {
+            "type": "banner",
+            "key": "blt3a9710d5c5461e33",
+            "kind": "banner",
+            "slug": "hearthstone-celebration-bundles",
+            "title": "Celebrate Battle.net’s 30th Anniversary with Talanji Hero Skin and 3 card packs!",
+            "destination": "/product/hearthstone-celebration-bundles",
+            "seen": "2026-12-16T06:22:35Z",
+            "button": "Buy Now",
+            "product": "Hearthstone® Celebration Bundle",
+            "what": "removed",
+            "commit": "a867353f5747f1701779b12b839c02f519538f1c"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-16T06:27:32Z",
+        "changes": {
+          "us": {
+            "type": "banner",
+            "key": "blt3a9710d5c5461e33",
+            "kind": "banner",
+            "slug": "hearthstone-celebration-bundles",
+            "title": "Celebrate Battle.net’s 30th Anniversary with Talanji Hero Skin and 3 card packs!",
+            "destination": "/product/hearthstone-celebration-bundles",
+            "seen": "2026-12-16T06:27:32Z",
+            "button": "Buy Now",
+            "product": "Hearthstone® Celebration Bundle",
+            "what": "back",
+            "commit": "9e4fc75abe652ca7361675d26168020d1ba02fca"
+          }
+        }
+      }
+    ],
+    "paired": true
   }
 ]
