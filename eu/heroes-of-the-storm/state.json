@@ -70,8 +70,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "bltd902fe872eaed3e1": {
       "key": "bltd902fe872eaed3e1",
