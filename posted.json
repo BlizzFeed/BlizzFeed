@@ -314,12 +314,32 @@
           "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
         },
         "commit": "3689954d116f0fec8becb3153b5de572e6ffdbe8"
+      },
+      "eu": {
+        "type": "sale_start",
+        "key": "blt4628b321117f7b64",
+        "kind": "item",
+        "slug": "world-of-warcraft-mount-blooming-arboon",
+        "title": "Blooming Arboon",
+        "destination": "/product/world-of-warcraft-mount-blooming-arboon",
+        "seen": "2026-12-17T19:02:26Z",
+        "price": {
+          "fullAmount": "€25.00",
+          "discountAmount": "€17.50",
+          "discountPercentage": 30,
+          "currency": "EUR",
+          "raw": 17.5,
+          "labelFormat": "From {0}",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "f43ad0888cbf88d63ab0d4e9fc14d98b6485ae65"
       }
     },
     "at": "2026-12-17T18:58:15Z",
     "digested": [
       "[\"feed\",\"wow-news-us\"]",
       "[\"shop\",null]"
-    ]
+    ],
+    "paired": true
   }
 ]
