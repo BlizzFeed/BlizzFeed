@@ -1939,10 +1939,10 @@
       "badge": null,
       "price": {
         "fullAmount": "$25.00",
-        "discountAmount": "$15.00",
-        "discountPercentage": 40,
+        "discountAmount": "$12.50",
+        "discountPercentage": 50,
         "currency": "USD",
-        "raw": 15,
+        "raw": 12.5,
         "labelFormat": "",
         "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
       },
