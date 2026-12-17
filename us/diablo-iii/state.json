@@ -172,14 +172,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "$19.99",
-          "discountAmount": null
-        },
-        "until": "2026-12-17T18:17:25.000Z"
-      }
+      "misses": 0
     },
     "blt9b2b7302f2ddb036": {
       "key": "blt9b2b7302f2ddb036",
@@ -212,14 +205,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "$14.99",
-          "discountAmount": null
-        },
-        "until": "2026-12-17T18:17:25.000Z"
-      }
+      "misses": 0
     },
     "blt53a37c5a0638be72": {
       "key": "blt53a37c5a0638be72",
