@@ -219,7 +219,8 @@
           "fullAmount": "$49.99",
           "discountAmount": null
         },
-        "until": "2026-12-17T18:22:44.000Z"
+        "until": "2026-12-17T18:22:44.000Z",
+        "misses": 1
       }
     },
     "blt5d94c1c0d75f49c8": {
