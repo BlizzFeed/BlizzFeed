@@ -24,13 +24,34 @@
           "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
         },
         "commit": "cefbe0da5f15d2a74648da9c3f29f8eda9c4c002"
+      },
+      "eu": {
+        "type": "sale_start",
+        "key": "blt772547cf6f4b3142",
+        "kind": "item",
+        "slug": "world-of-warcraft-service-character-boost",
+        "title": "Enhanced Level 80 Character Boost",
+        "destination": "/product/world-of-warcraft-service-character-boost",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "€60.00",
+          "discountAmount": "€40.20",
+          "discountPercentage": 33,
+          "currency": "EUR",
+          "raw": 40.2,
+          "labelFormat": "From {0}",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "37a94f8ebaa3e2dbcc6d3456c59016290d97127d"
       }
     },
     "at": "2026-12-17T17:48:35Z",
     "digested": [
       "[\"feed\",\"wow-news-us\"]",
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"wow-news\"]"
+    ],
+    "paired": true
   },
   {
     "type": "sale_start",
@@ -57,13 +78,34 @@
           "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
         },
         "commit": "cefbe0da5f15d2a74648da9c3f29f8eda9c4c002"
+      },
+      "eu": {
+        "type": "sale_start",
+        "key": "blt0610899f846ba36d",
+        "kind": "item",
+        "slug": "world-of-warcraft-service-character-transfer",
+        "title": "Character Transfer",
+        "destination": "/product/world-of-warcraft-service-character-transfer",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "€25.00",
+          "discountAmount": "€17.50",
+          "discountPercentage": 30,
+          "currency": "EUR",
+          "raw": 17.5,
+          "labelFormat": "From {0}",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "37a94f8ebaa3e2dbcc6d3456c59016290d97127d"
       }
     },
     "at": "2026-12-17T17:48:35Z",
     "digested": [
       "[\"feed\",\"wow-news-us\"]",
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"wow-news\"]"
+    ],
+    "paired": true
   },
   {
     "type": "sale_start",
@@ -90,13 +132,34 @@
           "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
         },
         "commit": "cefbe0da5f15d2a74648da9c3f29f8eda9c4c002"
+      },
+      "eu": {
+        "type": "sale_start",
+        "key": "blt01ffc87a96c04fb1",
+        "kind": "item",
+        "slug": "world-of-warcraft-service-faction-change",
+        "title": "Faction Change",
+        "destination": "/product/world-of-warcraft-service-faction-change",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "€30.00",
+          "discountAmount": "€21.00",
+          "discountPercentage": 30,
+          "currency": "EUR",
+          "raw": 21,
+          "labelFormat": "From {0}",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "37a94f8ebaa3e2dbcc6d3456c59016290d97127d"
       }
     },
     "at": "2026-12-17T17:48:35Z",
     "digested": [
       "[\"feed\",\"wow-news-us\"]",
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"wow-news\"]"
+    ],
+    "paired": true
   },
   {
     "type": "sale_start",
@@ -123,13 +186,34 @@
           "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
         },
         "commit": "cefbe0da5f15d2a74648da9c3f29f8eda9c4c002"
+      },
+      "eu": {
+        "type": "sale_start",
+        "key": "blt0c12d595a37ead0c",
+        "kind": "item",
+        "slug": "world-of-warcraft-service-race-change",
+        "title": "Race Change",
+        "destination": "/product/world-of-warcraft-service-race-change",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "€25.00",
+          "discountAmount": "€17.50",
+          "discountPercentage": 30,
+          "currency": "EUR",
+          "raw": 17.5,
+          "labelFormat": "From {0}",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "37a94f8ebaa3e2dbcc6d3456c59016290d97127d"
       }
     },
     "at": "2026-12-17T17:48:35Z",
     "digested": [
       "[\"feed\",\"wow-news-us\"]",
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"wow-news\"]"
+    ],
+    "paired": true
   },
   {
     "type": "sale_start",
@@ -156,13 +240,34 @@
           "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
         },
         "commit": "cefbe0da5f15d2a74648da9c3f29f8eda9c4c002"
+      },
+      "eu": {
+        "type": "sale_start",
+        "key": "blt77976f6c60f9b8b7",
+        "kind": "item",
+        "slug": "world-of-warcraft-service-name-change",
+        "title": "Name Change",
+        "destination": "/product/world-of-warcraft-service-name-change",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "€10.00",
+          "discountAmount": "€7.00",
+          "discountPercentage": 30,
+          "currency": "EUR",
+          "raw": 7,
+          "labelFormat": "From {0}",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "37a94f8ebaa3e2dbcc6d3456c59016290d97127d"
       }
     },
     "at": "2026-12-17T17:48:35Z",
     "digested": [
       "[\"feed\",\"wow-news-us\"]",
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"wow-news\"]"
+    ],
+    "paired": true
   },
   {
     "type": "sale_start",
@@ -243,13 +348,34 @@
           "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
         },
         "commit": "cefbe0da5f15d2a74648da9c3f29f8eda9c4c002"
+      },
+      "eu": {
+        "type": "sale_start",
+        "key": "blt5c565694d77a7838",
+        "kind": "item",
+        "slug": "world-of-warcraft-transmog-lanathels-crimson-couture",
+        "title": "Lana'thel's Crimson Couture",
+        "destination": "/product/world-of-warcraft-transmog-lanathels-crimson-couture?p=1995058",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "€20.00",
+          "discountAmount": "€14.00",
+          "discountPercentage": 30,
+          "currency": "EUR",
+          "raw": 14,
+          "labelFormat": "",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "37a94f8ebaa3e2dbcc6d3456c59016290d97127d"
       }
     },
     "at": "2026-12-17T17:48:35Z",
     "digested": [
       "[\"feed\",\"wow-news-us\"]",
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"wow-news\"]"
+    ],
+    "paired": true
   },
   {
     "type": "sale_start",
@@ -492,13 +618,34 @@
           "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
         },
         "commit": "cefbe0da5f15d2a74648da9c3f29f8eda9c4c002"
+      },
+      "eu": {
+        "type": "sale_start",
+        "key": "bltdb2cbc052e308628",
+        "kind": "item",
+        "slug": "world-of-warcraft-dreadlords-regalia-pack",
+        "title": "The Dreadlord's Regalia Pack",
+        "destination": "/product/world-of-warcraft-dreadlords-regalia-pack?p=1995053",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "€20.00",
+          "discountAmount": "€10.00",
+          "discountPercentage": 50,
+          "currency": "EUR",
+          "raw": 10,
+          "labelFormat": "",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "37a94f8ebaa3e2dbcc6d3456c59016290d97127d"
       }
     },
     "at": "2026-12-17T17:48:35Z",
     "digested": [
       "[\"feed\",\"wow-news-us\"]",
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"wow-news\"]"
+    ],
+    "paired": true
   },
   {
     "type": "sale_start",
@@ -4425,7 +4572,7 @@
         "slug": "starcraft-remastered",
         "title": "StarCraft® Remastered",
         "destination": "/product/starcraft-remastered?p=28298",
-        "seen": "2026-12-17T17:52:44Z",
+        "seen": "2026-12-17T18:02:29Z",
         "price": {
           "fullAmount": "€14.99",
           "discountAmount": "€7.49",
@@ -4435,7 +4582,7 @@
           "labelFormat": "",
           "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
         },
-        "commit": "062d7130c223a37031e4c37209d47cceeea78330"
+        "commit": "f5a18620e7b7005d0f2c949f532f9e34d25c376e"
       },
       "us": {
         "type": "sale_start",
@@ -4462,7 +4609,76 @@
       "[\"feed\",\"starcraft-remastered-news\"]",
       "[\"shop\",null]"
     ],
-    "paired": true
+    "paired": true,
+    "lines": [
+      {
+        "seen": "2026-12-17T17:52:44Z",
+        "changes": {
+          "eu": {
+            "type": "sale_start",
+            "key": "bltd2552fb400a912b8",
+            "kind": "item",
+            "slug": "starcraft-remastered",
+            "title": "StarCraft® Remastered",
+            "destination": "/product/starcraft-remastered?p=28298",
+            "seen": "2026-12-17T17:52:44Z",
+            "price": {
+              "fullAmount": "€14.99",
+              "discountAmount": "€7.49",
+              "discountPercentage": 50,
+              "currency": "EUR",
+              "raw": 7.49,
+              "labelFormat": "",
+              "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+            },
+            "commit": "062d7130c223a37031e4c37209d47cceeea78330"
+          },
+          "us": {
+            "type": "sale_start",
+            "key": "bltd2552fb400a912b8",
+            "kind": "item",
+            "slug": "starcraft-remastered",
+            "title": "StarCraft® Remastered",
+            "destination": "/product/starcraft-remastered?p=28298",
+            "seen": "2026-12-17T17:57:24Z",
+            "price": {
+              "fullAmount": "$14.99",
+              "discountAmount": "$7.49",
+              "discountPercentage": 50,
+              "currency": "USD",
+              "raw": 7.49,
+              "labelFormat": "",
+              "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+            },
+            "commit": "7f3ce1389e32be8d14fde44d44558c907088baec"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-17T18:02:29Z",
+        "changes": {
+          "eu": {
+            "type": "sale_start",
+            "key": "bltd2552fb400a912b8",
+            "kind": "item",
+            "slug": "starcraft-remastered",
+            "title": "StarCraft® Remastered",
+            "destination": "/product/starcraft-remastered?p=28298",
+            "seen": "2026-12-17T18:02:29Z",
+            "price": {
+              "fullAmount": "€14.99",
+              "discountAmount": "€7.49",
+              "discountPercentage": 50,
+              "currency": "EUR",
+              "raw": 7.49,
+              "labelFormat": "",
+              "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+            },
+            "commit": "f5a18620e7b7005d0f2c949f532f9e34d25c376e"
+          }
+        }
+      }
+    ]
   },
   {
     "type": "sale_start",
@@ -4478,7 +4694,7 @@
         "slug": "starcraft-remastered",
         "title": "StarCraft® Remastered + Cartooned",
         "destination": "/product/starcraft-remastered?p=47270",
-        "seen": "2026-12-17T17:52:44Z",
+        "seen": "2026-12-17T18:02:29Z",
         "price": {
           "fullAmount": "€24.98",
           "discountAmount": "€17.48",
@@ -4488,7 +4704,7 @@
           "labelFormat": "",
           "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
         },
-        "commit": "062d7130c223a37031e4c37209d47cceeea78330"
+        "commit": "f5a18620e7b7005d0f2c949f532f9e34d25c376e"
       },
       "us": {
         "type": "sale_start",
@@ -4515,7 +4731,76 @@
       "[\"feed\",\"starcraft-remastered-news\"]",
       "[\"shop\",null]"
     ],
-    "paired": true
+    "paired": true,
+    "lines": [
+      {
+        "seen": "2026-12-17T17:52:44Z",
+        "changes": {
+          "eu": {
+            "type": "sale_start",
+            "key": "blt26f83d0981182edf",
+            "kind": "item",
+            "slug": "starcraft-remastered",
+            "title": "StarCraft® Remastered + Cartooned",
+            "destination": "/product/starcraft-remastered?p=47270",
+            "seen": "2026-12-17T17:52:44Z",
+            "price": {
+              "fullAmount": "€24.98",
+              "discountAmount": "€17.48",
+              "discountPercentage": 30,
+              "currency": "EUR",
+              "raw": 17.48,
+              "labelFormat": "",
+              "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+            },
+            "commit": "062d7130c223a37031e4c37209d47cceeea78330"
+          },
+          "us": {
+            "type": "sale_start",
+            "key": "blt26f83d0981182edf",
+            "kind": "item",
+            "slug": "starcraft-remastered",
+            "title": "StarCraft® Remastered + Cartooned",
+            "destination": "/product/starcraft-remastered?p=47270",
+            "seen": "2026-12-17T17:57:24Z",
+            "price": {
+              "fullAmount": "$24.98",
+              "discountAmount": "$17.48",
+              "discountPercentage": 30,
+              "currency": "USD",
+              "raw": 17.48,
+              "labelFormat": "",
+              "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+            },
+            "commit": "7f3ce1389e32be8d14fde44d44558c907088baec"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-17T18:02:29Z",
+        "changes": {
+          "eu": {
+            "type": "sale_start",
+            "key": "blt26f83d0981182edf",
+            "kind": "item",
+            "slug": "starcraft-remastered",
+            "title": "StarCraft® Remastered + Cartooned",
+            "destination": "/product/starcraft-remastered?p=47270",
+            "seen": "2026-12-17T18:02:29Z",
+            "price": {
+              "fullAmount": "€24.98",
+              "discountAmount": "€17.48",
+              "discountPercentage": 30,
+              "currency": "EUR",
+              "raw": 17.48,
+              "labelFormat": "",
+              "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+            },
+            "commit": "f5a18620e7b7005d0f2c949f532f9e34d25c376e"
+          }
+        }
+      }
+    ]
   },
   {
     "type": "sale_start",
@@ -4531,7 +4816,7 @@
         "slug": "starcraft-cartooned",
         "title": "StarCraft® Cartooned",
         "destination": "/product/starcraft-cartooned?p=48950",
-        "seen": "2026-12-17T17:52:44Z",
+        "seen": "2026-12-17T18:02:29Z",
         "price": {
           "fullAmount": "€9.99",
           "discountAmount": "€6.99",
@@ -4541,7 +4826,7 @@
           "labelFormat": "",
           "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
         },
-        "commit": "062d7130c223a37031e4c37209d47cceeea78330"
+        "commit": "f5a18620e7b7005d0f2c949f532f9e34d25c376e"
       },
       "us": {
         "type": "sale_start",
@@ -4568,7 +4853,76 @@
       "[\"feed\",\"starcraft-remastered-news\"]",
       "[\"shop\",null]"
     ],
-    "paired": true
+    "paired": true,
+    "lines": [
+      {
+        "seen": "2026-12-17T17:52:44Z",
+        "changes": {
+          "eu": {
+            "type": "sale_start",
+            "key": "blt73e78d3c85ca309d",
+            "kind": "item",
+            "slug": "starcraft-cartooned",
+            "title": "StarCraft® Cartooned",
+            "destination": "/product/starcraft-cartooned?p=48950",
+            "seen": "2026-12-17T17:52:44Z",
+            "price": {
+              "fullAmount": "€9.99",
+              "discountAmount": "€6.99",
+              "discountPercentage": 30,
+              "currency": "EUR",
+              "raw": 6.99,
+              "labelFormat": "",
+              "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+            },
+            "commit": "062d7130c223a37031e4c37209d47cceeea78330"
+          },
+          "us": {
+            "type": "sale_start",
+            "key": "blt73e78d3c85ca309d",
+            "kind": "item",
+            "slug": "starcraft-cartooned",
+            "title": "StarCraft® Cartooned",
+            "destination": "/product/starcraft-cartooned?p=48950",
+            "seen": "2026-12-17T17:57:24Z",
+            "price": {
+              "fullAmount": "$9.99",
+              "discountAmount": "$6.99",
+              "discountPercentage": 30,
+              "currency": "USD",
+              "raw": 6.99,
+              "labelFormat": "",
+              "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+            },
+            "commit": "7f3ce1389e32be8d14fde44d44558c907088baec"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-17T18:02:29Z",
+        "changes": {
+          "eu": {
+            "type": "sale_start",
+            "key": "blt73e78d3c85ca309d",
+            "kind": "item",
+            "slug": "starcraft-cartooned",
+            "title": "StarCraft® Cartooned",
+            "destination": "/product/starcraft-cartooned?p=48950",
+            "seen": "2026-12-17T18:02:29Z",
+            "price": {
+              "fullAmount": "€9.99",
+              "discountAmount": "€6.99",
+              "discountPercentage": 30,
+              "currency": "EUR",
+              "raw": 6.99,
+              "labelFormat": "",
+              "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+            },
+            "commit": "f5a18620e7b7005d0f2c949f532f9e34d25c376e"
+          }
+        }
+      }
+    ]
   },
   {
     "type": "sale_start",
@@ -4584,7 +4938,7 @@
         "slug": "2115730",
         "title": "Starter Pack Collection",
         "destination": "/family/overwatch/items/2115730",
-        "seen": "2026-12-17T17:52:44Z",
+        "seen": "2026-12-17T18:02:29Z",
         "price": {
           "fullAmount": "$39.99",
           "discountAmount": "$27.99",
@@ -4594,13 +4948,103 @@
           "labelFormat": "",
           "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
         },
-        "commit": "89855ee95cd36cd30a06b4e942478f26f967ac24"
+        "commit": "2858069586a2dc690196b2aa100d9882fd5fa611"
+      },
+      "eu": {
+        "type": "sale_start",
+        "key": "blt4d64131928bb9552",
+        "kind": "item",
+        "slug": "2115730",
+        "title": "Starter Pack Collection",
+        "destination": "/family/overwatch/items/2115730",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "€39.99",
+          "discountAmount": "€27.99",
+          "discountPercentage": 30,
+          "currency": "EUR",
+          "raw": 27.99,
+          "labelFormat": "",
+          "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+        },
+        "commit": "08d6f60eb023c63c798852a110a031da01179fc8"
       }
     },
     "at": "2026-12-17T17:53:27Z",
     "digested": [
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"overwatch-news\"]"
+    ],
+    "lines": [
+      {
+        "seen": "2026-12-17T17:52:44Z",
+        "changes": {
+          "us": {
+            "type": "sale_start",
+            "key": "blt4d64131928bb9552",
+            "kind": "item",
+            "slug": "2115730",
+            "title": "Starter Pack Collection",
+            "destination": "/family/overwatch/items/2115730",
+            "seen": "2026-12-17T17:52:44Z",
+            "price": {
+              "fullAmount": "$39.99",
+              "discountAmount": "$27.99",
+              "discountPercentage": 30,
+              "currency": "USD",
+              "raw": 27.99,
+              "labelFormat": "",
+              "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+            },
+            "commit": "89855ee95cd36cd30a06b4e942478f26f967ac24"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-17T18:02:29Z",
+        "changes": {
+          "eu": {
+            "type": "sale_start",
+            "key": "blt4d64131928bb9552",
+            "kind": "item",
+            "slug": "2115730",
+            "title": "Starter Pack Collection",
+            "destination": "/family/overwatch/items/2115730",
+            "seen": "2026-12-17T18:02:29Z",
+            "price": {
+              "fullAmount": "€39.99",
+              "discountAmount": "€27.99",
+              "discountPercentage": 30,
+              "currency": "EUR",
+              "raw": 27.99,
+              "labelFormat": "",
+              "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+            },
+            "commit": "08d6f60eb023c63c798852a110a031da01179fc8"
+          },
+          "us": {
+            "type": "sale_start",
+            "key": "blt4d64131928bb9552",
+            "kind": "item",
+            "slug": "2115730",
+            "title": "Starter Pack Collection",
+            "destination": "/family/overwatch/items/2115730",
+            "seen": "2026-12-17T18:02:29Z",
+            "price": {
+              "fullAmount": "$39.99",
+              "discountAmount": "$27.99",
+              "discountPercentage": 30,
+              "currency": "USD",
+              "raw": 27.99,
+              "labelFormat": "",
+              "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+            },
+            "commit": "2858069586a2dc690196b2aa100d9882fd5fa611"
+          }
+        }
+      }
+    ],
+    "paired": true
   },
   {
     "type": "sale_start",
@@ -4616,7 +5060,7 @@
         "slug": "2115729",
         "title": "Classic Divinity Mega Bundle",
         "destination": "/family/overwatch/items/2115729",
-        "seen": "2026-12-17T17:52:44Z",
+        "seen": "2026-12-17T18:02:29Z",
         "price": {
           "fullAmount": "$39.99",
           "discountAmount": "$27.99",
@@ -4626,13 +5070,103 @@
           "labelFormat": "",
           "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
         },
-        "commit": "89855ee95cd36cd30a06b4e942478f26f967ac24"
+        "commit": "2858069586a2dc690196b2aa100d9882fd5fa611"
+      },
+      "eu": {
+        "type": "sale_start",
+        "key": "blt8f610a8a7829c442",
+        "kind": "item",
+        "slug": "2115729",
+        "title": "Classic Divinity Mega Bundle",
+        "destination": "/family/overwatch/items/2115729",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "€39.99",
+          "discountAmount": "€27.99",
+          "discountPercentage": 30,
+          "currency": "EUR",
+          "raw": 27.99,
+          "labelFormat": "",
+          "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+        },
+        "commit": "08d6f60eb023c63c798852a110a031da01179fc8"
       }
     },
     "at": "2026-12-17T17:53:27Z",
     "digested": [
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"overwatch-news\"]"
+    ],
+    "lines": [
+      {
+        "seen": "2026-12-17T17:52:44Z",
+        "changes": {
+          "us": {
+            "type": "sale_start",
+            "key": "blt8f610a8a7829c442",
+            "kind": "item",
+            "slug": "2115729",
+            "title": "Classic Divinity Mega Bundle",
+            "destination": "/family/overwatch/items/2115729",
+            "seen": "2026-12-17T17:52:44Z",
+            "price": {
+              "fullAmount": "$39.99",
+              "discountAmount": "$27.99",
+              "discountPercentage": 30,
+              "currency": "USD",
+              "raw": 27.99,
+              "labelFormat": "",
+              "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+            },
+            "commit": "89855ee95cd36cd30a06b4e942478f26f967ac24"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-17T18:02:29Z",
+        "changes": {
+          "eu": {
+            "type": "sale_start",
+            "key": "blt8f610a8a7829c442",
+            "kind": "item",
+            "slug": "2115729",
+            "title": "Classic Divinity Mega Bundle",
+            "destination": "/family/overwatch/items/2115729",
+            "seen": "2026-12-17T18:02:29Z",
+            "price": {
+              "fullAmount": "€39.99",
+              "discountAmount": "€27.99",
+              "discountPercentage": 30,
+              "currency": "EUR",
+              "raw": 27.99,
+              "labelFormat": "",
+              "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+            },
+            "commit": "08d6f60eb023c63c798852a110a031da01179fc8"
+          },
+          "us": {
+            "type": "sale_start",
+            "key": "blt8f610a8a7829c442",
+            "kind": "item",
+            "slug": "2115729",
+            "title": "Classic Divinity Mega Bundle",
+            "destination": "/family/overwatch/items/2115729",
+            "seen": "2026-12-17T18:02:29Z",
+            "price": {
+              "fullAmount": "$39.99",
+              "discountAmount": "$27.99",
+              "discountPercentage": 30,
+              "currency": "USD",
+              "raw": 27.99,
+              "labelFormat": "",
+              "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+            },
+            "commit": "2858069586a2dc690196b2aa100d9882fd5fa611"
+          }
+        }
+      }
+    ],
+    "paired": true
   },
   {
     "type": "sale_start",
@@ -4648,7 +5182,7 @@
         "slug": "2115738",
         "title": "Sweet Brigitte Bundle",
         "destination": "/family/overwatch/items/2115738",
-        "seen": "2026-12-17T17:52:44Z",
+        "seen": "2026-12-17T18:02:29Z",
         "price": {
           "fullAmount": "$9.99",
           "discountAmount": "$6.99",
@@ -4658,13 +5192,103 @@
           "labelFormat": "",
           "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
         },
-        "commit": "89855ee95cd36cd30a06b4e942478f26f967ac24"
+        "commit": "2858069586a2dc690196b2aa100d9882fd5fa611"
+      },
+      "eu": {
+        "type": "sale_start",
+        "key": "blt99f3b4158e563dc6",
+        "kind": "item",
+        "slug": "2115738",
+        "title": "Sweet Brigitte Bundle",
+        "destination": "/family/overwatch/items/2115738",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "€9.99",
+          "discountAmount": "€6.99",
+          "discountPercentage": 30,
+          "currency": "EUR",
+          "raw": 6.99,
+          "labelFormat": "",
+          "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+        },
+        "commit": "08d6f60eb023c63c798852a110a031da01179fc8"
       }
     },
     "at": "2026-12-17T17:53:27Z",
     "digested": [
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"overwatch-news\"]"
+    ],
+    "lines": [
+      {
+        "seen": "2026-12-17T17:52:44Z",
+        "changes": {
+          "us": {
+            "type": "sale_start",
+            "key": "blt99f3b4158e563dc6",
+            "kind": "item",
+            "slug": "2115738",
+            "title": "Sweet Brigitte Bundle",
+            "destination": "/family/overwatch/items/2115738",
+            "seen": "2026-12-17T17:52:44Z",
+            "price": {
+              "fullAmount": "$9.99",
+              "discountAmount": "$6.99",
+              "discountPercentage": 30,
+              "currency": "USD",
+              "raw": 6.99,
+              "labelFormat": "",
+              "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+            },
+            "commit": "89855ee95cd36cd30a06b4e942478f26f967ac24"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-17T18:02:29Z",
+        "changes": {
+          "eu": {
+            "type": "sale_start",
+            "key": "blt99f3b4158e563dc6",
+            "kind": "item",
+            "slug": "2115738",
+            "title": "Sweet Brigitte Bundle",
+            "destination": "/family/overwatch/items/2115738",
+            "seen": "2026-12-17T18:02:29Z",
+            "price": {
+              "fullAmount": "€9.99",
+              "discountAmount": "€6.99",
+              "discountPercentage": 30,
+              "currency": "EUR",
+              "raw": 6.99,
+              "labelFormat": "",
+              "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+            },
+            "commit": "08d6f60eb023c63c798852a110a031da01179fc8"
+          },
+          "us": {
+            "type": "sale_start",
+            "key": "blt99f3b4158e563dc6",
+            "kind": "item",
+            "slug": "2115738",
+            "title": "Sweet Brigitte Bundle",
+            "destination": "/family/overwatch/items/2115738",
+            "seen": "2026-12-17T18:02:29Z",
+            "price": {
+              "fullAmount": "$9.99",
+              "discountAmount": "$6.99",
+              "discountPercentage": 30,
+              "currency": "USD",
+              "raw": 6.99,
+              "labelFormat": "",
+              "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+            },
+            "commit": "2858069586a2dc690196b2aa100d9882fd5fa611"
+          }
+        }
+      }
+    ],
+    "paired": true
   },
   {
     "type": "sale_start",
@@ -4680,7 +5304,7 @@
         "slug": "2115737",
         "title": "Spooky Winston Bundle",
         "destination": "/family/overwatch/items/2115737",
-        "seen": "2026-12-17T17:52:44Z",
+        "seen": "2026-12-17T18:02:29Z",
         "price": {
           "fullAmount": "$19.99",
           "discountAmount": "$13.99",
@@ -4690,13 +5314,103 @@
           "labelFormat": "",
           "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
         },
-        "commit": "89855ee95cd36cd30a06b4e942478f26f967ac24"
+        "commit": "2858069586a2dc690196b2aa100d9882fd5fa611"
+      },
+      "eu": {
+        "type": "sale_start",
+        "key": "blt8e0a7aaa7ecbf8d8",
+        "kind": "item",
+        "slug": "2115737",
+        "title": "Spooky Winston Bundle",
+        "destination": "/family/overwatch/items/2115737",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "€19.99",
+          "discountAmount": "€13.99",
+          "discountPercentage": 30,
+          "currency": "EUR",
+          "raw": 13.99,
+          "labelFormat": "",
+          "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+        },
+        "commit": "08d6f60eb023c63c798852a110a031da01179fc8"
       }
     },
     "at": "2026-12-17T17:53:27Z",
     "digested": [
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"overwatch-news\"]"
+    ],
+    "lines": [
+      {
+        "seen": "2026-12-17T17:52:44Z",
+        "changes": {
+          "us": {
+            "type": "sale_start",
+            "key": "blt8e0a7aaa7ecbf8d8",
+            "kind": "item",
+            "slug": "2115737",
+            "title": "Spooky Winston Bundle",
+            "destination": "/family/overwatch/items/2115737",
+            "seen": "2026-12-17T17:52:44Z",
+            "price": {
+              "fullAmount": "$19.99",
+              "discountAmount": "$13.99",
+              "discountPercentage": 30,
+              "currency": "USD",
+              "raw": 13.99,
+              "labelFormat": "",
+              "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+            },
+            "commit": "89855ee95cd36cd30a06b4e942478f26f967ac24"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-17T18:02:29Z",
+        "changes": {
+          "eu": {
+            "type": "sale_start",
+            "key": "blt8e0a7aaa7ecbf8d8",
+            "kind": "item",
+            "slug": "2115737",
+            "title": "Spooky Winston Bundle",
+            "destination": "/family/overwatch/items/2115737",
+            "seen": "2026-12-17T18:02:29Z",
+            "price": {
+              "fullAmount": "€19.99",
+              "discountAmount": "€13.99",
+              "discountPercentage": 30,
+              "currency": "EUR",
+              "raw": 13.99,
+              "labelFormat": "",
+              "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+            },
+            "commit": "08d6f60eb023c63c798852a110a031da01179fc8"
+          },
+          "us": {
+            "type": "sale_start",
+            "key": "blt8e0a7aaa7ecbf8d8",
+            "kind": "item",
+            "slug": "2115737",
+            "title": "Spooky Winston Bundle",
+            "destination": "/family/overwatch/items/2115737",
+            "seen": "2026-12-17T18:02:29Z",
+            "price": {
+              "fullAmount": "$19.99",
+              "discountAmount": "$13.99",
+              "discountPercentage": 30,
+              "currency": "USD",
+              "raw": 13.99,
+              "labelFormat": "",
+              "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+            },
+            "commit": "2858069586a2dc690196b2aa100d9882fd5fa611"
+          }
+        }
+      }
+    ],
+    "paired": true
   },
   {
     "type": "sale_start",
@@ -6019,13 +6733,34 @@
           "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
         },
         "commit": "d18920732a4f2753ac0f1c8d0ba54284e6f78ccb"
+      },
+      "us": {
+        "type": "sale_start",
+        "key": "bltefc2f42ef7974084",
+        "kind": "item",
+        "slug": "wow-classic-toy-town-in-a-box",
+        "title": "Town-In-A-Box Starter Set",
+        "destination": "/product/wow-classic-toy-town-in-a-box?p=1524123",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "$10.00",
+          "discountAmount": "$5.00",
+          "discountPercentage": 50,
+          "currency": "USD",
+          "raw": 5,
+          "labelFormat": "",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "d2a73ca5d12bff0f93d93d8ab918a192ef7347bd"
       }
     },
     "at": "2026-12-17T17:58:11Z",
     "digested": [
       "[\"shop\",null]",
-      "[\"feed\",\"wow-news\"]"
-    ]
+      "[\"feed\",\"wow-news\"]",
+      "[\"feed\",\"wow-news-us\"]"
+    ],
+    "paired": true
   },
   {
     "type": "sale_start",
@@ -6052,13 +6787,34 @@
           "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
         },
         "commit": "d18920732a4f2753ac0f1c8d0ba54284e6f78ccb"
+      },
+      "us": {
+        "type": "sale_start",
+        "key": "bltaa7a0d1bb1803daf",
+        "kind": "item",
+        "slug": "wow-classic-toy-dark-portal-hearthstone",
+        "title": "Dark Portal Hearthstone Effect",
+        "destination": "/product/wow-classic-toy-dark-portal-hearthstone?p=165523",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "$10.00",
+          "discountAmount": "$5.00",
+          "discountPercentage": 50,
+          "currency": "USD",
+          "raw": 5,
+          "labelFormat": "",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "d2a73ca5d12bff0f93d93d8ab918a192ef7347bd"
       }
     },
     "at": "2026-12-17T17:58:11Z",
     "digested": [
       "[\"shop\",null]",
-      "[\"feed\",\"wow-news\"]"
-    ]
+      "[\"feed\",\"wow-news\"]",
+      "[\"feed\",\"wow-news-us\"]"
+    ],
+    "paired": true
   },
   {
     "type": "sale_start",
@@ -6085,13 +6841,34 @@
           "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
         },
         "commit": "d18920732a4f2753ac0f1c8d0ba54284e6f78ccb"
+      },
+      "us": {
+        "type": "sale_start",
+        "key": "blt7bb30f86fca000f2",
+        "kind": "item",
+        "slug": "wow-classic-toy-fishspeakers-lucky-lure",
+        "title": "Fishspeaker’s Lucky Lure",
+        "destination": "/product/wow-classic-toy-fishspeakers-lucky-lure?p=915335",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "$10.00",
+          "discountAmount": "$5.00",
+          "discountPercentage": 50,
+          "currency": "USD",
+          "raw": 5,
+          "labelFormat": "",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "d2a73ca5d12bff0f93d93d8ab918a192ef7347bd"
       }
     },
     "at": "2026-12-17T17:58:11Z",
     "digested": [
       "[\"shop\",null]",
-      "[\"feed\",\"wow-news\"]"
-    ]
+      "[\"feed\",\"wow-news\"]",
+      "[\"feed\",\"wow-news-us\"]"
+    ],
+    "paired": true
   },
   {
     "type": "sale_start",
@@ -6118,13 +6895,34 @@
           "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
         },
         "commit": "d18920732a4f2753ac0f1c8d0ba54284e6f78ccb"
+      },
+      "us": {
+        "type": "sale_start",
+        "key": "blte3ba707cda4a5ea4",
+        "kind": "item",
+        "slug": "wow-classic-toy-goblin-gumbo-kettle",
+        "title": "Goblin Gumbo Kettle",
+        "destination": "/product/wow-classic-toy-goblin-gumbo-kettle?p=428661",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "$10.00",
+          "discountAmount": "$5.00",
+          "discountPercentage": 50,
+          "currency": "USD",
+          "raw": 5,
+          "labelFormat": "",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "d2a73ca5d12bff0f93d93d8ab918a192ef7347bd"
       }
     },
     "at": "2026-12-17T17:58:11Z",
     "digested": [
       "[\"shop\",null]",
-      "[\"feed\",\"wow-news\"]"
-    ]
+      "[\"feed\",\"wow-news\"]",
+      "[\"feed\",\"wow-news-us\"]"
+    ],
+    "paired": true
   },
   {
     "type": "sale_start",
@@ -6151,13 +6949,34 @@
           "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
         },
         "commit": "d18920732a4f2753ac0f1c8d0ba54284e6f78ccb"
+      },
+      "us": {
+        "type": "sale_start",
+        "key": "blt6f0f887de46bef3b",
+        "kind": "item",
+        "slug": "wow-classic-toy-imp-in-a-ball",
+        "title": "Imp in a Ball",
+        "destination": "/product/wow-classic-toy-imp-in-a-ball?p=166172",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "$10.00",
+          "discountAmount": "$5.00",
+          "discountPercentage": 50,
+          "currency": "USD",
+          "raw": 5,
+          "labelFormat": "",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "d2a73ca5d12bff0f93d93d8ab918a192ef7347bd"
       }
     },
     "at": "2026-12-17T17:58:11Z",
     "digested": [
       "[\"shop\",null]",
-      "[\"feed\",\"wow-news\"]"
-    ]
+      "[\"feed\",\"wow-news\"]",
+      "[\"feed\",\"wow-news-us\"]"
+    ],
+    "paired": true
   },
   {
     "type": "sale_start",
@@ -6184,13 +7003,34 @@
           "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
         },
         "commit": "d18920732a4f2753ac0f1c8d0ba54284e6f78ccb"
+      },
+      "us": {
+        "type": "sale_start",
+        "key": "blt4d03a2d45f85506f",
+        "kind": "item",
+        "slug": "wow-classic-toy-path-of-illidan",
+        "title": "Path of Illidan",
+        "destination": "/product/wow-classic-toy-path-of-illidan?p=165522",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "$10.00",
+          "discountAmount": "$5.00",
+          "discountPercentage": 50,
+          "currency": "USD",
+          "raw": 5,
+          "labelFormat": "",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "d2a73ca5d12bff0f93d93d8ab918a192ef7347bd"
       }
     },
     "at": "2026-12-17T17:58:11Z",
     "digested": [
       "[\"shop\",null]",
-      "[\"feed\",\"wow-news\"]"
-    ]
+      "[\"feed\",\"wow-news\"]",
+      "[\"feed\",\"wow-news-us\"]"
+    ],
+    "paired": true
   },
   {
     "type": "sale_start",
@@ -6217,13 +7057,34 @@
           "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
         },
         "commit": "851227f6724d7048a668077d666cfdb79dc5a496"
+      },
+      "eu": {
+        "type": "sale_start",
+        "key": "blt59390526f5755d62",
+        "kind": "item",
+        "slug": "wow-classic-dark-portal-pack",
+        "title": "Anniversary Dark Portal Pack",
+        "destination": "/product/wow-classic-dark-portal-pack?p=2044048",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "€20.00",
+          "discountAmount": "€10.00",
+          "discountPercentage": 50,
+          "currency": "EUR",
+          "raw": 10,
+          "labelFormat": "",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "af029edfd0a17e1df343b2f5cf8203b29264ae99"
       }
     },
     "at": "2026-12-17T17:58:11Z",
     "digested": [
       "[\"shop\",null]",
-      "[\"feed\",\"wow-news-us\"]"
-    ]
+      "[\"feed\",\"wow-news-us\"]",
+      "[\"feed\",\"wow-news\"]"
+    ],
+    "paired": true
   },
   {
     "type": "sale_end",
@@ -8037,12 +8898,33 @@
           "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
         },
         "commit": "6034f4b919fef9be641e321d110c6b94537fe763"
+      },
+      "eu": {
+        "type": "sale_start",
+        "key": "blt120ade6f2fd3a2ec",
+        "kind": "item",
+        "slug": "diablo-iv-lord-of-hatred",
+        "title": "Diablo® IV: Lord of Hatred - Ultimate Edition",
+        "destination": "/product/diablo-iv-lord-of-hatred?p=1971190",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "€89.99",
+          "discountAmount": "€62.99",
+          "discountPercentage": 30,
+          "currency": "EUR",
+          "raw": 62.99,
+          "labelFormat": "",
+          "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+        },
+        "commit": "12674c369ae3902feca0c1ed25ba3fa8bd18c617"
       }
     },
     "at": "2026-12-17T17:58:11Z",
     "digested": [
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"diablo-4-news\"]"
+    ],
+    "paired": true
   },
   {
     "type": "sale_start",
@@ -8069,12 +8951,33 @@
           "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
         },
         "commit": "6034f4b919fef9be641e321d110c6b94537fe763"
+      },
+      "eu": {
+        "type": "sale_start",
+        "key": "blt10d202fda7e4bf57",
+        "kind": "item",
+        "slug": "diablo-iv-lord-of-hatred",
+        "title": "Diablo® IV: Lord of Hatred - Deluxe Edition",
+        "destination": "/product/diablo-iv-lord-of-hatred?p=1971233",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "€59.99",
+          "discountAmount": "€41.99",
+          "discountPercentage": 30,
+          "currency": "EUR",
+          "raw": 41.99,
+          "labelFormat": "",
+          "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+        },
+        "commit": "12674c369ae3902feca0c1ed25ba3fa8bd18c617"
       }
     },
     "at": "2026-12-17T17:58:11Z",
     "digested": [
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"diablo-4-news\"]"
+    ],
+    "paired": true
   },
   {
     "type": "sale_start",
@@ -8101,12 +9004,33 @@
           "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
         },
         "commit": "6034f4b919fef9be641e321d110c6b94537fe763"
+      },
+      "eu": {
+        "type": "sale_start",
+        "key": "blt0a11974afe6fcf09",
+        "kind": "item",
+        "slug": "diablo-iv-lord-of-hatred",
+        "title": "Diablo® IV: Lord of Hatred - Standard Edition",
+        "destination": "/product/diablo-iv-lord-of-hatred?p=1971232",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "€39.99",
+          "discountAmount": "€27.99",
+          "discountPercentage": 30,
+          "currency": "EUR",
+          "raw": 27.99,
+          "labelFormat": "",
+          "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+        },
+        "commit": "12674c369ae3902feca0c1ed25ba3fa8bd18c617"
       }
     },
     "at": "2026-12-17T17:58:11Z",
     "digested": [
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"diablo-4-news\"]"
+    ],
+    "paired": true
   },
   {
     "type": "sale_end",
@@ -8235,5 +9159,611 @@
     "digested": [
       "[\"shop\",null]"
     ]
+  },
+  {
+    "type": "sale_start",
+    "family": "world-of-warcraft",
+    "key": "bltcd8c97c6094de246",
+    "slug": "world-of-warcraft-toy-sandbox-storm-gryphon",
+    "seen": "2026-12-17T18:02:29Z",
+    "changes": {
+      "eu": {
+        "type": "sale_start",
+        "key": "bltcd8c97c6094de246",
+        "kind": "item",
+        "slug": "world-of-warcraft-toy-sandbox-storm-gryphon",
+        "title": "Sandbox Storm Gryphon",
+        "destination": "/product/world-of-warcraft-toy-sandbox-storm-gryphon?p=1433457",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "€10.00",
+          "discountAmount": "€5.00",
+          "discountPercentage": 50,
+          "currency": "EUR",
+          "raw": 5,
+          "labelFormat": "",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "37a94f8ebaa3e2dbcc6d3456c59016290d97127d"
+      },
+      "us": {
+        "type": "sale_start",
+        "key": "bltcd8c97c6094de246",
+        "kind": "item",
+        "slug": "world-of-warcraft-toy-sandbox-storm-gryphon",
+        "title": "Sandbox Storm Gryphon",
+        "destination": "/product/world-of-warcraft-toy-sandbox-storm-gryphon?p=1433457",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "$10.00",
+          "discountAmount": "$5.00",
+          "discountPercentage": 50,
+          "currency": "USD",
+          "raw": 5,
+          "labelFormat": "",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "4d13515cb0f1287d397047aae94e351e7d0d0335"
+      }
+    },
+    "at": "2026-12-17T18:03:19Z",
+    "digested": [
+      "[\"feed\",\"wow-news\"]",
+      "[\"feed\",\"wow-news-us\"]",
+      "[\"shop\",null]"
+    ],
+    "paired": true
+  },
+  {
+    "type": "sale_start",
+    "family": "world-of-warcraft",
+    "key": "bltd8f325973824e7ca",
+    "slug": "world-of-warcraft-toy-deepdwellers-earthen-hearthstone",
+    "seen": "2026-12-17T18:02:29Z",
+    "changes": {
+      "eu": {
+        "type": "sale_start",
+        "key": "bltd8f325973824e7ca",
+        "kind": "item",
+        "slug": "world-of-warcraft-toy-deepdwellers-earthen-hearthstone",
+        "title": "Deepdweller’s Earthen Hearthstone Effect",
+        "destination": "/product/world-of-warcraft-toy-deepdwellers-earthen-hearthstone?p=1433456",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "€5.00",
+          "discountAmount": "€2.50",
+          "discountPercentage": 50,
+          "currency": "EUR",
+          "raw": 2.5,
+          "labelFormat": "",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "37a94f8ebaa3e2dbcc6d3456c59016290d97127d"
+      },
+      "us": {
+        "type": "sale_start",
+        "key": "bltd8f325973824e7ca",
+        "kind": "item",
+        "slug": "world-of-warcraft-toy-deepdwellers-earthen-hearthstone",
+        "title": "Deepdweller’s Earthen Hearthstone Effect",
+        "destination": "/product/world-of-warcraft-toy-deepdwellers-earthen-hearthstone?p=1433456",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "$5.00",
+          "discountAmount": "$2.50",
+          "discountPercentage": 50,
+          "currency": "USD",
+          "raw": 2.5,
+          "labelFormat": "",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "4d13515cb0f1287d397047aae94e351e7d0d0335"
+      }
+    },
+    "at": "2026-12-17T18:03:19Z",
+    "digested": [
+      "[\"feed\",\"wow-news\"]",
+      "[\"feed\",\"wow-news-us\"]",
+      "[\"shop\",null]"
+    ],
+    "paired": true
+  },
+  {
+    "type": "sale_start",
+    "family": "world-of-warcraft",
+    "key": "bltcc2d72d2f7c94641",
+    "slug": "world-of-warcraft-toy-magical-murkmorpher",
+    "seen": "2026-12-17T18:02:29Z",
+    "changes": {
+      "eu": {
+        "type": "sale_start",
+        "key": "bltcc2d72d2f7c94641",
+        "kind": "item",
+        "slug": "world-of-warcraft-toy-magical-murkmorpher",
+        "title": "Magical Murkmorpher  ",
+        "destination": "/product/world-of-warcraft-toy-magical-murkmorpher?p=1614383",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "€10.00",
+          "discountAmount": "€5.00",
+          "discountPercentage": 50,
+          "currency": "EUR",
+          "raw": 5,
+          "labelFormat": "",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "37a94f8ebaa3e2dbcc6d3456c59016290d97127d"
+      },
+      "us": {
+        "type": "sale_start",
+        "key": "bltcc2d72d2f7c94641",
+        "kind": "item",
+        "slug": "world-of-warcraft-toy-magical-murkmorpher",
+        "title": "Magical Murkmorpher  ",
+        "destination": "/product/world-of-warcraft-toy-magical-murkmorpher?p=1614383",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "$10.00",
+          "discountAmount": "$5.00",
+          "discountPercentage": 50,
+          "currency": "USD",
+          "raw": 5,
+          "labelFormat": "",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "4d13515cb0f1287d397047aae94e351e7d0d0335"
+      }
+    },
+    "at": "2026-12-17T18:03:19Z",
+    "digested": [
+      "[\"feed\",\"wow-news\"]",
+      "[\"feed\",\"wow-news-us\"]",
+      "[\"shop\",null]"
+    ],
+    "paired": true
+  },
+  {
+    "type": "sale_start",
+    "family": "world-of-warcraft",
+    "key": "bltc4ff87cfb556a68c",
+    "slug": "world-of-warcraft-toy-eternal-travelers-hearthstone",
+    "seen": "2026-12-17T18:02:29Z",
+    "changes": {
+      "eu": {
+        "type": "sale_start",
+        "key": "bltc4ff87cfb556a68c",
+        "kind": "item",
+        "slug": "world-of-warcraft-toy-eternal-travelers-hearthstone",
+        "title": "Eternal Traveler's Hearthstone Effect",
+        "destination": "/product/world-of-warcraft-toy-eternal-travelers-hearthstone?p=61850",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "€5.00",
+          "discountAmount": "€2.50",
+          "discountPercentage": 50,
+          "currency": "EUR",
+          "raw": 2.5,
+          "labelFormat": "",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "37a94f8ebaa3e2dbcc6d3456c59016290d97127d"
+      },
+      "us": {
+        "type": "sale_start",
+        "key": "bltc4ff87cfb556a68c",
+        "kind": "item",
+        "slug": "world-of-warcraft-toy-eternal-travelers-hearthstone",
+        "title": "Eternal Traveler's Hearthstone Effect",
+        "destination": "/product/world-of-warcraft-toy-eternal-travelers-hearthstone?p=61850",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "$5.00",
+          "discountAmount": "$2.50",
+          "discountPercentage": 50,
+          "currency": "USD",
+          "raw": 2.5,
+          "labelFormat": "",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "4d13515cb0f1287d397047aae94e351e7d0d0335"
+      }
+    },
+    "at": "2026-12-17T18:03:19Z",
+    "digested": [
+      "[\"feed\",\"wow-news\"]",
+      "[\"feed\",\"wow-news-us\"]",
+      "[\"shop\",null]"
+    ],
+    "paired": true
+  },
+  {
+    "type": "sale_start",
+    "family": "world-of-warcraft",
+    "key": "blt666aea471d0ec98d",
+    "slug": "world-of-warcraft-toy-timewalkers-hearthstone",
+    "seen": "2026-12-17T18:02:29Z",
+    "changes": {
+      "eu": {
+        "type": "sale_start",
+        "key": "blt666aea471d0ec98d",
+        "kind": "item",
+        "slug": "world-of-warcraft-toy-timewalkers-hearthstone",
+        "title": "Timewalker’s Hearthstone Effect",
+        "destination": "/product/world-of-warcraft-toy-timewalkers-hearthstone?p=847128",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "€5.00",
+          "discountAmount": "€2.50",
+          "discountPercentage": 50,
+          "currency": "EUR",
+          "raw": 2.5,
+          "labelFormat": "",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "37a94f8ebaa3e2dbcc6d3456c59016290d97127d"
+      },
+      "us": {
+        "type": "sale_start",
+        "key": "blt666aea471d0ec98d",
+        "kind": "item",
+        "slug": "world-of-warcraft-toy-timewalkers-hearthstone",
+        "title": "Timewalker’s Hearthstone Effect",
+        "destination": "/product/world-of-warcraft-toy-timewalkers-hearthstone?p=847128",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "$5.00",
+          "discountAmount": "$2.50",
+          "discountPercentage": 50,
+          "currency": "USD",
+          "raw": 2.5,
+          "labelFormat": "",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "4d13515cb0f1287d397047aae94e351e7d0d0335"
+      }
+    },
+    "at": "2026-12-17T18:03:19Z",
+    "digested": [
+      "[\"feed\",\"wow-news\"]",
+      "[\"feed\",\"wow-news-us\"]",
+      "[\"shop\",null]"
+    ],
+    "paired": true
+  },
+  {
+    "type": "sale_start",
+    "family": "world-of-warcraft",
+    "key": "blt09b8c9c3f3650d5c",
+    "slug": "world-of-warcraft-toy-transmorpher-beacon",
+    "seen": "2026-12-17T18:02:29Z",
+    "changes": {
+      "eu": {
+        "type": "sale_start",
+        "key": "blt09b8c9c3f3650d5c",
+        "kind": "item",
+        "slug": "world-of-warcraft-toy-transmorpher-beacon",
+        "title": "Transmorpher Beacon",
+        "destination": "/product/world-of-warcraft-toy-transmorpher-beacon?p=45890",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "€10.00",
+          "discountAmount": "€5.00",
+          "discountPercentage": 50,
+          "currency": "EUR",
+          "raw": 5,
+          "labelFormat": "",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "37a94f8ebaa3e2dbcc6d3456c59016290d97127d"
+      },
+      "us": {
+        "type": "sale_start",
+        "key": "blt09b8c9c3f3650d5c",
+        "kind": "item",
+        "slug": "world-of-warcraft-toy-transmorpher-beacon",
+        "title": "Transmorpher Beacon",
+        "destination": "/product/world-of-warcraft-toy-transmorpher-beacon?p=45890",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "$10.00",
+          "discountAmount": "$5.00",
+          "discountPercentage": 50,
+          "currency": "USD",
+          "raw": 5,
+          "labelFormat": "",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "4d13515cb0f1287d397047aae94e351e7d0d0335"
+      }
+    },
+    "at": "2026-12-17T18:03:19Z",
+    "digested": [
+      "[\"feed\",\"wow-news\"]",
+      "[\"feed\",\"wow-news-us\"]",
+      "[\"shop\",null]"
+    ],
+    "paired": true
+  },
+  {
+    "type": "sale_start",
+    "family": "world-of-warcraft",
+    "key": "blt2245f40198551963",
+    "slug": "world-of-warcraft-wings-and-wisdom-pack",
+    "seen": "2026-12-17T18:02:29Z",
+    "changes": {
+      "us": {
+        "type": "sale_start",
+        "key": "blt2245f40198551963",
+        "kind": "item",
+        "slug": "world-of-warcraft-wings-and-wisdom-pack",
+        "title": "Wings & Wisdom Pack",
+        "destination": "/product/world-of-warcraft-wings-and-wisdom-pack?p=1935598",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "$35.00",
+          "discountAmount": "$17.50",
+          "discountPercentage": 50,
+          "currency": "USD",
+          "raw": 17.5,
+          "labelFormat": "",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "4d13515cb0f1287d397047aae94e351e7d0d0335"
+      }
+    },
+    "at": "2026-12-17T18:03:19Z",
+    "digested": [
+      "[\"feed\",\"wow-news-us\"]",
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "sale_start",
+    "family": "world-of-warcraft",
+    "key": "bltad6d580fcefaa54c",
+    "slug": "world-of-warcraft-the-mighty-kodo-pack",
+    "seen": "2026-12-17T18:02:29Z",
+    "changes": {
+      "us": {
+        "type": "sale_start",
+        "key": "bltad6d580fcefaa54c",
+        "kind": "item",
+        "slug": "world-of-warcraft-the-mighty-kodo-pack",
+        "title": "The Mighty Kodo Pack",
+        "destination": "/product/world-of-warcraft-the-mighty-kodo-pack?p=1994790",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "$25.00",
+          "discountAmount": "$12.50",
+          "discountPercentage": 50,
+          "currency": "USD",
+          "raw": 12.5,
+          "labelFormat": "",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "4d13515cb0f1287d397047aae94e351e7d0d0335"
+      }
+    },
+    "at": "2026-12-17T18:03:19Z",
+    "digested": [
+      "[\"feed\",\"wow-news-us\"]",
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "sale_end",
+    "family": "warcraft-rts",
+    "key": "blt3bd54d48e60e463c",
+    "slug": "warcraft-orcs-and-humans",
+    "seen": "2026-12-17T18:02:29Z",
+    "changes": {
+      "eu": {
+        "type": "sale_end",
+        "key": "blt3bd54d48e60e463c",
+        "kind": "item",
+        "slug": "warcraft-orcs-and-humans",
+        "title": "Warcraft®: Orcs & Humans",
+        "destination": "/product/warcraft-orcs-and-humans?p=1652738",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "€5.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "EUR",
+          "raw": 2.99,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "commit": "e192a18a6b9f9ef3ab235fc63dc467924283b48d"
+      }
+    },
+    "at": "2026-12-17T18:03:19Z",
+    "digested": [
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "sale_end",
+    "family": "warcraft-rts",
+    "key": "bltf107586b1424d7bc",
+    "slug": "warcraft-2-battle-net-edition",
+    "seen": "2026-12-17T18:02:29Z",
+    "changes": {
+      "eu": {
+        "type": "sale_end",
+        "key": "bltf107586b1424d7bc",
+        "kind": "item",
+        "slug": "warcraft-2-battle-net-edition",
+        "title": "Warcraft® II: Battle.net® Edition",
+        "destination": "/product/warcraft-2-battle-net-edition?p=1652739",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "€9.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "EUR",
+          "raw": 4.99,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "commit": "e192a18a6b9f9ef3ab235fc63dc467924283b48d"
+      }
+    },
+    "at": "2026-12-17T18:03:19Z",
+    "digested": [
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "sale_end",
+    "family": "warcraft-rts",
+    "key": "blt086f572c5880c3f0",
+    "slug": "warcraft-remastered-battle-chest",
+    "seen": "2026-12-17T18:02:29Z",
+    "changes": {
+      "eu": {
+        "type": "sale_end",
+        "key": "blt086f572c5880c3f0",
+        "kind": "item",
+        "slug": "warcraft-remastered-battle-chest",
+        "title": "Warcraft® Remastered Battle Chest®",
+        "destination": "/product/warcraft-remastered-battle-chest?p=1863680",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "€39.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "EUR",
+          "raw": 19.99,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "commit": "e192a18a6b9f9ef3ab235fc63dc467924283b48d"
+      }
+    },
+    "at": "2026-12-17T18:03:19Z",
+    "digested": [
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "sale_end",
+    "family": "warcraft-rts",
+    "key": "blt4730791f8da2b23e",
+    "slug": "warcraft-1-remastered",
+    "seen": "2026-12-17T18:02:29Z",
+    "changes": {
+      "eu": {
+        "type": "sale_end",
+        "key": "blt4730791f8da2b23e",
+        "kind": "item",
+        "slug": "warcraft-1-remastered",
+        "title": "Warcraft® I: Remastered",
+        "destination": "/product/warcraft-1-remastered?p=1849794",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "€9.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "EUR",
+          "raw": 9.99,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "commit": "e192a18a6b9f9ef3ab235fc63dc467924283b48d"
+      }
+    },
+    "at": "2026-12-17T18:03:19Z",
+    "digested": [
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "sale_end",
+    "family": "warcraft-rts",
+    "key": "bltc92190aeff435540",
+    "slug": "warcraft-2-remastered",
+    "seen": "2026-12-17T18:02:29Z",
+    "changes": {
+      "eu": {
+        "type": "sale_end",
+        "key": "bltc92190aeff435540",
+        "kind": "item",
+        "slug": "warcraft-2-remastered",
+        "title": "Warcraft® II: Remastered",
+        "destination": "/product/warcraft-2-remastered?p=1849795",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "€14.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "EUR",
+          "raw": 14.99,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "commit": "e192a18a6b9f9ef3ab235fc63dc467924283b48d"
+      }
+    },
+    "at": "2026-12-17T18:03:19Z",
+    "digested": [
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "sale_end",
+    "family": "warcraft-rts",
+    "key": "blte989e97b1521f561",
+    "slug": "warcraft-3-reforged",
+    "seen": "2026-12-17T18:02:29Z",
+    "changes": {
+      "eu": {
+        "type": "sale_end",
+        "key": "blte989e97b1521f561",
+        "kind": "item",
+        "slug": "warcraft-3-reforged",
+        "title": "Warcraft® III: Reforged",
+        "destination": "/product/warcraft-3-reforged?p=44414",
+        "seen": "2026-12-17T18:02:29Z",
+        "price": {
+          "fullAmount": "€29.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "EUR",
+          "raw": 29.99,
+          "labelFormat": "",
+          "discountId": null
+        },
+        "commit": "e192a18a6b9f9ef3ab235fc63dc467924283b48d"
+      }
+    },
+    "at": "2026-12-17T18:03:19Z",
+    "digested": [
+      "[\"shop\",null]"
+    ]
+  },
+  {
+    "type": "banner",
+    "family": "starcraft-remastered",
+    "key": "blt410c07b0164c664d",
+    "slug": null,
+    "seen": "2026-12-17T18:02:29Z",
+    "changes": {
+      "us": {
+        "type": "banner",
+        "key": "blt410c07b0164c664d",
+        "kind": "banner",
+        "slug": null,
+        "title": "Fight alongside your chosen faction with up to 50% off",
+        "destination": "/sale/anniversary-sale-2026#starcraft",
+        "seen": "2026-12-17T18:02:29Z",
+        "button": "Buy Now",
+        "product": null,
+        "what": "added",
+        "commit": "87aa70d09ee6b40510780ec4150479d0b8a54d23"
+      }
+    },
+    "at": "2026-12-17T18:03:19Z",
+    "digested": []
   }
 ]
