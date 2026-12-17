@@ -5627,6 +5627,7 @@
       "destination": "/family/overwatch/items/2115730",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt277bd4db83cdd940/6b0f80dbc978be9e85a3d115/Web_1920x1080_S24M_Starter_Bundle.jpg",
       "sections": [
+        "(untitled)",
         "Seasonal Offers"
       ],
       "badge": null,
@@ -5642,14 +5643,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "€39.99",
-          "discountAmount": null
-        },
-        "until": "2026-12-17T18:32:29.000Z"
-      }
+      "misses": 0
     },
     "blt8f610a8a7829c442": {
       "key": "blt8f610a8a7829c442",
@@ -5667,6 +5661,7 @@
       "destination": "/family/overwatch/items/2115729",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blta85416057006b581/6b0f7f2758c18d55c29e2ef0/Web_1920x1080_S24M_Goddess_Bundle.jpg",
       "sections": [
+        "(untitled)",
         "Seasonal Offers"
       ],
       "badge": null,
@@ -5682,14 +5677,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "€39.99",
-          "discountAmount": null
-        },
-        "until": "2026-12-17T18:32:29.000Z"
-      }
+      "misses": 0
     },
     "blt99f3b4158e563dc6": {
       "key": "blt99f3b4158e563dc6",
@@ -5707,6 +5695,7 @@
       "destination": "/family/overwatch/items/2115738",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt3963741b812059f1/6b0f815de5750150fbb67bcd/Web_1920x1080_S24.1_Sweet_Brigitte.jpg",
       "sections": [
+        "(untitled)",
         "Seasonal Offers"
       ],
       "badge": null,
@@ -5722,14 +5711,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "€9.99",
-          "discountAmount": null
-        },
-        "until": "2026-12-17T18:32:29.000Z"
-      }
+      "misses": 0
     },
     "blt8e0a7aaa7ecbf8d8": {
       "key": "blt8e0a7aaa7ecbf8d8",
@@ -5747,6 +5729,7 @@
       "destination": "/family/overwatch/items/2115737",
       "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt06f022fd651a1ab8/6b0f80252d5d9e3d797286ed/Web_1920x1080_S24.1_Spooky_Winston.jpg",
       "sections": [
+        "(untitled)",
         "Seasonal Offers"
       ],
       "badge": null,
@@ -5762,14 +5745,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "€19.99",
-          "discountAmount": null
-        },
-        "until": "2026-12-17T18:32:29.000Z"
-      }
+      "misses": 0
     }
   },
   "suspect": false,

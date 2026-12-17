@@ -2,7 +2,7 @@
 
 - Key: blt8e0a7aaa7ecbf8d8
 - Status: listed
-- Sections: Seasonal Offers
+- Sections: (untitled), Seasonal Offers
 - First seen: 2026-10-09T03:10:55Z
 - Price: €19.99
 - On sale: €13.99
