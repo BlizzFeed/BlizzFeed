@@ -204,17 +204,24 @@
       "badge": null,
       "price": {
         "fullAmount": "$49.99",
-        "discountAmount": null,
-        "discountPercentage": null,
+        "discountAmount": "$24.99",
+        "discountPercentage": 50,
         "currency": "USD",
-        "raw": 49.99,
+        "raw": 24.99,
         "labelFormat": "From {0}",
-        "discountId": null
+        "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "from": {
+          "fullAmount": "$49.99",
+          "discountAmount": null
+        },
+        "until": "2026-12-17T18:22:44.000Z"
+      }
     },
     "blt457589be15ce3dd7": {
       "key": "blt457589be15ce3dd7",
@@ -3445,7 +3452,8 @@
           "fullAmount": "$60.00",
           "discountAmount": null
         },
-        "until": "2026-12-17T18:17:25.000Z"
+        "until": "2026-12-17T18:17:25.000Z",
+        "misses": 1
       }
     },
     "blt0610899f846ba36d": {
@@ -3487,7 +3495,8 @@
           "fullAmount": "$25.00",
           "discountAmount": null
         },
-        "until": "2026-12-17T18:17:25.000Z"
+        "until": "2026-12-17T18:17:25.000Z",
+        "misses": 1
       }
     },
     "blt01ffc87a96c04fb1": {
@@ -3529,7 +3538,8 @@
           "fullAmount": "$30.00",
           "discountAmount": null
         },
-        "until": "2026-12-17T18:17:25.000Z"
+        "until": "2026-12-17T18:17:25.000Z",
+        "misses": 1
       }
     },
     "blt0c12d595a37ead0c": {
@@ -3571,7 +3581,8 @@
           "fullAmount": "$25.00",
           "discountAmount": null
         },
-        "until": "2026-12-17T18:17:25.000Z"
+        "until": "2026-12-17T18:17:25.000Z",
+        "misses": 1
       }
     },
     "blt77976f6c60f9b8b7": {
@@ -3613,7 +3624,8 @@
           "fullAmount": "$10.00",
           "discountAmount": null
         },
-        "until": "2026-12-17T18:17:25.000Z"
+        "until": "2026-12-17T18:17:25.000Z",
+        "misses": 1
       }
     },
     "bltbb21426aee60e098": {
@@ -6355,7 +6367,8 @@
         "bltc00d4f8688cab261",
         "blt46ecac8b6b8d56cf",
         "blt89c73f83bd996d24",
-        "blteab825d5d503a792"
+        "blteab825d5d503a792",
+        "blt76278791b674c4a2"
       ],
       "started": "2026-12-17T17:47:25Z"
     }
