@@ -125,14 +125,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "$9.99",
-          "discountAmount": null
-        },
-        "until": "2026-12-17T18:17:25.000Z"
-      }
+      "misses": 0
     },
     "bltc92190aeff435540": {
       "key": "bltc92190aeff435540",
@@ -165,14 +158,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "$14.99",
-          "discountAmount": null
-        },
-        "until": "2026-12-17T18:17:25.000Z"
-      }
+      "misses": 0
     },
     "blte989e97b1521f561": {
       "key": "blte989e97b1521f561",
@@ -205,14 +191,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "$29.99",
-          "discountAmount": null
-        },
-        "until": "2026-12-17T18:17:25.000Z"
-      }
+      "misses": 0
     },
     "blt3bd54d48e60e463c": {
       "key": "blt3bd54d48e60e463c",
