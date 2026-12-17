@@ -41,17 +41,24 @@
       "badge": null,
       "price": {
         "fullAmount": "€39.99",
-        "discountAmount": null,
-        "discountPercentage": null,
+        "discountAmount": "€25.99",
+        "discountPercentage": 35,
         "currency": "EUR",
-        "raw": 39.99,
+        "raw": 25.99,
         "labelFormat": "",
-        "discountId": null
+        "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "from": {
+          "fullAmount": "€39.99",
+          "discountAmount": null
+        },
+        "until": "2026-12-17T18:37:29.000Z"
+      }
     },
     "bltb4b9a9494b1b49ef": {
       "key": "bltb4b9a9494b1b49ef",
@@ -74,17 +81,24 @@
       "badge": null,
       "price": {
         "fullAmount": "€24.99",
-        "discountAmount": null,
-        "discountPercentage": null,
+        "discountAmount": "€16.24",
+        "discountPercentage": 35,
         "currency": "EUR",
-        "raw": 24.99,
+        "raw": 16.24,
         "labelFormat": "",
-        "discountId": null
+        "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "from": {
+          "fullAmount": "€24.99",
+          "discountAmount": null
+        },
+        "until": "2026-12-17T18:37:29.000Z"
+      }
     },
     "blt2bc131ca61ff739f": {
       "key": "blt2bc131ca61ff739f",
@@ -203,7 +217,37 @@
       "status": "gone",
       "misses": 3,
       "gone_since": "2026-11-17T18:16:41Z"
+    },
+    "blt9cd2633446d57d1e": {
+      "key": "blt9cd2633446d57d1e",
+      "kind": "banner",
+      "cmsId": "blt9cd2633446d57d1e",
+      "slug": null,
+      "itemId": null,
+      "title": "Stand against Hell and save up to 50%, with deeper discounts on select items",
+      "productPageName": null,
+      "headline": "",
+      "subHeadline": "Stand against Hell and save up to 50%, with deeper discounts on select items",
+      "buttonText": "Shop Now",
+      "destination": "/sale/anniversary-sale-2026#diablo",
+      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt7ee84e584fa45031/68476decee87fe2509b01798/DIA_DIV_Franchise_Sale_BNET_Shop_Banner_1600x500_LL01.png",
+      "sections": [
+        "Banner"
+      ],
+      "first_seen": "2026-12-17T18:07:29Z",
+      "status": "listed",
+      "misses": 0
     }
   },
-  "suspect": false
+  "suspect": false,
+  "campaigns": {
+    "91e246a2-cf66-4eee-8f0a-8af7018c72db": {
+      "status": "active",
+      "members": [
+        "blt440c88521abbd787",
+        "bltb4b9a9494b1b49ef"
+      ],
+      "started": "2026-12-17T18:07:29Z"
+    }
+  }
 }
