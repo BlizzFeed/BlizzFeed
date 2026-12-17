@@ -75,17 +75,24 @@
       "badge": null,
       "price": {
         "fullAmount": "€39.99",
-        "discountAmount": null,
-        "discountPercentage": null,
+        "discountAmount": "€19.99",
+        "discountPercentage": 50,
         "currency": "EUR",
-        "raw": 39.99,
+        "raw": 19.99,
         "labelFormat": "",
-        "discountId": null
+        "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "from": {
+          "fullAmount": "€39.99",
+          "discountAmount": null
+        },
+        "until": "2026-12-17T18:27:24.000Z"
+      }
     },
     "blt4730791f8da2b23e": {
       "key": "blt4730791f8da2b23e",
@@ -108,17 +115,24 @@
       "badge": null,
       "price": {
         "fullAmount": "€9.99",
-        "discountAmount": null,
-        "discountPercentage": null,
+        "discountAmount": "€4.99",
+        "discountPercentage": 50,
         "currency": "EUR",
-        "raw": 9.99,
+        "raw": 4.99,
         "labelFormat": "",
-        "discountId": null
+        "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "from": {
+          "fullAmount": "€9.99",
+          "discountAmount": null
+        },
+        "until": "2026-12-17T18:27:24.000Z"
+      }
     },
     "bltc92190aeff435540": {
       "key": "bltc92190aeff435540",
@@ -141,17 +155,24 @@
       "badge": null,
       "price": {
         "fullAmount": "€14.99",
-        "discountAmount": null,
-        "discountPercentage": null,
+        "discountAmount": "€7.49",
+        "discountPercentage": 50,
         "currency": "EUR",
-        "raw": 14.99,
+        "raw": 7.49,
         "labelFormat": "",
-        "discountId": null
+        "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "from": {
+          "fullAmount": "€14.99",
+          "discountAmount": null
+        },
+        "until": "2026-12-17T18:27:24.000Z"
+      }
     },
     "blte989e97b1521f561": {
       "key": "blte989e97b1521f561",
@@ -174,17 +195,24 @@
       "badge": null,
       "price": {
         "fullAmount": "€29.99",
-        "discountAmount": null,
-        "discountPercentage": null,
+        "discountAmount": "€14.99",
+        "discountPercentage": 50,
         "currency": "EUR",
-        "raw": 29.99,
+        "raw": 14.99,
         "labelFormat": "",
-        "discountId": null
+        "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "from": {
+          "fullAmount": "€29.99",
+          "discountAmount": null
+        },
+        "until": "2026-12-17T18:27:24.000Z"
+      }
     },
     "blt3bd54d48e60e463c": {
       "key": "blt3bd54d48e60e463c",
@@ -306,7 +334,11 @@
       "status": "active",
       "members": [
         "blt3bd54d48e60e463c",
-        "bltf107586b1424d7bc"
+        "bltf107586b1424d7bc",
+        "blt086f572c5880c3f0",
+        "blt4730791f8da2b23e",
+        "bltc92190aeff435540",
+        "blte989e97b1521f561"
       ],
       "started": "2026-12-17T17:52:44Z"
     }
