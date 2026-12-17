@@ -17,8 +17,8 @@
         "Banner"
       ],
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "bltbd8eabf9ae5550b0": {
       "key": "bltbd8eabf9ae5550b0",
@@ -368,6 +368,26 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "blt410c07b0164c664d": {
+      "key": "blt410c07b0164c664d",
+      "kind": "banner",
+      "cmsId": "blt410c07b0164c664d",
+      "slug": null,
+      "itemId": null,
+      "title": "Fight alongside your chosen faction with up to 50% off",
+      "productPageName": null,
+      "headline": "",
+      "subHeadline": "Fight alongside your chosen faction with up to 50% off",
+      "buttonText": "Buy Now",
+      "destination": "/sale/anniversary-sale-2026#starcraft",
+      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt750b0e74d335450e/62a386106eb6de7d054a5ae6/SCR_BlackFriday_BlizzardShopHeaders_ShopBanner_1600x300.png",
+      "sections": [
+        "Banner"
+      ],
+      "first_seen": "2026-12-17T18:02:29Z",
       "status": "listed",
       "misses": 0
     }
