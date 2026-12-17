@@ -378,17 +378,24 @@
       "badge": null,
       "price": {
         "fullAmount": "$35.00",
-        "discountAmount": null,
-        "discountPercentage": null,
+        "discountAmount": "$17.50",
+        "discountPercentage": 50,
         "currency": "USD",
-        "raw": 35,
+        "raw": 17.5,
         "labelFormat": "",
-        "discountId": null
+        "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "from": {
+          "fullAmount": "$35.00",
+          "discountAmount": null
+        },
+        "until": "2026-12-17T18:32:29.000Z"
+      }
     },
     "bltad6d580fcefaa54c": {
       "key": "bltad6d580fcefaa54c",
@@ -411,17 +418,24 @@
       "badge": null,
       "price": {
         "fullAmount": "$25.00",
-        "discountAmount": null,
-        "discountPercentage": null,
+        "discountAmount": "$12.50",
+        "discountPercentage": 50,
         "currency": "USD",
-        "raw": 25,
+        "raw": 12.5,
         "labelFormat": "",
-        "discountId": null
+        "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "from": {
+          "fullAmount": "$25.00",
+          "discountAmount": null
+        },
+        "until": "2026-12-17T18:32:29.000Z"
+      }
     },
     "blte8e11bfb894010cf": {
       "key": "blte8e11bfb894010cf",
@@ -444,17 +458,24 @@
       "badge": null,
       "price": {
         "fullAmount": "$39.99",
-        "discountAmount": null,
-        "discountPercentage": null,
+        "discountAmount": "$19.99",
+        "discountPercentage": 50,
         "currency": "USD",
-        "raw": 39.99,
+        "raw": 19.99,
         "labelFormat": "",
-        "discountId": null
+        "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "from": {
+          "fullAmount": "$39.99",
+          "discountAmount": null
+        },
+        "until": "2026-12-17T18:32:29.000Z"
+      }
     },
     "blt7105e6b135417ef6": {
       "key": "blt7105e6b135417ef6",
@@ -3405,17 +3426,24 @@
       "badge": null,
       "price": {
         "fullAmount": "$10.00",
-        "discountAmount": null,
-        "discountPercentage": null,
+        "discountAmount": "$5.00",
+        "discountPercentage": 50,
         "currency": "USD",
-        "raw": 10,
+        "raw": 5,
         "labelFormat": "",
-        "discountId": null
+        "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "from": {
+          "fullAmount": "$10.00",
+          "discountAmount": null
+        },
+        "until": "2026-12-17T18:32:29.000Z"
+      }
     },
     "bltd8f325973824e7ca": {
       "key": "bltd8f325973824e7ca",
@@ -3438,17 +3466,24 @@
       "badge": null,
       "price": {
         "fullAmount": "$5.00",
-        "discountAmount": null,
-        "discountPercentage": null,
+        "discountAmount": "$2.50",
+        "discountPercentage": 50,
         "currency": "USD",
-        "raw": 5,
+        "raw": 2.5,
         "labelFormat": "",
-        "discountId": null
+        "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "from": {
+          "fullAmount": "$5.00",
+          "discountAmount": null
+        },
+        "until": "2026-12-17T18:32:29.000Z"
+      }
     },
     "bltcc2d72d2f7c94641": {
       "key": "bltcc2d72d2f7c94641",
@@ -3471,17 +3506,24 @@
       "badge": null,
       "price": {
         "fullAmount": "$10.00",
-        "discountAmount": null,
-        "discountPercentage": null,
+        "discountAmount": "$5.00",
+        "discountPercentage": 50,
         "currency": "USD",
-        "raw": 10,
+        "raw": 5,
         "labelFormat": "",
-        "discountId": null
+        "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "from": {
+          "fullAmount": "$10.00",
+          "discountAmount": null
+        },
+        "until": "2026-12-17T18:32:29.000Z"
+      }
     },
     "bltc4ff87cfb556a68c": {
       "key": "bltc4ff87cfb556a68c",
@@ -3504,17 +3546,24 @@
       "badge": null,
       "price": {
         "fullAmount": "$5.00",
-        "discountAmount": null,
-        "discountPercentage": null,
+        "discountAmount": "$2.50",
+        "discountPercentage": 50,
         "currency": "USD",
-        "raw": 5,
+        "raw": 2.5,
         "labelFormat": "",
-        "discountId": null
+        "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "from": {
+          "fullAmount": "$5.00",
+          "discountAmount": null
+        },
+        "until": "2026-12-17T18:32:29.000Z"
+      }
     },
     "blt666aea471d0ec98d": {
       "key": "blt666aea471d0ec98d",
@@ -3537,17 +3586,24 @@
       "badge": null,
       "price": {
         "fullAmount": "$5.00",
-        "discountAmount": null,
-        "discountPercentage": null,
+        "discountAmount": "$2.50",
+        "discountPercentage": 50,
         "currency": "USD",
-        "raw": 5,
+        "raw": 2.5,
         "labelFormat": "",
-        "discountId": null
+        "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "from": {
+          "fullAmount": "$5.00",
+          "discountAmount": null
+        },
+        "until": "2026-12-17T18:32:29.000Z"
+      }
     },
     "blt09b8c9c3f3650d5c": {
       "key": "blt09b8c9c3f3650d5c",
@@ -3570,17 +3626,24 @@
       "badge": null,
       "price": {
         "fullAmount": "$10.00",
-        "discountAmount": null,
-        "discountPercentage": null,
+        "discountAmount": "$5.00",
+        "discountPercentage": 50,
         "currency": "USD",
-        "raw": 10,
+        "raw": 5,
         "labelFormat": "",
-        "discountId": null
+        "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0
+      "misses": 0,
+      "settle": {
+        "from": {
+          "fullAmount": "$10.00",
+          "discountAmount": null
+        },
+        "until": "2026-12-17T18:32:29.000Z"
+      }
     },
     "blt772547cf6f4b3142": {
       "key": "blt772547cf6f4b3142",
@@ -3620,8 +3683,7 @@
           "fullAmount": "$60.00",
           "discountAmount": null
         },
-        "until": "2026-12-17T18:17:25.000Z",
-        "misses": 2
+        "until": "2026-12-17T18:17:25.000Z"
       }
     },
     "blt0610899f846ba36d": {
@@ -3663,8 +3725,7 @@
           "fullAmount": "$25.00",
           "discountAmount": null
         },
-        "until": "2026-12-17T18:17:25.000Z",
-        "misses": 2
+        "until": "2026-12-17T18:17:25.000Z"
       }
     },
     "blt01ffc87a96c04fb1": {
@@ -3706,8 +3767,7 @@
           "fullAmount": "$30.00",
           "discountAmount": null
         },
-        "until": "2026-12-17T18:17:25.000Z",
-        "misses": 2
+        "until": "2026-12-17T18:17:25.000Z"
       }
     },
     "blt0c12d595a37ead0c": {
@@ -3749,8 +3809,7 @@
           "fullAmount": "$25.00",
           "discountAmount": null
         },
-        "until": "2026-12-17T18:17:25.000Z",
-        "misses": 2
+        "until": "2026-12-17T18:17:25.000Z"
       }
     },
     "blt77976f6c60f9b8b7": {
@@ -3792,8 +3851,7 @@
           "fullAmount": "$10.00",
           "discountAmount": null
         },
-        "until": "2026-12-17T18:17:25.000Z",
-        "misses": 2
+        "until": "2026-12-17T18:17:25.000Z"
       }
     },
     "bltbb21426aee60e098": {
@@ -6560,7 +6618,16 @@
         "blt96df2f41eb896b39",
         "blt04d3f6003e59113f",
         "bltcb5d5c0bdc85a902",
-        "blt4040413014f1e85d"
+        "blt4040413014f1e85d",
+        "blt2245f40198551963",
+        "bltad6d580fcefaa54c",
+        "blte8e11bfb894010cf",
+        "bltcd8c97c6094de246",
+        "bltd8f325973824e7ca",
+        "bltcc2d72d2f7c94641",
+        "bltc4ff87cfb556a68c",
+        "blt666aea471d0ec98d",
+        "blt09b8c9c3f3650d5c"
       ],
       "started": "2026-12-17T17:47:25Z"
     }
