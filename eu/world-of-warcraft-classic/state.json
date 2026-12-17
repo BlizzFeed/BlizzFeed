@@ -404,8 +404,7 @@
           "fullAmount": "€25.00",
           "discountAmount": null
         },
-        "until": "2026-12-17T18:22:44.000Z",
-        "misses": 2
+        "until": "2026-12-17T18:22:44.000Z"
       }
     },
     "blt3c7921902c83fc75": {
@@ -445,8 +444,7 @@
           "fullAmount": "€25.00",
           "discountAmount": null
         },
-        "until": "2026-12-17T18:22:44.000Z",
-        "misses": 2
+        "until": "2026-12-17T18:22:44.000Z"
       }
     },
     "bltba181714ec661d5b": {
@@ -486,8 +484,7 @@
           "fullAmount": "€25.00",
           "discountAmount": null
         },
-        "until": "2026-12-17T18:22:44.000Z",
-        "misses": 2
+        "until": "2026-12-17T18:22:44.000Z"
       }
     },
     "blt9bd788a40c9d3a67": {
@@ -531,8 +528,7 @@
           "fullAmount": "€25.00",
           "discountAmount": null
         },
-        "until": "2026-12-17T18:22:44.000Z",
-        "misses": 2
+        "until": "2026-12-17T18:22:44.000Z"
       }
     },
     "blt0a97dca18bbc37d2": {
@@ -572,8 +568,7 @@
           "fullAmount": "€30.00",
           "discountAmount": null
         },
-        "until": "2026-12-17T18:22:44.000Z",
-        "misses": 2
+        "until": "2026-12-17T18:22:44.000Z"
       }
     },
     "blt86eb4ef294c81a32": {
@@ -613,8 +608,7 @@
           "fullAmount": "€25.00",
           "discountAmount": null
         },
-        "until": "2026-12-17T18:22:44.000Z",
-        "misses": 2
+        "until": "2026-12-17T18:22:44.000Z"
       }
     },
     "blte6b6b301bb825635": {
@@ -654,8 +648,7 @@
           "fullAmount": "€25.00",
           "discountAmount": null
         },
-        "until": "2026-12-17T18:22:44.000Z",
-        "misses": 2
+        "until": "2026-12-17T18:22:44.000Z"
       }
     },
     "blte05a14b74f928bd8": {
@@ -695,8 +688,7 @@
           "fullAmount": "€25.00",
           "discountAmount": null
         },
-        "until": "2026-12-17T18:22:44.000Z",
-        "misses": 2
+        "until": "2026-12-17T18:22:44.000Z"
       }
     },
     "blt36d60ef4691bdbf3": {
@@ -736,8 +728,7 @@
           "fullAmount": "€25.00",
           "discountAmount": null
         },
-        "until": "2026-12-17T18:22:44.000Z",
-        "misses": 2
+        "until": "2026-12-17T18:22:44.000Z"
       }
     },
     "blt812de00f8a414d5b": {
@@ -777,8 +768,7 @@
           "fullAmount": "€15.00",
           "discountAmount": null
         },
-        "until": "2026-12-17T18:22:44.000Z",
-        "misses": 2
+        "until": "2026-12-17T18:22:44.000Z"
       }
     },
     "blte3f81eae205cece3": {
@@ -1211,8 +1201,7 @@
           "fullAmount": "€10.00",
           "discountAmount": null
         },
-        "until": "2026-12-17T18:27:24.000Z",
-        "misses": 1
+        "until": "2026-12-17T18:27:24.000Z"
       }
     },
     "bltaa7a0d1bb1803daf": {
@@ -1252,8 +1241,7 @@
           "fullAmount": "€10.00",
           "discountAmount": null
         },
-        "until": "2026-12-17T18:27:24.000Z",
-        "misses": 1
+        "until": "2026-12-17T18:27:24.000Z"
       }
     },
     "blt7bb30f86fca000f2": {
@@ -1293,8 +1281,7 @@
           "fullAmount": "€10.00",
           "discountAmount": null
         },
-        "until": "2026-12-17T18:27:24.000Z",
-        "misses": 1
+        "until": "2026-12-17T18:27:24.000Z"
       }
     },
     "blte3ba707cda4a5ea4": {
@@ -1334,8 +1321,7 @@
           "fullAmount": "€10.00",
           "discountAmount": null
         },
-        "until": "2026-12-17T18:27:24.000Z",
-        "misses": 1
+        "until": "2026-12-17T18:27:24.000Z"
       }
     },
     "blt6f0f887de46bef3b": {
@@ -1375,8 +1361,7 @@
           "fullAmount": "€10.00",
           "discountAmount": null
         },
-        "until": "2026-12-17T18:27:24.000Z",
-        "misses": 1
+        "until": "2026-12-17T18:27:24.000Z"
       }
     },
     "blt4d03a2d45f85506f": {
@@ -1416,8 +1401,7 @@
           "fullAmount": "€10.00",
           "discountAmount": null
         },
-        "until": "2026-12-17T18:27:24.000Z",
-        "misses": 1
+        "until": "2026-12-17T18:27:24.000Z"
       }
     },
     "blt2540288ca03d266a": {
@@ -2001,6 +1985,26 @@
       "status": "gone",
       "misses": 3,
       "gone_since": "2026-12-08T18:18:35Z"
+    },
+    "bltf5708cf6621d083b": {
+      "key": "bltf5708cf6621d083b",
+      "kind": "banner",
+      "cmsId": "bltf5708cf6621d083b",
+      "slug": null,
+      "itemId": null,
+      "title": "Ring in your holiday season with up to 50% off Midnight, mounts, transmogs and more!",
+      "productPageName": null,
+      "headline": "",
+      "subHeadline": "Ring in your holiday season with up to 50% off Midnight, mounts, transmogs and more!",
+      "buttonText": "Shop Now",
+      "destination": "/sale/world-of-warcraft-holiday-sale-2026",
+      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/bltf514a81f3ccf1626/6b0f70043d86bd8eac1654ad/WoW_30thHolidaySale_BnetShop_HeaderDesktop_1600x500.png",
+      "sections": [
+        "Banner"
+      ],
+      "first_seen": "2026-12-17T18:07:29Z",
+      "status": "listed",
+      "misses": 0
     }
   },
   "suspect": false,
