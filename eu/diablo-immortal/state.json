@@ -17,8 +17,9 @@
         "Banner"
       ],
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "listed",
-      "misses": 0
+      "status": "gone",
+      "misses": 0,
+      "gone_since": "2026-12-17T18:07:29Z"
     },
     "blt5b1246050293d39a": {
       "key": "blt5b1246050293d39a",
@@ -2220,6 +2221,26 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-17T16:27:29Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "bltfd70b1ea823f7d6b": {
+      "key": "bltfd70b1ea823f7d6b",
+      "kind": "banner",
+      "cmsId": "bltfd70b1ea823f7d6b",
+      "slug": "diablo-immortal",
+      "itemId": null,
+      "title": "Claim your power in Rule in Flames",
+      "productPageName": null,
+      "headline": "",
+      "subHeadline": "Claim your power in Rule in Flames",
+      "buttonText": "Play Free Now",
+      "destination": "/product/diablo-immortal",
+      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/bltf0313e8b097ac96c/6b189df6b9047bb1fea01538/DIA_DI_5.2Project_Keyart_WebShop_1600x500_WRP.png",
+      "sections": [
+        "Banner"
+      ],
+      "first_seen": "2026-12-17T18:07:29Z",
       "status": "listed",
       "misses": 0
     }
