@@ -251,6 +251,26 @@
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
       "misses": 0
+    },
+    "blt9cd2633446d57d1e": {
+      "key": "blt9cd2633446d57d1e",
+      "kind": "banner",
+      "cmsId": "blt9cd2633446d57d1e",
+      "slug": null,
+      "itemId": null,
+      "title": "Stand against Hell and save up to 50%, with deeper discounts on select items",
+      "productPageName": null,
+      "headline": "",
+      "subHeadline": "Stand against Hell and save up to 50%, with deeper discounts on select items",
+      "buttonText": "Shop Now",
+      "destination": "/sale/anniversary-sale-2026#diablo",
+      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt7ee84e584fa45031/68476decee87fe2509b01798/DIA_DIV_Franchise_Sale_BNET_Shop_Banner_1600x500_LL01.png",
+      "sections": [
+        "Banner"
+      ],
+      "first_seen": "2026-12-17T18:07:29Z",
+      "status": "listed",
+      "misses": 0
     }
   },
   "suspect": false,
