@@ -643,10 +643,10 @@
       "badge": null,
       "price": {
         "fullAmount": "€25.00",
-        "discountAmount": "€17.50",
-        "discountPercentage": 30,
+        "discountAmount": "€15.00",
+        "discountPercentage": 40,
         "currency": "EUR",
-        "raw": 17.5,
+        "raw": 15,
         "labelFormat": "From {0}",
         "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
       },
