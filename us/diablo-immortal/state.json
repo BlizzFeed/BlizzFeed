@@ -1743,8 +1743,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-01T16:07:52Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "p:2160245": {
       "key": "p:2160245",
@@ -1875,8 +1875,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-02T16:08:41Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "p:2161966": {
       "key": "p:2161966",
@@ -1908,8 +1908,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-02T16:08:41Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "p:2162007": {
       "key": "p:2162007",
@@ -1941,8 +1941,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-02T16:08:41Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "p:2162009": {
       "key": "p:2162009",
@@ -1992,8 +1992,8 @@
       "price": null,
       "expiresAtMs": null,
       "first_seen": "2026-12-10T16:05:40Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     }
   },
   "suspect": false
