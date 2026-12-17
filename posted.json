@@ -3197,29 +3197,31 @@
         "slug": "2115730",
         "title": "Starter Pack Collection",
         "destination": "/family/overwatch/items/2115730",
-        "seen": "2026-12-17T17:47:25Z",
+        "seen": "2026-12-17T18:12:44Z",
         "price": {
           "fullAmount": "$39.99",
-          "discountAmount": null,
-          "discountPercentage": null,
+          "discountAmount": "$27.99",
+          "discountPercentage": 30,
           "currency": "USD",
-          "raw": 39.99,
+          "raw": 27.99,
           "labelFormat": "",
-          "discountId": null
+          "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
         },
         "changed": [
-          "description",
-          "image"
+          "sections"
         ],
         "from": {
-          "description": "Epic | Bundle (5 items)",
-          "image": "//catalog.blzstatic.com//fc4/d6af967fd699c9edd5b33276d6f25c96-Web_1920x1080_S24M_Starter_Bundle.png"
+          "sections": [
+            "Seasonal Offers"
+          ]
         },
         "to": {
-          "description": "Bundles",
-          "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt277bd4db83cdd940/6b0f80dbc978be9e85a3d115/Web_1920x1080_S24M_Starter_Bundle.jpg"
+          "sections": [
+            "(untitled)",
+            "Seasonal Offers"
+          ]
         },
-        "commit": "763f7f23617eadc9f951fe7554c9f3431ee5a178"
+        "commit": "1bc52d14da3468c24e329c43cddcb1fd31519940"
       },
       "eu": {
         "type": "details",
@@ -3257,7 +3259,114 @@
     "digested": [
       "[\"shop\",null]"
     ],
-    "paired": true
+    "paired": true,
+    "lines": [
+      {
+        "seen": "2026-12-17T17:47:25Z",
+        "changes": {
+          "us": {
+            "type": "details",
+            "key": "blt4d64131928bb9552",
+            "kind": "item",
+            "slug": "2115730",
+            "title": "Starter Pack Collection",
+            "destination": "/family/overwatch/items/2115730",
+            "seen": "2026-12-17T17:47:25Z",
+            "price": {
+              "fullAmount": "$39.99",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "USD",
+              "raw": 39.99,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "changed": [
+              "description",
+              "image"
+            ],
+            "from": {
+              "description": "Epic | Bundle (5 items)",
+              "image": "//catalog.blzstatic.com//fc4/d6af967fd699c9edd5b33276d6f25c96-Web_1920x1080_S24M_Starter_Bundle.png"
+            },
+            "to": {
+              "description": "Bundles",
+              "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt277bd4db83cdd940/6b0f80dbc978be9e85a3d115/Web_1920x1080_S24M_Starter_Bundle.jpg"
+            },
+            "commit": "763f7f23617eadc9f951fe7554c9f3431ee5a178"
+          },
+          "eu": {
+            "type": "details",
+            "key": "blt4d64131928bb9552",
+            "kind": "item",
+            "slug": "2115730",
+            "title": "Starter Pack Collection",
+            "destination": "/family/overwatch/items/2115730",
+            "seen": "2026-12-17T17:52:44Z",
+            "price": {
+              "fullAmount": "€39.99",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "EUR",
+              "raw": 39.99,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "changed": [
+              "description",
+              "image"
+            ],
+            "from": {
+              "description": "Epic | Bundle (5 items)",
+              "image": "//catalog.blzstatic.com//fc4/d6af967fd699c9edd5b33276d6f25c96-Web_1920x1080_S24M_Starter_Bundle.png"
+            },
+            "to": {
+              "description": "Bundles",
+              "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt277bd4db83cdd940/6b0f80dbc978be9e85a3d115/Web_1920x1080_S24M_Starter_Bundle.jpg"
+            },
+            "commit": "c48e0a9dc531e4498fd09480f0074ffb0d8c8735"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-17T18:12:44Z",
+        "changes": {
+          "us": {
+            "type": "details",
+            "key": "blt4d64131928bb9552",
+            "kind": "item",
+            "slug": "2115730",
+            "title": "Starter Pack Collection",
+            "destination": "/family/overwatch/items/2115730",
+            "seen": "2026-12-17T18:12:44Z",
+            "price": {
+              "fullAmount": "$39.99",
+              "discountAmount": "$27.99",
+              "discountPercentage": 30,
+              "currency": "USD",
+              "raw": 27.99,
+              "labelFormat": "",
+              "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+            },
+            "changed": [
+              "sections"
+            ],
+            "from": {
+              "sections": [
+                "Seasonal Offers"
+              ]
+            },
+            "to": {
+              "sections": [
+                "(untitled)",
+                "Seasonal Offers"
+              ]
+            },
+            "commit": "1bc52d14da3468c24e329c43cddcb1fd31519940"
+          }
+        }
+      }
+    ]
   },
   {
     "type": "details",
@@ -3273,29 +3382,31 @@
         "slug": "2115729",
         "title": "Classic Divinity Mega Bundle",
         "destination": "/family/overwatch/items/2115729",
-        "seen": "2026-12-17T17:47:25Z",
+        "seen": "2026-12-17T18:12:44Z",
         "price": {
           "fullAmount": "$39.99",
-          "discountAmount": null,
-          "discountPercentage": null,
+          "discountAmount": "$27.99",
+          "discountPercentage": 30,
           "currency": "USD",
-          "raw": 39.99,
+          "raw": 27.99,
           "labelFormat": "",
-          "discountId": null
+          "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
         },
         "changed": [
-          "description",
-          "image"
+          "sections"
         ],
         "from": {
-          "description": "Legendary | Bundle (6 items)",
-          "image": "//catalog.blzstatic.com//18/c8339a87698a274eea2110f9ebf30eaf-Web_1920x1080_S24M_Goddess_Bundle.png"
+          "sections": [
+            "Seasonal Offers"
+          ]
         },
         "to": {
-          "description": "Bundles",
-          "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blta85416057006b581/6b0f7f2758c18d55c29e2ef0/Web_1920x1080_S24M_Goddess_Bundle.jpg"
+          "sections": [
+            "(untitled)",
+            "Seasonal Offers"
+          ]
         },
-        "commit": "763f7f23617eadc9f951fe7554c9f3431ee5a178"
+        "commit": "1bc52d14da3468c24e329c43cddcb1fd31519940"
       },
       "eu": {
         "type": "details",
@@ -3333,7 +3444,114 @@
     "digested": [
       "[\"shop\",null]"
     ],
-    "paired": true
+    "paired": true,
+    "lines": [
+      {
+        "seen": "2026-12-17T17:47:25Z",
+        "changes": {
+          "us": {
+            "type": "details",
+            "key": "blt8f610a8a7829c442",
+            "kind": "item",
+            "slug": "2115729",
+            "title": "Classic Divinity Mega Bundle",
+            "destination": "/family/overwatch/items/2115729",
+            "seen": "2026-12-17T17:47:25Z",
+            "price": {
+              "fullAmount": "$39.99",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "USD",
+              "raw": 39.99,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "changed": [
+              "description",
+              "image"
+            ],
+            "from": {
+              "description": "Legendary | Bundle (6 items)",
+              "image": "//catalog.blzstatic.com//18/c8339a87698a274eea2110f9ebf30eaf-Web_1920x1080_S24M_Goddess_Bundle.png"
+            },
+            "to": {
+              "description": "Bundles",
+              "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blta85416057006b581/6b0f7f2758c18d55c29e2ef0/Web_1920x1080_S24M_Goddess_Bundle.jpg"
+            },
+            "commit": "763f7f23617eadc9f951fe7554c9f3431ee5a178"
+          },
+          "eu": {
+            "type": "details",
+            "key": "blt8f610a8a7829c442",
+            "kind": "item",
+            "slug": "2115729",
+            "title": "Classic Divinity Mega Bundle",
+            "destination": "/family/overwatch/items/2115729",
+            "seen": "2026-12-17T17:52:44Z",
+            "price": {
+              "fullAmount": "€39.99",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "EUR",
+              "raw": 39.99,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "changed": [
+              "description",
+              "image"
+            ],
+            "from": {
+              "description": "Legendary | Bundle (6 items)",
+              "image": "//catalog.blzstatic.com//18/c8339a87698a274eea2110f9ebf30eaf-Web_1920x1080_S24M_Goddess_Bundle.png"
+            },
+            "to": {
+              "description": "Bundles",
+              "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blta85416057006b581/6b0f7f2758c18d55c29e2ef0/Web_1920x1080_S24M_Goddess_Bundle.jpg"
+            },
+            "commit": "c48e0a9dc531e4498fd09480f0074ffb0d8c8735"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-17T18:12:44Z",
+        "changes": {
+          "us": {
+            "type": "details",
+            "key": "blt8f610a8a7829c442",
+            "kind": "item",
+            "slug": "2115729",
+            "title": "Classic Divinity Mega Bundle",
+            "destination": "/family/overwatch/items/2115729",
+            "seen": "2026-12-17T18:12:44Z",
+            "price": {
+              "fullAmount": "$39.99",
+              "discountAmount": "$27.99",
+              "discountPercentage": 30,
+              "currency": "USD",
+              "raw": 27.99,
+              "labelFormat": "",
+              "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+            },
+            "changed": [
+              "sections"
+            ],
+            "from": {
+              "sections": [
+                "Seasonal Offers"
+              ]
+            },
+            "to": {
+              "sections": [
+                "(untitled)",
+                "Seasonal Offers"
+              ]
+            },
+            "commit": "1bc52d14da3468c24e329c43cddcb1fd31519940"
+          }
+        }
+      }
+    ]
   },
   {
     "type": "details",
@@ -3349,29 +3567,31 @@
         "slug": "2115738",
         "title": "Sweet Brigitte Bundle",
         "destination": "/family/overwatch/items/2115738",
-        "seen": "2026-12-17T17:47:25Z",
+        "seen": "2026-12-17T18:12:44Z",
         "price": {
           "fullAmount": "$9.99",
-          "discountAmount": null,
-          "discountPercentage": null,
+          "discountAmount": "$6.99",
+          "discountPercentage": 30,
           "currency": "USD",
-          "raw": 9.99,
+          "raw": 6.99,
           "labelFormat": "",
-          "discountId": null
+          "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
         },
         "changed": [
-          "description",
-          "image"
+          "sections"
         ],
         "from": {
-          "description": "Epic | Bundle (3 items)",
-          "image": "//catalog.blzstatic.com//5d/6804fb55ac0b25d0336fc29d964a0446-Web_1920x1080_S24.1_Sweet_Brigitte.png"
+          "sections": [
+            "Seasonal Offers"
+          ]
         },
         "to": {
-          "description": "Bundles",
-          "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt3963741b812059f1/6b0f815de5750150fbb67bcd/Web_1920x1080_S24.1_Sweet_Brigitte.jpg"
+          "sections": [
+            "(untitled)",
+            "Seasonal Offers"
+          ]
         },
-        "commit": "763f7f23617eadc9f951fe7554c9f3431ee5a178"
+        "commit": "1bc52d14da3468c24e329c43cddcb1fd31519940"
       },
       "eu": {
         "type": "details",
@@ -3409,7 +3629,114 @@
     "digested": [
       "[\"shop\",null]"
     ],
-    "paired": true
+    "paired": true,
+    "lines": [
+      {
+        "seen": "2026-12-17T17:47:25Z",
+        "changes": {
+          "us": {
+            "type": "details",
+            "key": "blt99f3b4158e563dc6",
+            "kind": "item",
+            "slug": "2115738",
+            "title": "Sweet Brigitte Bundle",
+            "destination": "/family/overwatch/items/2115738",
+            "seen": "2026-12-17T17:47:25Z",
+            "price": {
+              "fullAmount": "$9.99",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "USD",
+              "raw": 9.99,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "changed": [
+              "description",
+              "image"
+            ],
+            "from": {
+              "description": "Epic | Bundle (3 items)",
+              "image": "//catalog.blzstatic.com//5d/6804fb55ac0b25d0336fc29d964a0446-Web_1920x1080_S24.1_Sweet_Brigitte.png"
+            },
+            "to": {
+              "description": "Bundles",
+              "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt3963741b812059f1/6b0f815de5750150fbb67bcd/Web_1920x1080_S24.1_Sweet_Brigitte.jpg"
+            },
+            "commit": "763f7f23617eadc9f951fe7554c9f3431ee5a178"
+          },
+          "eu": {
+            "type": "details",
+            "key": "blt99f3b4158e563dc6",
+            "kind": "item",
+            "slug": "2115738",
+            "title": "Sweet Brigitte Bundle",
+            "destination": "/family/overwatch/items/2115738",
+            "seen": "2026-12-17T17:52:44Z",
+            "price": {
+              "fullAmount": "€9.99",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "EUR",
+              "raw": 9.99,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "changed": [
+              "description",
+              "image"
+            ],
+            "from": {
+              "description": "Epic | Bundle (3 items)",
+              "image": "//catalog.blzstatic.com//5d/6804fb55ac0b25d0336fc29d964a0446-Web_1920x1080_S24.1_Sweet_Brigitte.png"
+            },
+            "to": {
+              "description": "Bundles",
+              "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt3963741b812059f1/6b0f815de5750150fbb67bcd/Web_1920x1080_S24.1_Sweet_Brigitte.jpg"
+            },
+            "commit": "c48e0a9dc531e4498fd09480f0074ffb0d8c8735"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-17T18:12:44Z",
+        "changes": {
+          "us": {
+            "type": "details",
+            "key": "blt99f3b4158e563dc6",
+            "kind": "item",
+            "slug": "2115738",
+            "title": "Sweet Brigitte Bundle",
+            "destination": "/family/overwatch/items/2115738",
+            "seen": "2026-12-17T18:12:44Z",
+            "price": {
+              "fullAmount": "$9.99",
+              "discountAmount": "$6.99",
+              "discountPercentage": 30,
+              "currency": "USD",
+              "raw": 6.99,
+              "labelFormat": "",
+              "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+            },
+            "changed": [
+              "sections"
+            ],
+            "from": {
+              "sections": [
+                "Seasonal Offers"
+              ]
+            },
+            "to": {
+              "sections": [
+                "(untitled)",
+                "Seasonal Offers"
+              ]
+            },
+            "commit": "1bc52d14da3468c24e329c43cddcb1fd31519940"
+          }
+        }
+      }
+    ]
   },
   {
     "type": "details",
@@ -3425,29 +3752,31 @@
         "slug": "2115737",
         "title": "Spooky Winston Bundle",
         "destination": "/family/overwatch/items/2115737",
-        "seen": "2026-12-17T17:47:25Z",
+        "seen": "2026-12-17T18:12:44Z",
         "price": {
           "fullAmount": "$19.99",
-          "discountAmount": null,
-          "discountPercentage": null,
+          "discountAmount": "$13.99",
+          "discountPercentage": 30,
           "currency": "USD",
-          "raw": 19.99,
+          "raw": 13.99,
           "labelFormat": "",
-          "discountId": null
+          "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
         },
         "changed": [
-          "description",
-          "image"
+          "sections"
         ],
         "from": {
-          "description": "Legendary | Bundle (5 items)",
-          "image": "//catalog.blzstatic.com//39/b7c3c3a4f366210e3b742c10e4441c18-Web_1920x1080_S24.1_Spooky_Winston.png"
+          "sections": [
+            "Seasonal Offers"
+          ]
         },
         "to": {
-          "description": "Bundles",
-          "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt06f022fd651a1ab8/6b0f80252d5d9e3d797286ed/Web_1920x1080_S24.1_Spooky_Winston.jpg"
+          "sections": [
+            "(untitled)",
+            "Seasonal Offers"
+          ]
         },
-        "commit": "763f7f23617eadc9f951fe7554c9f3431ee5a178"
+        "commit": "1bc52d14da3468c24e329c43cddcb1fd31519940"
       },
       "eu": {
         "type": "details",
@@ -3485,7 +3814,114 @@
     "digested": [
       "[\"shop\",null]"
     ],
-    "paired": true
+    "paired": true,
+    "lines": [
+      {
+        "seen": "2026-12-17T17:47:25Z",
+        "changes": {
+          "us": {
+            "type": "details",
+            "key": "blt8e0a7aaa7ecbf8d8",
+            "kind": "item",
+            "slug": "2115737",
+            "title": "Spooky Winston Bundle",
+            "destination": "/family/overwatch/items/2115737",
+            "seen": "2026-12-17T17:47:25Z",
+            "price": {
+              "fullAmount": "$19.99",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "USD",
+              "raw": 19.99,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "changed": [
+              "description",
+              "image"
+            ],
+            "from": {
+              "description": "Legendary | Bundle (5 items)",
+              "image": "//catalog.blzstatic.com//39/b7c3c3a4f366210e3b742c10e4441c18-Web_1920x1080_S24.1_Spooky_Winston.png"
+            },
+            "to": {
+              "description": "Bundles",
+              "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt06f022fd651a1ab8/6b0f80252d5d9e3d797286ed/Web_1920x1080_S24.1_Spooky_Winston.jpg"
+            },
+            "commit": "763f7f23617eadc9f951fe7554c9f3431ee5a178"
+          },
+          "eu": {
+            "type": "details",
+            "key": "blt8e0a7aaa7ecbf8d8",
+            "kind": "item",
+            "slug": "2115737",
+            "title": "Spooky Winston Bundle",
+            "destination": "/family/overwatch/items/2115737",
+            "seen": "2026-12-17T17:52:44Z",
+            "price": {
+              "fullAmount": "€19.99",
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": "EUR",
+              "raw": 19.99,
+              "labelFormat": "",
+              "discountId": null
+            },
+            "changed": [
+              "description",
+              "image"
+            ],
+            "from": {
+              "description": "Legendary | Bundle (5 items)",
+              "image": "//catalog.blzstatic.com//39/b7c3c3a4f366210e3b742c10e4441c18-Web_1920x1080_S24.1_Spooky_Winston.png"
+            },
+            "to": {
+              "description": "Bundles",
+              "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt06f022fd651a1ab8/6b0f80252d5d9e3d797286ed/Web_1920x1080_S24.1_Spooky_Winston.jpg"
+            },
+            "commit": "c48e0a9dc531e4498fd09480f0074ffb0d8c8735"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-17T18:12:44Z",
+        "changes": {
+          "us": {
+            "type": "details",
+            "key": "blt8e0a7aaa7ecbf8d8",
+            "kind": "item",
+            "slug": "2115737",
+            "title": "Spooky Winston Bundle",
+            "destination": "/family/overwatch/items/2115737",
+            "seen": "2026-12-17T18:12:44Z",
+            "price": {
+              "fullAmount": "$19.99",
+              "discountAmount": "$13.99",
+              "discountPercentage": 30,
+              "currency": "USD",
+              "raw": 13.99,
+              "labelFormat": "",
+              "discountId": "91e246a2-cf66-4eee-8f0a-8af7018c72db"
+            },
+            "changed": [
+              "sections"
+            ],
+            "from": {
+              "sections": [
+                "Seasonal Offers"
+              ]
+            },
+            "to": {
+              "sections": [
+                "(untitled)",
+                "Seasonal Offers"
+              ]
+            },
+            "commit": "1bc52d14da3468c24e329c43cddcb1fd31519940"
+          }
+        }
+      }
+    ]
   },
   {
     "type": "sale_start",
@@ -14280,5 +14716,29 @@
     "at": "2026-12-17T18:08:15Z",
     "digested": [],
     "paired": true
+  },
+  {
+    "type": "banner",
+    "family": "starcraft-remastered",
+    "key": "bltcdc0defbf09f7cf9",
+    "slug": null,
+    "seen": "2026-12-17T18:12:44Z",
+    "changes": {
+      "us": {
+        "type": "banner",
+        "key": "bltcdc0defbf09f7cf9",
+        "kind": "banner",
+        "slug": null,
+        "title": "Banner",
+        "destination": null,
+        "seen": "2026-12-17T18:12:44Z",
+        "button": null,
+        "product": null,
+        "what": "removed",
+        "commit": "bf08324bdba14ce9c8eff697065d12b242fa8bea"
+      }
+    },
+    "at": "2026-12-17T18:13:23Z",
+    "digested": []
   }
 ]
