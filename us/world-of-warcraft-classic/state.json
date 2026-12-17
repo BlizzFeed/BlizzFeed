@@ -1985,6 +1985,26 @@
       "status": "gone",
       "misses": 3,
       "gone_since": "2026-12-08T18:18:35Z"
+    },
+    "bltf5708cf6621d083b": {
+      "key": "bltf5708cf6621d083b",
+      "kind": "banner",
+      "cmsId": "bltf5708cf6621d083b",
+      "slug": null,
+      "itemId": null,
+      "title": "Ring in your holiday season with up to 50% off Midnight, mounts, transmogs and more!",
+      "productPageName": null,
+      "headline": "",
+      "subHeadline": "Ring in your holiday season with up to 50% off Midnight, mounts, transmogs and more!",
+      "buttonText": "Shop Now",
+      "destination": "/sale/world-of-warcraft-holiday-sale-2026",
+      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/bltf514a81f3ccf1626/6b0f70043d86bd8eac1654ad/WoW_30thHolidaySale_BnetShop_HeaderDesktop_1600x500.png",
+      "sections": [
+        "Banner"
+      ],
+      "first_seen": "2026-12-17T18:07:29Z",
+      "status": "listed",
+      "misses": 0
     }
   },
   "suspect": false,
