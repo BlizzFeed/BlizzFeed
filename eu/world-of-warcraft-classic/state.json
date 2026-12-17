@@ -179,14 +179,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "€79.99",
-          "discountAmount": null
-        },
-        "until": "2026-12-17T19:27:36.000Z"
-      }
+      "misses": 0
     },
     "blt7105e6b135417ef6": {
       "key": "blt7105e6b135417ef6",
@@ -219,14 +212,7 @@
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
       "status": "listed",
-      "misses": 0,
-      "settle": {
-        "from": {
-          "fullAmount": "€39.99",
-          "discountAmount": null
-        },
-        "until": "2026-12-17T19:27:36.000Z"
-      }
+      "misses": 0
     },
     "blta8d0e146eb12dc05": {
       "key": "blta8d0e146eb12dc05",
