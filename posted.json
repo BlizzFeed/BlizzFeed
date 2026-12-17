@@ -182,5 +182,144 @@
     "digested": [
       "[\"shop\",null]"
     ]
+  },
+  {
+    "type": "sale_start",
+    "family": "world-of-warcraft",
+    "key": "blt7105e6b135417ef6",
+    "slug": "world-of-warcraft-mists-of-pandaria-classic-upgrades",
+    "seen": "2026-12-17T18:57:36Z",
+    "changes": {
+      "eu": {
+        "type": "sale_start",
+        "key": "blt7105e6b135417ef6",
+        "kind": "item",
+        "slug": "world-of-warcraft-mists-of-pandaria-classic-upgrades",
+        "title": "Sha-Infused Heroic Pack",
+        "destination": "/product/world-of-warcraft-mists-of-pandaria-classic-upgrades?p=1891520",
+        "seen": "2026-12-17T18:57:36Z",
+        "price": {
+          "fullAmount": "€39.99",
+          "discountAmount": "€19.99",
+          "discountPercentage": 50,
+          "currency": "EUR",
+          "raw": 19.99,
+          "labelFormat": "",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "266d0ee1863cefdbf8e21bafb622d90ac12dbff1"
+      },
+      "us": {
+        "type": "sale_start",
+        "key": "blt7105e6b135417ef6",
+        "kind": "item",
+        "slug": "world-of-warcraft-mists-of-pandaria-classic-upgrades",
+        "title": "Sha-Infused Heroic Pack",
+        "destination": "/product/world-of-warcraft-mists-of-pandaria-classic-upgrades?p=1891520",
+        "seen": "2026-12-17T18:57:36Z",
+        "price": {
+          "fullAmount": "$39.99",
+          "discountAmount": "$19.99",
+          "discountPercentage": 50,
+          "currency": "USD",
+          "raw": 19.99,
+          "labelFormat": "",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "3689954d116f0fec8becb3153b5de572e6ffdbe8"
+      }
+    },
+    "at": "2026-12-17T18:58:15Z",
+    "digested": [
+      "[\"feed\",\"wow-news-us\"]",
+      "[\"shop\",null]"
+    ],
+    "paired": true
+  },
+  {
+    "type": "sale_start",
+    "family": "world-of-warcraft-classic",
+    "key": "blt1fd2979ff1de2bd5",
+    "slug": "world-of-warcraft-mists-of-pandaria-classic-upgrades",
+    "seen": "2026-12-17T18:57:36Z",
+    "changes": {
+      "eu": {
+        "type": "sale_start",
+        "key": "blt1fd2979ff1de2bd5",
+        "kind": "item",
+        "slug": "world-of-warcraft-mists-of-pandaria-classic-upgrades",
+        "title": "Sha-Infused Epic Pack",
+        "destination": "/product/world-of-warcraft-mists-of-pandaria-classic-upgrades?p=1891542",
+        "seen": "2026-12-17T18:57:36Z",
+        "price": {
+          "fullAmount": "€79.99",
+          "discountAmount": "€39.99",
+          "discountPercentage": 50,
+          "currency": "EUR",
+          "raw": 39.99,
+          "labelFormat": "",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "3ddbd655c580a031b0cd782bcb24fdfe3cdeac4c"
+      },
+      "us": {
+        "type": "sale_start",
+        "key": "blt1fd2979ff1de2bd5",
+        "kind": "item",
+        "slug": "world-of-warcraft-mists-of-pandaria-classic-upgrades",
+        "title": "Sha-Infused Epic Pack",
+        "destination": "/product/world-of-warcraft-mists-of-pandaria-classic-upgrades?p=1891542",
+        "seen": "2026-12-17T18:57:36Z",
+        "price": {
+          "fullAmount": "$79.99",
+          "discountAmount": "$39.99",
+          "discountPercentage": 50,
+          "currency": "USD",
+          "raw": 39.99,
+          "labelFormat": "",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "b04c91052b767c57c89df25ddea7cb3f5d21b771"
+      }
+    },
+    "at": "2026-12-17T18:58:15Z",
+    "digested": [
+      "[\"feed\",\"wow-news-us\"]",
+      "[\"shop\",null]"
+    ],
+    "paired": true
+  },
+  {
+    "type": "sale_start",
+    "family": "world-of-warcraft",
+    "key": "blt4628b321117f7b64",
+    "slug": "world-of-warcraft-mount-blooming-arboon",
+    "seen": "2026-12-17T18:57:36Z",
+    "changes": {
+      "us": {
+        "type": "sale_start",
+        "key": "blt4628b321117f7b64",
+        "kind": "item",
+        "slug": "world-of-warcraft-mount-blooming-arboon",
+        "title": "Blooming Arboon",
+        "destination": "/product/world-of-warcraft-mount-blooming-arboon",
+        "seen": "2026-12-17T18:57:36Z",
+        "price": {
+          "fullAmount": "$25.00",
+          "discountAmount": "$17.50",
+          "discountPercentage": 30,
+          "currency": "USD",
+          "raw": 17.5,
+          "labelFormat": "From {0}",
+          "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+        },
+        "commit": "3689954d116f0fec8becb3153b5de572e6ffdbe8"
+      }
+    },
+    "at": "2026-12-17T18:58:15Z",
+    "digested": [
+      "[\"feed\",\"wow-news-us\"]",
+      "[\"shop\",null]"
+    ]
   }
 ]
