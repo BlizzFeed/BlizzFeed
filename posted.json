@@ -1,43 +1,5 @@
 [
   {
-    "type": "banner",
-    "family": "starcraft-remastered",
-    "key": "bltcdc0defbf09f7cf9",
-    "slug": null,
-    "seen": "2026-12-17T18:12:44Z",
-    "changes": {
-      "us": {
-        "type": "banner",
-        "key": "bltcdc0defbf09f7cf9",
-        "kind": "banner",
-        "slug": null,
-        "title": "Banner",
-        "destination": null,
-        "seen": "2026-12-17T18:12:44Z",
-        "button": null,
-        "product": null,
-        "what": "removed",
-        "commit": "bf08324bdba14ce9c8eff697065d12b242fa8bea"
-      },
-      "eu": {
-        "type": "banner",
-        "key": "bltcdc0defbf09f7cf9",
-        "kind": "banner",
-        "slug": null,
-        "title": "Banner",
-        "destination": null,
-        "seen": "2026-12-17T18:17:39Z",
-        "button": null,
-        "product": null,
-        "what": "removed",
-        "commit": "2c545d946f97af4f2f3569ed80bab3e278623d3b"
-      }
-    },
-    "at": "2026-12-17T18:13:23Z",
-    "digested": [],
-    "paired": true
-  },
-  {
     "type": "details",
     "family": "overwatch",
     "key": "blt4d64131928bb9552",
