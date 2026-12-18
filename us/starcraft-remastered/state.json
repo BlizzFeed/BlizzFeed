@@ -372,7 +372,7 @@
       "misses": 0
     }
   },
-  "suspect": false,
+  "suspect": true,
   "campaigns": {
     "91e246a2-cf66-4eee-8f0a-8af7018c72db": {
       "status": "active",
