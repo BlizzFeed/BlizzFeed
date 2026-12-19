@@ -24,12 +24,33 @@
           "discountId": null
         },
         "commit": "8d1f014b35b04395e9d8f3ac243ce78ce2cfa764"
+      },
+      "eu": {
+        "type": "new",
+        "key": "p:2164777",
+        "kind": "item",
+        "slug": "diablo-immortal-abyssal-absolution",
+        "title": "Abyssal Absolution",
+        "destination": "/family/diablo-immortal/items/2164777/abyssal-absolution",
+        "seen": "2026-12-19T16:10:32Z",
+        "price": {
+          "fullAmount": "€187.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "EUR",
+          "raw": 187.99,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "e3d46984fbe2c54c870ecc3064fe4f1e925929d7"
       }
     },
     "at": "2026-12-19T16:06:14Z",
     "digested": [
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"diablo-immortal-news\"]"
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -56,12 +77,33 @@
           "discountId": null
         },
         "commit": "8d1f014b35b04395e9d8f3ac243ce78ce2cfa764"
+      },
+      "eu": {
+        "type": "new",
+        "key": "p:2164750",
+        "kind": "item",
+        "slug": "diablo-immortal-abyssal-embrace",
+        "title": "Abyssal Embrace",
+        "destination": "/family/diablo-immortal/items/2164750/abyssal-embrace",
+        "seen": "2026-12-19T16:10:32Z",
+        "price": {
+          "fullAmount": "€93.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "EUR",
+          "raw": 93.99,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "e3d46984fbe2c54c870ecc3064fe4f1e925929d7"
       }
     },
     "at": "2026-12-19T16:06:14Z",
     "digested": [
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"diablo-immortal-news\"]"
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -88,11 +130,32 @@
           "discountId": null
         },
         "commit": "8d1f014b35b04395e9d8f3ac243ce78ce2cfa764"
+      },
+      "eu": {
+        "type": "new",
+        "key": "p:2164776",
+        "kind": "item",
+        "slug": "diablo-immortal-abyssal-grasp",
+        "title": "Abyssal Grasp",
+        "destination": "/family/diablo-immortal/items/2164776/abyssal-grasp",
+        "seen": "2026-12-19T16:10:32Z",
+        "price": {
+          "fullAmount": "€46.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "EUR",
+          "raw": 46.99,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "e3d46984fbe2c54c870ecc3064fe4f1e925929d7"
       }
     },
     "at": "2026-12-19T16:06:14Z",
     "digested": [
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"diablo-immortal-news\"]"
+    ],
+    "paired": true
   }
 ]
