@@ -2245,6 +2245,105 @@
       "first_seen": "2026-12-17T18:07:29Z",
       "status": "listed",
       "misses": 0
+    },
+    "p:2164777": {
+      "key": "p:2164777",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "diablo-immortal-abyssal-absolution",
+      "title": "Abyssal Absolution",
+      "description": "",
+      "categoryId": null,
+      "itemId": 2164777,
+      "productIds": [
+        2164777
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/diablo-immortal/items/2164777/abyssal-absolution",
+      "image": "//catalog.blzstatic.com//f94/c78b3b62013b33d1223bb13bc0314df7-DIA_DI_5.2_Abyssal_Absolution_1920x1080_FP01.png",
+      "sections": [
+        "Exclusive Bundles"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "€187.99",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "EUR",
+        "raw": 187.99,
+        "labelFormat": null,
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-19T16:10:32Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:2164750": {
+      "key": "p:2164750",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "diablo-immortal-abyssal-embrace",
+      "title": "Abyssal Embrace",
+      "description": "",
+      "categoryId": null,
+      "itemId": 2164750,
+      "productIds": [
+        2164750
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/diablo-immortal/items/2164750/abyssal-embrace",
+      "image": "//catalog.blzstatic.com//fd1/77de2811de99e4c79b6a03aa0d1875ab-DIA_DI_5.2_Abyssal_Embrace_1920x1080_FP01.png",
+      "sections": [
+        "Exclusive Bundles"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "€93.99",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "EUR",
+        "raw": 93.99,
+        "labelFormat": null,
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-19T16:10:32Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:2164776": {
+      "key": "p:2164776",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "diablo-immortal-abyssal-grasp",
+      "title": "Abyssal Grasp",
+      "description": "",
+      "categoryId": null,
+      "itemId": 2164776,
+      "productIds": [
+        2164776
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/diablo-immortal/items/2164776/abyssal-grasp",
+      "image": "//catalog.blzstatic.com//5c/09c979ddcb86cb38ae831d426dbbb7d4-DIA_DI_5.2_Abyssal_Grasp_1920x1080_FP01.png",
+      "sections": [
+        "Exclusive Bundles"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "€46.99",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "EUR",
+        "raw": 46.99,
+        "labelFormat": null,
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-19T16:10:32Z",
+      "status": "listed",
+      "misses": 0
     }
   },
   "suspect": false
