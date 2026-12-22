@@ -4522,8 +4522,8 @@
       "price": null,
       "expiresAtMs": null,
       "first_seen": "2026-12-22T18:01:29Z",
-      "status": "missing",
-      "misses": 2
+      "status": "listed",
+      "misses": 0
     }
   },
   "suspect": false
