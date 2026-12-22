@@ -24,12 +24,33 @@
           "discountId": null
         },
         "commit": "5c020955987b0d02bfd621f0565a7c57f090d491"
+      },
+      "eu": {
+        "type": "new",
+        "key": "p:2160389",
+        "kind": "item",
+        "slug": "overwatch-winter-gala-mega-bundle",
+        "title": "Winter Gala Mega Bundle",
+        "destination": "/family/overwatch/items/2160389/winter-gala-mega-bundle",
+        "seen": "2026-12-22T19:16:37Z",
+        "price": {
+          "fullAmount": "11,200 Coins",
+          "discountAmount": "6,900 Coins",
+          "discountPercentage": 38,
+          "currency": "XWC",
+          "raw": 6900,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "14187f045fcade65e22e6a8af993f6cd5837be34"
       }
     },
     "at": "2026-12-22T19:02:09Z",
     "digested": [
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"overwatch-news\"]"
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -56,12 +77,33 @@
           "discountId": null
         },
         "commit": "5c020955987b0d02bfd621f0565a7c57f090d491"
+      },
+      "eu": {
+        "type": "new",
+        "key": "p:2160266",
+        "kind": "item",
+        "slug": "overwatch-winter-gala-anran-bundle",
+        "title": "Winter Gala Anran Bundle",
+        "destination": "/family/overwatch/items/2160266/winter-gala-anran-bundle",
+        "seen": "2026-12-22T19:16:37Z",
+        "price": {
+          "fullAmount": "2,700 Coins",
+          "discountAmount": "2,600 Coins",
+          "discountPercentage": 3,
+          "currency": "XWC",
+          "raw": 2600,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "14187f045fcade65e22e6a8af993f6cd5837be34"
       }
     },
     "at": "2026-12-22T19:02:09Z",
     "digested": [
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"overwatch-news\"]"
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -88,12 +130,33 @@
           "discountId": null
         },
         "commit": "5c020955987b0d02bfd621f0565a7c57f090d491"
+      },
+      "eu": {
+        "type": "new",
+        "key": "p:2154532",
+        "kind": "item",
+        "slug": "overwatch-winter-gala",
+        "title": "Winter Gala",
+        "destination": "/family/overwatch/items/2154532/winter-gala",
+        "seen": "2026-12-22T19:16:37Z",
+        "price": {
+          "fullAmount": "1,900 Coins",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "XWC",
+          "raw": 1900,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "14187f045fcade65e22e6a8af993f6cd5837be34"
       }
     },
     "at": "2026-12-22T19:02:09Z",
     "digested": [
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"overwatch-news\"]"
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -120,12 +183,33 @@
           "discountId": null
         },
         "commit": "5c020955987b0d02bfd621f0565a7c57f090d491"
+      },
+      "eu": {
+        "type": "new",
+        "key": "p:2154533",
+        "kind": "item",
+        "slug": "overwatch-winter-gala",
+        "title": "Winter Gala",
+        "destination": "/family/overwatch/items/2154533/winter-gala",
+        "seen": "2026-12-22T19:16:37Z",
+        "price": {
+          "fullAmount": "1,900 Coins",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "XWC",
+          "raw": 1900,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "14187f045fcade65e22e6a8af993f6cd5837be34"
       }
     },
     "at": "2026-12-22T19:02:09Z",
     "digested": [
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"overwatch-news\"]"
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -152,12 +236,33 @@
           "discountId": null
         },
         "commit": "5c020955987b0d02bfd621f0565a7c57f090d491"
+      },
+      "eu": {
+        "type": "new",
+        "key": "p:2154415",
+        "kind": "item",
+        "slug": "overwatch-winter-gala",
+        "title": "Winter Gala",
+        "destination": "/family/overwatch/items/2154415/winter-gala",
+        "seen": "2026-12-22T19:16:37Z",
+        "price": {
+          "fullAmount": "1,900 Coins",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "XWC",
+          "raw": 1900,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "14187f045fcade65e22e6a8af993f6cd5837be34"
       }
     },
     "at": "2026-12-22T19:02:09Z",
     "digested": [
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"overwatch-news\"]"
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -184,12 +289,33 @@
           "discountId": null
         },
         "commit": "5c020955987b0d02bfd621f0565a7c57f090d491"
+      },
+      "eu": {
+        "type": "new",
+        "key": "p:2154531",
+        "kind": "item",
+        "slug": "overwatch-winter-gala",
+        "title": "Winter Gala",
+        "destination": "/family/overwatch/items/2154531/winter-gala",
+        "seen": "2026-12-22T19:16:37Z",
+        "price": {
+          "fullAmount": "1,900 Coins",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "XWC",
+          "raw": 1900,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "14187f045fcade65e22e6a8af993f6cd5837be34"
       }
     },
     "at": "2026-12-22T19:02:09Z",
     "digested": [
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"overwatch-news\"]"
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -216,12 +342,33 @@
           "discountId": null
         },
         "commit": "5c020955987b0d02bfd621f0565a7c57f090d491"
+      },
+      "eu": {
+        "type": "new",
+        "key": "p:2160131",
+        "kind": "item",
+        "slug": "overwatch-darkblossom-bundle",
+        "title": "Darkblossom Bundle",
+        "destination": "/family/overwatch/items/2160131/darkblossom-bundle",
+        "seen": "2026-12-22T19:16:37Z",
+        "price": {
+          "fullAmount": "3,800 Coins",
+          "discountAmount": "3,000 Coins",
+          "discountPercentage": 21,
+          "currency": "XWC",
+          "raw": 3000,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "14187f045fcade65e22e6a8af993f6cd5837be34"
       }
     },
     "at": "2026-12-22T19:02:09Z",
     "digested": [
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"overwatch-news\"]"
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -248,12 +395,33 @@
           "discountId": null
         },
         "commit": "5c020955987b0d02bfd621f0565a7c57f090d491"
+      },
+      "eu": {
+        "type": "new",
+        "key": "p:2159057",
+        "kind": "item",
+        "slug": "overwatch-darkblossom",
+        "title": "Darkblossom",
+        "destination": "/family/overwatch/items/2159057/darkblossom",
+        "seen": "2026-12-22T19:16:37Z",
+        "price": {
+          "fullAmount": "1,900 Coins",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "XWC",
+          "raw": 1900,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "14187f045fcade65e22e6a8af993f6cd5837be34"
       }
     },
     "at": "2026-12-22T19:02:09Z",
     "digested": [
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"overwatch-news\"]"
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -280,11 +448,32 @@
           "discountId": null
         },
         "commit": "5c020955987b0d02bfd621f0565a7c57f090d491"
+      },
+      "eu": {
+        "type": "new",
+        "key": "p:2152311",
+        "kind": "item",
+        "slug": "overwatch-darkblossom",
+        "title": "Darkblossom",
+        "destination": "/family/overwatch/items/2152311/darkblossom",
+        "seen": "2026-12-22T19:16:37Z",
+        "price": {
+          "fullAmount": "1,900 Coins",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "XWC",
+          "raw": 1900,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "14187f045fcade65e22e6a8af993f6cd5837be34"
       }
     },
     "at": "2026-12-22T19:02:09Z",
     "digested": [
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"overwatch-news\"]"
+    ],
+    "paired": true
   }
 ]
