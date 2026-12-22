@@ -1,1 +1,224 @@
-[]
+[
+  {
+    "type": "new",
+    "family": "diablo-iv",
+    "key": "p:1453993",
+    "slug": "diablo-iv-midwinter-shifter",
+    "seen": "2026-12-22T20:16:25Z",
+    "changes": {
+      "eu": {
+        "type": "new",
+        "key": "p:1453993",
+        "kind": "item",
+        "slug": "diablo-iv-midwinter-shifter",
+        "title": "Midwinter Shifter",
+        "destination": "/family/diablo-iv/items/1453993/midwinter-shifter",
+        "seen": "2026-12-22T20:16:25Z",
+        "price": null,
+        "commit": "d82be011e130ba45dbbb71722b51cca0d33b37ab"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:1453993",
+        "kind": "item",
+        "slug": "diablo-iv-midwinter-shifter",
+        "title": "Midwinter Shifter",
+        "destination": "/family/diablo-iv/items/1453993/midwinter-shifter",
+        "seen": "2026-12-22T20:16:25Z",
+        "price": null,
+        "commit": "9648ef30820b33e47adc44b64423289ee36399ff"
+      }
+    },
+    "at": "2026-12-22T20:17:04Z",
+    "digested": [
+      "[\"feed\",\"diablo-4-news\"]",
+      "[\"shop\",null]"
+    ],
+    "paired": true
+  },
+  {
+    "type": "new",
+    "family": "diablo-iv",
+    "key": "p:1453994",
+    "slug": "diablo-iv-midwinter-mourner",
+    "seen": "2026-12-22T20:16:25Z",
+    "changes": {
+      "eu": {
+        "type": "new",
+        "key": "p:1453994",
+        "kind": "item",
+        "slug": "diablo-iv-midwinter-mourner",
+        "title": "Midwinter Mourner",
+        "destination": "/family/diablo-iv/items/1453994/midwinter-mourner",
+        "seen": "2026-12-22T20:16:25Z",
+        "price": null,
+        "commit": "d82be011e130ba45dbbb71722b51cca0d33b37ab"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:1453994",
+        "kind": "item",
+        "slug": "diablo-iv-midwinter-mourner",
+        "title": "Midwinter Mourner",
+        "destination": "/family/diablo-iv/items/1453994/midwinter-mourner",
+        "seen": "2026-12-22T20:16:25Z",
+        "price": null,
+        "commit": "9648ef30820b33e47adc44b64423289ee36399ff"
+      }
+    },
+    "at": "2026-12-22T20:17:04Z",
+    "digested": [
+      "[\"feed\",\"diablo-4-news\"]",
+      "[\"shop\",null]"
+    ],
+    "paired": true
+  },
+  {
+    "type": "new",
+    "family": "diablo-iv",
+    "key": "p:1453996",
+    "slug": "diablo-iv-midwinter-charmer",
+    "seen": "2026-12-22T20:16:25Z",
+    "changes": {
+      "eu": {
+        "type": "new",
+        "key": "p:1453996",
+        "kind": "item",
+        "slug": "diablo-iv-midwinter-charmer",
+        "title": "Midwinter Charmer",
+        "destination": "/family/diablo-iv/items/1453996/midwinter-charmer",
+        "seen": "2026-12-22T20:16:25Z",
+        "price": null,
+        "commit": "d82be011e130ba45dbbb71722b51cca0d33b37ab"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:1453996",
+        "kind": "item",
+        "slug": "diablo-iv-midwinter-charmer",
+        "title": "Midwinter Charmer",
+        "destination": "/family/diablo-iv/items/1453996/midwinter-charmer",
+        "seen": "2026-12-22T20:16:25Z",
+        "price": null,
+        "commit": "9648ef30820b33e47adc44b64423289ee36399ff"
+      }
+    },
+    "at": "2026-12-22T20:17:04Z",
+    "digested": [
+      "[\"feed\",\"diablo-4-news\"]",
+      "[\"shop\",null]"
+    ],
+    "paired": true
+  },
+  {
+    "type": "new",
+    "family": "diablo-iv",
+    "key": "p:1453995",
+    "slug": "diablo-iv-midwinter-stalker",
+    "seen": "2026-12-22T20:16:25Z",
+    "changes": {
+      "eu": {
+        "type": "new",
+        "key": "p:1453995",
+        "kind": "item",
+        "slug": "diablo-iv-midwinter-stalker",
+        "title": "Midwinter Stalker",
+        "destination": "/family/diablo-iv/items/1453995/midwinter-stalker",
+        "seen": "2026-12-22T20:16:25Z",
+        "price": null,
+        "commit": "d82be011e130ba45dbbb71722b51cca0d33b37ab"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:1453995",
+        "kind": "item",
+        "slug": "diablo-iv-midwinter-stalker",
+        "title": "Midwinter Stalker",
+        "destination": "/family/diablo-iv/items/1453995/midwinter-stalker",
+        "seen": "2026-12-22T20:16:25Z",
+        "price": null,
+        "commit": "9648ef30820b33e47adc44b64423289ee36399ff"
+      }
+    },
+    "at": "2026-12-22T20:17:04Z",
+    "digested": [
+      "[\"feed\",\"diablo-4-news\"]",
+      "[\"shop\",null]"
+    ],
+    "paired": true
+  },
+  {
+    "type": "new",
+    "family": "diablo-iv",
+    "key": "p:1453997",
+    "slug": "diablo-iv-midwinter-carouser",
+    "seen": "2026-12-22T20:16:25Z",
+    "changes": {
+      "eu": {
+        "type": "new",
+        "key": "p:1453997",
+        "kind": "item",
+        "slug": "diablo-iv-midwinter-carouser",
+        "title": "Midwinter Carouser",
+        "destination": "/family/diablo-iv/items/1453997/midwinter-carouser",
+        "seen": "2026-12-22T20:16:25Z",
+        "price": null,
+        "commit": "d82be011e130ba45dbbb71722b51cca0d33b37ab"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:1453997",
+        "kind": "item",
+        "slug": "diablo-iv-midwinter-carouser",
+        "title": "Midwinter Carouser",
+        "destination": "/family/diablo-iv/items/1453997/midwinter-carouser",
+        "seen": "2026-12-22T20:16:25Z",
+        "price": null,
+        "commit": "9648ef30820b33e47adc44b64423289ee36399ff"
+      }
+    },
+    "at": "2026-12-22T20:17:04Z",
+    "digested": [
+      "[\"feed\",\"diablo-4-news\"]",
+      "[\"shop\",null]"
+    ],
+    "paired": true
+  },
+  {
+    "type": "new",
+    "family": "diablo-iv",
+    "key": "p:1453926",
+    "slug": "diablo-iv-the-red-mare-of-midwinter",
+    "seen": "2026-12-22T20:16:25Z",
+    "changes": {
+      "eu": {
+        "type": "new",
+        "key": "p:1453926",
+        "kind": "item",
+        "slug": "diablo-iv-the-red-mare-of-midwinter",
+        "title": "The Red Mare of Midwinter",
+        "destination": "/family/diablo-iv/items/1453926/the-red-mare-of-midwinter",
+        "seen": "2026-12-22T20:16:25Z",
+        "price": null,
+        "commit": "d82be011e130ba45dbbb71722b51cca0d33b37ab"
+      },
+      "us": {
+        "type": "new",
+        "key": "p:1453926",
+        "kind": "item",
+        "slug": "diablo-iv-the-red-mare-of-midwinter",
+        "title": "The Red Mare of Midwinter",
+        "destination": "/family/diablo-iv/items/1453926/the-red-mare-of-midwinter",
+        "seen": "2026-12-22T20:16:25Z",
+        "price": null,
+        "commit": "9648ef30820b33e47adc44b64423289ee36399ff"
+      }
+    },
+    "at": "2026-12-22T20:17:04Z",
+    "digested": [
+      "[\"feed\",\"diablo-4-news\"]",
+      "[\"shop\",null]"
+    ],
+    "paired": true
+  }
+]
