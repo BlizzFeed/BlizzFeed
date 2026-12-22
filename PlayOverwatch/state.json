@@ -1076,6 +1076,20 @@
       "ended": null,
       "thumbnail": "https://i.ytimg.com/vi/qgw9Wj6ubwI/maxresdefault.jpg",
       "first_seen": "2026-12-21T22:31:42Z"
+    },
+    "gcUtNo6zpdM": {
+      "title": "We’re wrapping up 2026 with a fireside Q&A 📺",
+      "description": "",
+      "published": "2026-12-22T17:50:32Z",
+      "kind": "short",
+      "premiere": false,
+      "duration": 34,
+      "live": "none",
+      "scheduled": null,
+      "started": null,
+      "ended": null,
+      "thumbnail": "https://i.ytimg.com/vi/gcUtNo6zpdM/maxresdefault.jpg",
+      "first_seen": "2026-12-22T17:51:38Z"
     }
   }
 }
