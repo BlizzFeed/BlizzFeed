@@ -1795,6 +1795,177 @@
       "first_seen": "2026-12-17T18:07:29Z",
       "status": "listed",
       "misses": 0
+    },
+    "p:1453993": {
+      "key": "p:1453993",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "diablo-iv-midwinter-shifter",
+      "title": "Midwinter Shifter",
+      "description": "Bundle (5 items) | Druid",
+      "categoryId": null,
+      "itemId": 1453993,
+      "productIds": [
+        1453978,
+        1453976,
+        1453980,
+        1453979,
+        1453977
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/diablo-iv/items/1453993/midwinter-shifter",
+      "image": "//catalog.blzstatic.com//fea/60436e7ad6fc8619c10fd6caa5b49b6b-Bundle_EventArmor_dru_stor190_Splash.png",
+      "sections": [
+        "Midwinter Blight"
+      ],
+      "badge": null,
+      "price": null,
+      "expiresAtMs": null,
+      "first_seen": "2026-12-22T20:16:25Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:1453994": {
+      "key": "p:1453994",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "diablo-iv-midwinter-mourner",
+      "title": "Midwinter Mourner",
+      "description": "Bundle (5 items) | Necromancer",
+      "categoryId": null,
+      "itemId": 1453994,
+      "productIds": [
+        1453983,
+        1453985,
+        1453984,
+        1453982,
+        1453981
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/diablo-iv/items/1453994/midwinter-mourner",
+      "image": "//catalog.blzstatic.com//fd9/604922221c44978030fb3786909fcbf3-Bundle_EventArmor_nec_stor192_Splash.png",
+      "sections": [
+        "Midwinter Blight"
+      ],
+      "badge": null,
+      "price": null,
+      "expiresAtMs": null,
+      "first_seen": "2026-12-22T20:16:25Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:1453996": {
+      "key": "p:1453996",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "diablo-iv-midwinter-charmer",
+      "title": "Midwinter Charmer",
+      "description": "Bundle (5 items) | Sorcerer",
+      "categoryId": null,
+      "itemId": 1453996,
+      "productIds": [
+        1453930,
+        1453991,
+        1453929,
+        1453931,
+        1453992
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/diablo-iv/items/1453996/midwinter-charmer",
+      "image": "//catalog.blzstatic.com//fe3/d4dfb854750fcfc2933698885db3f139-b9344f48e8712bf8bcf833ece22857a6.png",
+      "sections": [
+        "Midwinter Blight"
+      ],
+      "badge": null,
+      "price": null,
+      "expiresAtMs": null,
+      "first_seen": "2026-12-22T20:16:25Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:1453995": {
+      "key": "p:1453995",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "diablo-iv-midwinter-stalker",
+      "title": "Midwinter Stalker",
+      "description": "Bundle (5 items) | Rogue",
+      "categoryId": null,
+      "itemId": 1453995,
+      "productIds": [
+        1453990,
+        1453986,
+        1453989,
+        1453987,
+        1453988
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/diablo-iv/items/1453995/midwinter-stalker",
+      "image": "//catalog.blzstatic.com//fd4/58115942894b26221d86634eb9bfbbfd-a37e80496a099795d9ee41ae2a9c0d51.png",
+      "sections": [
+        "Midwinter Blight"
+      ],
+      "badge": null,
+      "price": null,
+      "expiresAtMs": null,
+      "first_seen": "2026-12-22T20:16:25Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:1453997": {
+      "key": "p:1453997",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "diablo-iv-midwinter-carouser",
+      "title": "Midwinter Carouser",
+      "description": "Bundle (5 items) | Barbarian",
+      "categoryId": null,
+      "itemId": 1453997,
+      "productIds": [
+        1453974,
+        1453972,
+        1453975,
+        1453932,
+        1453973
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/diablo-iv/items/1453997/midwinter-carouser",
+      "image": "//catalog.blzstatic.com//fc1/a1c64d320ac8adba1a27fbb3f8dc0e0a-Bundle_EventArmor_bar_stor196_Splash.png",
+      "sections": [
+        "Midwinter Blight"
+      ],
+      "badge": null,
+      "price": null,
+      "expiresAtMs": null,
+      "first_seen": "2026-12-22T20:16:25Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:1453926": {
+      "key": "p:1453926",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "diablo-iv-the-red-mare-of-midwinter",
+      "title": "The Red Mare of Midwinter",
+      "description": "Bundle (2 items) | Mount",
+      "categoryId": null,
+      "itemId": 1453926,
+      "productIds": [
+        1453925,
+        1453924
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/diablo-iv/items/1453926/the-red-mare-of-midwinter",
+      "image": "//catalog.blzstatic.com//6a/848679a52f22c22834c2469a680f0b64-b6a83733d84c3c3978835bd3d87fd9f1.png",
+      "sections": [
+        "Midwinter Blight"
+      ],
+      "badge": null,
+      "price": null,
+      "expiresAtMs": null,
+      "first_seen": "2026-12-22T20:16:25Z",
+      "status": "listed",
+      "misses": 0
     }
   },
   "suspect": false,
