@@ -32,5 +32,39 @@
     "at": "2026-12-22T18:02:08Z",
     "digested": [],
     "paired": true
+  },
+  {
+    "type": "gone",
+    "family": "hearthstone",
+    "key": "p:2151573",
+    "slug": "hearthstone-free-battlenet-shop-gift",
+    "seen": "2026-12-22T18:11:42Z",
+    "changes": {
+      "eu": {
+        "type": "gone",
+        "key": "p:2151573",
+        "kind": "item",
+        "slug": "hearthstone-free-battlenet-shop-gift",
+        "title": "Free Battle.net® Shop Gift!",
+        "destination": "/family/hearthstone/items/2151573/free-battlenet-shop-gift",
+        "seen": "2026-12-22T18:11:42Z",
+        "price": null,
+        "commit": "b911fef4a5930952c0ab0a155e23b11c696e9001"
+      },
+      "us": {
+        "type": "gone",
+        "key": "p:2151573",
+        "kind": "item",
+        "slug": "hearthstone-free-battlenet-shop-gift",
+        "title": "Free Battle.net® Shop Gift!",
+        "destination": "/family/hearthstone/items/2151573/free-battlenet-shop-gift",
+        "seen": "2026-12-22T18:11:42Z",
+        "price": null,
+        "commit": "47f8b42de63c77ef5e082255bdc8083cf94a784b"
+      }
+    },
+    "at": "2026-12-22T18:12:22Z",
+    "digested": [],
+    "paired": true
   }
 ]
