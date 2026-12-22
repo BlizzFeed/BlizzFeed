@@ -4523,8 +4523,8 @@
       "price": null,
       "expiresAtMs": null,
       "first_seen": "2026-12-22T18:06:37Z",
-      "status": "missing",
-      "misses": 1
+      "status": "listed",
+      "misses": 0
     }
   },
   "suspect": false
