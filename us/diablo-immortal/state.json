@@ -2025,8 +2025,8 @@
       "price": null,
       "expiresAtMs": null,
       "first_seen": "2026-12-17T16:12:26Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     },
     "p:2165258": {
       "key": "p:2165258",
