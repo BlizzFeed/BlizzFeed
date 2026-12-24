@@ -1,39 +1,5 @@
 [
   {
-    "type": "new",
-    "family": "diablo-immortal",
-    "key": "p:2164747",
-    "slug": "diablo-immortal-champions-bounty-telluric-pearl",
-    "seen": "2026-12-24T16:08:23Z",
-    "changes": {
-      "us": {
-        "type": "new",
-        "key": "p:2164747",
-        "kind": "item",
-        "slug": "diablo-immortal-champions-bounty-telluric-pearl",
-        "title": "Champion's Bounty - Telluric Pearl",
-        "destination": "/family/diablo-immortal/items/2164747/champions-bounty-telluric-pearl",
-        "seen": "2026-12-24T16:08:23Z",
-        "price": null,
-        "commit": "c618347ba08ff9be4efe530b42f5a7b498c09ec4"
-      },
-      "eu": {
-        "type": "new",
-        "key": "p:2164747",
-        "kind": "item",
-        "slug": "diablo-immortal-champions-bounty-telluric-pearl",
-        "title": "Champion's Bounty - Telluric Pearl",
-        "destination": "/family/diablo-immortal/items/2164747/champions-bounty-telluric-pearl",
-        "seen": "2026-12-24T16:18:35Z",
-        "price": null,
-        "commit": "9529f7f431bee765d03007dd787a9c1ac9ae271d"
-      }
-    },
-    "at": "2026-12-24T16:09:32Z",
-    "digested": [],
-    "paired": true
-  },
-  {
     "type": "gone",
     "family": "diablo-immortal",
     "key": "p:2164746",
