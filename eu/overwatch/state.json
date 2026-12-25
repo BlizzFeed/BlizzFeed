@@ -4158,8 +4158,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T18:03:36Z",
-      "status": "missing",
-      "misses": 1
+      "status": "listed",
+      "misses": 0
     },
     "blted29536f6e440db9": {
       "key": "blted29536f6e440db9",
