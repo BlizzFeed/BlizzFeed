@@ -3,6 +3,10 @@
     "failures": 3,
     "since": "2026-10-14T19:02:45Z"
   },
+  "eu/world-of-warcraft-forever": {
+    "failures": 1,
+    "since": "2026-12-25T11:28:06Z"
+  },
   "us/starcraft-ii": {
     "failures": 3,
     "since": "2026-10-14T19:03:02Z"
