@@ -150,8 +150,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "missing",
-      "misses": 1
+      "status": "listed",
+      "misses": 0
     },
     "blt9b2b7302f2ddb036": {
       "key": "blt9b2b7302f2ddb036",
@@ -183,8 +183,8 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-10-09T03:10:55Z",
-      "status": "missing",
-      "misses": 1
+      "status": "listed",
+      "misses": 0
     },
     "blt53a37c5a0638be72": {
       "key": "blt53a37c5a0638be72",
