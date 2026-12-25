@@ -13,7 +13,7 @@
         "slug": "world-of-warcraft-midnight",
         "title": "World of Warcraft®: Midnight",
         "destination": "/product/world-of-warcraft-midnight",
-        "seen": "2026-12-25T12:52:34Z",
+        "seen": "2026-12-25T12:57:32Z",
         "price": {
           "fullAmount": "€49.99",
           "discountAmount": "€24.99",
@@ -28,20 +28,99 @@
         ],
         "from": {
           "sections": [
-            "Games",
-            "Great for New Players"
+            "Games"
           ]
         },
         "to": {
           "sections": [
-            "Games"
+            "Games",
+            "Great for New Players"
           ]
         },
-        "commit": "4651dc28882573c384a15761d4c885ee9c407e1a"
+        "commit": "b984066d833881be41a446034159a2202ed92ff1"
       }
     },
     "at": "2026-12-25T12:53:17Z",
-    "digested": []
+    "digested": [],
+    "lines": [
+      {
+        "seen": "2026-12-25T12:52:34Z",
+        "changes": {
+          "eu": {
+            "type": "details",
+            "key": "blt76278791b674c4a2",
+            "kind": "item",
+            "slug": "world-of-warcraft-midnight",
+            "title": "World of Warcraft®: Midnight",
+            "destination": "/product/world-of-warcraft-midnight",
+            "seen": "2026-12-25T12:52:34Z",
+            "price": {
+              "fullAmount": "€49.99",
+              "discountAmount": "€24.99",
+              "discountPercentage": 50,
+              "currency": "EUR",
+              "raw": 24.99,
+              "labelFormat": "From {0}",
+              "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+            },
+            "changed": [
+              "sections"
+            ],
+            "from": {
+              "sections": [
+                "Games",
+                "Great for New Players"
+              ]
+            },
+            "to": {
+              "sections": [
+                "Games"
+              ]
+            },
+            "commit": "4651dc28882573c384a15761d4c885ee9c407e1a"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-25T12:57:32Z",
+        "changes": {
+          "eu": {
+            "type": "details",
+            "key": "blt76278791b674c4a2",
+            "kind": "item",
+            "slug": "world-of-warcraft-midnight",
+            "title": "World of Warcraft®: Midnight",
+            "destination": "/product/world-of-warcraft-midnight",
+            "seen": "2026-12-25T12:57:32Z",
+            "price": {
+              "fullAmount": "€49.99",
+              "discountAmount": "€24.99",
+              "discountPercentage": 50,
+              "currency": "EUR",
+              "raw": 24.99,
+              "labelFormat": "From {0}",
+              "discountId": "5d77ecd0-3794-4c6e-9231-347c4ca61ed2"
+            },
+            "changed": [
+              "sections"
+            ],
+            "from": {
+              "sections": [
+                "Games"
+              ]
+            },
+            "to": {
+              "sections": [
+                "Games",
+                "Great for New Players"
+              ]
+            },
+            "commit": "b984066d833881be41a446034159a2202ed92ff1"
+          }
+        }
+      }
+    ],
+    "paired": true
   },
   {
     "type": "details",
@@ -57,7 +136,7 @@
         "slug": "world-of-warcraft-free-trial",
         "title": "World of Warcraft®: Free Trial",
         "destination": "/product/world-of-warcraft-free-trial?p=76095",
-        "seen": "2026-12-25T12:52:34Z",
+        "seen": "2026-12-25T12:57:32Z",
         "price": {
           "fullAmount": null,
           "discountAmount": null,
@@ -72,19 +151,98 @@
         ],
         "from": {
           "sections": [
-            "Games",
-            "Great for New Players"
+            "Games"
           ]
         },
         "to": {
           "sections": [
-            "Games"
+            "Games",
+            "Great for New Players"
           ]
         },
-        "commit": "4651dc28882573c384a15761d4c885ee9c407e1a"
+        "commit": "b984066d833881be41a446034159a2202ed92ff1"
       }
     },
     "at": "2026-12-25T12:53:17Z",
-    "digested": []
+    "digested": [],
+    "lines": [
+      {
+        "seen": "2026-12-25T12:52:34Z",
+        "changes": {
+          "eu": {
+            "type": "details",
+            "key": "blt3c75df04a7ee8b14",
+            "kind": "item",
+            "slug": "world-of-warcraft-free-trial",
+            "title": "World of Warcraft®: Free Trial",
+            "destination": "/product/world-of-warcraft-free-trial?p=76095",
+            "seen": "2026-12-25T12:52:34Z",
+            "price": {
+              "fullAmount": null,
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": null,
+              "raw": 0,
+              "labelFormat": "Play For Free",
+              "discountId": null
+            },
+            "changed": [
+              "sections"
+            ],
+            "from": {
+              "sections": [
+                "Games",
+                "Great for New Players"
+              ]
+            },
+            "to": {
+              "sections": [
+                "Games"
+              ]
+            },
+            "commit": "4651dc28882573c384a15761d4c885ee9c407e1a"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-25T12:57:32Z",
+        "changes": {
+          "eu": {
+            "type": "details",
+            "key": "blt3c75df04a7ee8b14",
+            "kind": "item",
+            "slug": "world-of-warcraft-free-trial",
+            "title": "World of Warcraft®: Free Trial",
+            "destination": "/product/world-of-warcraft-free-trial?p=76095",
+            "seen": "2026-12-25T12:57:32Z",
+            "price": {
+              "fullAmount": null,
+              "discountAmount": null,
+              "discountPercentage": null,
+              "currency": null,
+              "raw": 0,
+              "labelFormat": "Play For Free",
+              "discountId": null
+            },
+            "changed": [
+              "sections"
+            ],
+            "from": {
+              "sections": [
+                "Games"
+              ]
+            },
+            "to": {
+              "sections": [
+                "Games",
+                "Great for New Players"
+              ]
+            },
+            "commit": "b984066d833881be41a446034159a2202ed92ff1"
+          }
+        }
+      }
+    ],
+    "paired": true
   }
 ]
