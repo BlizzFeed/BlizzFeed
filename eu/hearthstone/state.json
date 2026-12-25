@@ -4406,8 +4406,9 @@
         "Banner"
       ],
       "first_seen": "2026-12-10T00:28:33Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-25T00:23:21Z"
     },
     "blt1d1fbd6cc3183da4": {
       "key": "blt1d1fbd6cc3183da4",
