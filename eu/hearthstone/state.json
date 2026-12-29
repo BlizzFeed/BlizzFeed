@@ -4523,8 +4523,9 @@
       "price": null,
       "expiresAtMs": null,
       "first_seen": "2026-12-22T18:06:37Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-29T18:13:34Z"
     },
     "p:2151575": {
       "key": "p:2151575",
