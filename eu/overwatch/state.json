@@ -4373,8 +4373,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:03:37Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-29T19:18:32Z"
     },
     "p:2160169": {
       "key": "p:2160169",
@@ -4427,8 +4428,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:03:37Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-29T19:18:32Z"
     },
     "p:2160265": {
       "key": "p:2160265",
@@ -4462,8 +4464,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:03:37Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-29T19:18:32Z"
     },
     "p:2152983": {
       "key": "p:2152983",
@@ -4495,8 +4498,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:03:37Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-29T19:18:32Z"
     },
     "p:2152967": {
       "key": "p:2152967",
@@ -4528,8 +4532,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:03:37Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-29T19:18:32Z"
     },
     "p:2155193": {
       "key": "p:2155193",
@@ -4561,8 +4566,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:03:37Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-29T19:18:32Z"
     },
     "p:2160108": {
       "key": "p:2160108",
@@ -4597,8 +4603,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:03:37Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-29T19:18:32Z"
     },
     "p:2152322": {
       "key": "p:2152322",
@@ -4630,8 +4637,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:03:37Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-29T19:18:32Z"
     },
     "p:2152969": {
       "key": "p:2152969",
@@ -4663,8 +4671,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:03:37Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-29T19:18:32Z"
     },
     "p:2154438": {
       "key": "p:2154438",
@@ -4696,8 +4705,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:03:37Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-29T19:18:32Z"
     },
     "p:2160088": {
       "key": "p:2160088",
@@ -4732,8 +4742,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:03:37Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-29T19:18:32Z"
     },
     "p:2154414": {
       "key": "p:2154414",
@@ -4765,8 +4776,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:03:37Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-29T19:18:32Z"
     },
     "p:2160768": {
       "key": "p:2160768",
@@ -4835,8 +4847,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:03:37Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-29T19:18:32Z"
     },
     "p:1943565": {
       "key": "p:1943565",
@@ -4923,8 +4936,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:03:37Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-29T19:18:32Z"
     },
     "p:1945203": {
       "key": "p:1945203",
@@ -4963,8 +4977,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:03:37Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-29T19:18:32Z"
     },
     "p:1945205": {
       "key": "p:1945205",
@@ -5004,8 +5019,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:03:37Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-29T19:18:32Z"
     },
     "p:1945206": {
       "key": "p:1945206",
@@ -5044,8 +5060,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:03:37Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-29T19:18:32Z"
     },
     "p:1945648": {
       "key": "p:1945648",
@@ -5084,8 +5101,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:03:37Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-29T19:18:32Z"
     },
     "p:1945649": {
       "key": "p:1945649",
@@ -5121,8 +5139,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:03:37Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-29T19:18:32Z"
     },
     "p:1945204": {
       "key": "p:1945204",
@@ -5160,8 +5179,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:03:37Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-29T19:18:32Z"
     },
     "p:1945647": {
       "key": "p:1945647",
@@ -5198,8 +5218,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:03:37Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-29T19:18:32Z"
     },
     "p:1945202": {
       "key": "p:1945202",
@@ -5235,8 +5256,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:03:37Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-29T19:18:32Z"
     },
     "p:1997921": {
       "key": "p:1997921",
@@ -5281,8 +5303,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-08T19:03:37Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-29T19:18:32Z"
     },
     "blt19060b76f0154b1d": {
       "key": "blt19060b76f0154b1d",
@@ -6148,6 +6171,59 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-29T19:13:35Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:2162165": {
+      "key": "p:2162165",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "overwatch-owcs-cosmic-unvault-mega-bundle",
+      "title": "OWCS Cosmic Unvault Mega Bundle",
+      "description": "Legendary | Bundle (21 items)",
+      "categoryId": null,
+      "itemId": 2162165,
+      "productIds": [
+        1936522,
+        1887190,
+        1887187,
+        1935903,
+        1850740,
+        1935935,
+        1935934,
+        1935936,
+        1936459,
+        1850758,
+        1935932,
+        1885858,
+        1935933,
+        1936478,
+        1936520,
+        1887188,
+        1936521,
+        1887172,
+        1887185,
+        1887186,
+        1936479
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/overwatch/items/2162165/owcs-cosmic-unvault-mega-bundle",
+      "image": "//catalog.blzstatic.com//6/a75a554ba8cfd06ae1d6b7747b3c179c-Web_1920x1080_S26_Cosmic_Unvault_MegaBundle_ux.png",
+      "sections": [
+        "Featured"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "15,900 Coins",
+        "discountAmount": "5,900 Coins",
+        "discountPercentage": 62,
+        "currency": "XWC",
+        "raw": 5900,
+        "labelFormat": null,
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2026-12-29T19:18:32Z",
       "status": "listed",
       "misses": 0
     }
