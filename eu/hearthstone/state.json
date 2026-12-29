@@ -4523,6 +4523,31 @@
       "price": null,
       "expiresAtMs": null,
       "first_seen": "2026-12-22T18:06:37Z",
+      "status": "missing",
+      "misses": 1
+    },
+    "p:2151575": {
+      "key": "p:2151575",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "hearthstone-free-battlenet-shop-gift",
+      "title": "Free Battle.net® Shop Gift!",
+      "description": "",
+      "categoryId": null,
+      "itemId": 2151575,
+      "productIds": [
+        2151575
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/hearthstone/items/2151575/free-battlenet-shop-gift",
+      "image": "//catalog.blzstatic.com//fa9/f7132e66ef33dd5ff81b16f62904140d-HS_37p0_BNet_SpecialOffers_FreeWeeklyRewards_BattleNet_Shop_Product_Cards_RandomEpic-1920X1080_.png",
+      "sections": [
+        "Web Offers"
+      ],
+      "badge": null,
+      "price": null,
+      "expiresAtMs": null,
+      "first_seen": "2026-12-29T18:03:28Z",
       "status": "listed",
       "misses": 0
     }
