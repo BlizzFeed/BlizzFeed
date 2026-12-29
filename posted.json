@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "type": "new",
+    "family": "overwatch",
+    "key": "p:2069847",
+    "slug": "overwatch-sakura-mega-bundle",
+    "seen": "2026-12-29T19:13:35Z",
+    "changes": {
+      "eu": {
+        "type": "new",
+        "key": "p:2069847",
+        "kind": "item",
+        "slug": "overwatch-sakura-mega-bundle",
+        "title": "Sakura Mega Bundle",
+        "destination": "/family/overwatch/items/2069847/sakura-mega-bundle",
+        "seen": "2026-12-29T19:13:35Z",
+        "price": {
+          "fullAmount": "15,300 Coins",
+          "discountAmount": "6,900 Coins",
+          "discountPercentage": 54,
+          "currency": "XWC",
+          "raw": 6900,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "96663fe11678ac96f3cd6b6afd9492a29d31d61e"
+      }
+    },
+    "at": "2026-12-29T19:14:10Z",
+    "digested": []
+  },
+  {
+    "type": "new",
+    "family": "overwatch",
+    "key": "p:2069827",
+    "slug": "overwatch-crimson-court-mega-bundle",
+    "seen": "2026-12-29T19:13:35Z",
+    "changes": {
+      "eu": {
+        "type": "new",
+        "key": "p:2069827",
+        "kind": "item",
+        "slug": "overwatch-crimson-court-mega-bundle",
+        "title": "Crimson Court Mega Bundle",
+        "destination": "/family/overwatch/items/2069827/crimson-court-mega-bundle",
+        "seen": "2026-12-29T19:13:35Z",
+        "price": {
+          "fullAmount": "12,000 Coins",
+          "discountAmount": "5,900 Coins",
+          "discountPercentage": 50,
+          "currency": "XWC",
+          "raw": 5900,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "96663fe11678ac96f3cd6b6afd9492a29d31d61e"
+      }
+    },
+    "at": "2026-12-29T19:14:10Z",
+    "digested": []
+  }
+]
