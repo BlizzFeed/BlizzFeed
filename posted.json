@@ -13,14 +13,53 @@
         "slug": "hearthstone-celebration-bundles",
         "title": "Celebrate Battle.net’s 30th Anniversary with Talanji Hero Skin and 3 card packs!",
         "destination": "/product/hearthstone-celebration-bundles",
-        "seen": "2026-12-29T04:31:24Z",
+        "seen": "2026-12-29T04:36:25Z",
         "button": "Buy Now",
         "product": "Hearthstone® Celebration Bundle",
-        "what": "removed",
-        "commit": "244985dee9af2cc837fe0f13b5f6522deec4c781"
+        "what": "back",
+        "commit": "68d90ae4ce2ed09a9e744a60298e42fe4a9fcbac"
       }
     },
     "at": "2026-12-29T04:32:35Z",
-    "digested": []
+    "digested": [],
+    "lines": [
+      {
+        "seen": "2026-12-29T04:31:24Z",
+        "changes": {
+          "us": {
+            "type": "banner",
+            "key": "blt3a9710d5c5461e33",
+            "kind": "banner",
+            "slug": "hearthstone-celebration-bundles",
+            "title": "Celebrate Battle.net’s 30th Anniversary with Talanji Hero Skin and 3 card packs!",
+            "destination": "/product/hearthstone-celebration-bundles",
+            "seen": "2026-12-29T04:31:24Z",
+            "button": "Buy Now",
+            "product": "Hearthstone® Celebration Bundle",
+            "what": "removed",
+            "commit": "244985dee9af2cc837fe0f13b5f6522deec4c781"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-29T04:36:25Z",
+        "changes": {
+          "us": {
+            "type": "banner",
+            "key": "blt3a9710d5c5461e33",
+            "kind": "banner",
+            "slug": "hearthstone-celebration-bundles",
+            "title": "Celebrate Battle.net’s 30th Anniversary with Talanji Hero Skin and 3 card packs!",
+            "destination": "/product/hearthstone-celebration-bundles",
+            "seen": "2026-12-29T04:36:25Z",
+            "button": "Buy Now",
+            "product": "Hearthstone® Celebration Bundle",
+            "what": "back",
+            "commit": "68d90ae4ce2ed09a9e744a60298e42fe4a9fcbac"
+          }
+        }
+      }
+    ],
+    "paired": true
   }
 ]
