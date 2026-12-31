@@ -2368,8 +2368,9 @@
       "price": null,
       "expiresAtMs": null,
       "first_seen": "2026-12-24T16:18:35Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2026-12-31T16:13:24Z"
     },
     "p:2164772": {
       "key": "p:2164772",
@@ -2393,8 +2394,8 @@
       "price": null,
       "expiresAtMs": null,
       "first_seen": "2026-12-31T16:08:22Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     }
   },
   "suspect": false
