@@ -2368,8 +2368,8 @@
       "price": null,
       "expiresAtMs": null,
       "first_seen": "2026-12-24T16:08:23Z",
-      "status": "listed",
-      "misses": 0
+      "status": "missing",
+      "misses": 1
     }
   },
   "suspect": false
