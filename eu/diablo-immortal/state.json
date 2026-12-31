@@ -2394,9 +2394,9 @@
       "price": null,
       "expiresAtMs": null,
       "first_seen": "2026-12-31T16:08:22Z",
-      "status": "missing",
-      "misses": 1
+      "status": "listed",
+      "misses": 0
     }
   },
-  "suspect": true
+  "suspect": false
 }
