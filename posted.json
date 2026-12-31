@@ -13,11 +13,11 @@
         "slug": "hearthstone-celebration-bundles",
         "title": "Celebrate Battle.net’s 30th Anniversary with Talanji Hero Skin and 3 card packs!",
         "destination": "/product/hearthstone-celebration-bundles",
-        "seen": "2026-12-31T08:53:23Z",
+        "seen": "2026-12-31T08:58:32Z",
         "button": "Buy Now",
         "product": "Hearthstone® Celebration Bundle",
-        "what": "removed",
-        "commit": "fb97e039ee71edbe5b7df054df1c0443b8d13769"
+        "what": "back",
+        "commit": "e6d0c6bbb49b3411b4914b47a9f524cd8fa194eb"
       },
       "us": {
         "type": "banner",
@@ -26,15 +26,79 @@
         "slug": "hearthstone-celebration-bundles",
         "title": "Celebrate Battle.net’s 30th Anniversary with Talanji Hero Skin and 3 card packs!",
         "destination": "/product/hearthstone-celebration-bundles",
-        "seen": "2026-12-31T08:53:23Z",
+        "seen": "2026-12-31T08:58:32Z",
         "button": "Buy Now",
         "product": "Hearthstone® Celebration Bundle",
-        "what": "removed",
-        "commit": "71e0192216a5ea0ab6905be6e6abb2e1db8247f1"
+        "what": "back",
+        "commit": "cbdfe021af309a395dc5b3e01b79cde49851f558"
       }
     },
     "at": "2026-12-31T08:54:01Z",
     "digested": [],
-    "paired": true
+    "paired": true,
+    "lines": [
+      {
+        "seen": "2026-12-31T08:53:23Z",
+        "changes": {
+          "eu": {
+            "type": "banner",
+            "key": "blt3a9710d5c5461e33",
+            "kind": "banner",
+            "slug": "hearthstone-celebration-bundles",
+            "title": "Celebrate Battle.net’s 30th Anniversary with Talanji Hero Skin and 3 card packs!",
+            "destination": "/product/hearthstone-celebration-bundles",
+            "seen": "2026-12-31T08:53:23Z",
+            "button": "Buy Now",
+            "product": "Hearthstone® Celebration Bundle",
+            "what": "removed",
+            "commit": "fb97e039ee71edbe5b7df054df1c0443b8d13769"
+          },
+          "us": {
+            "type": "banner",
+            "key": "blt3a9710d5c5461e33",
+            "kind": "banner",
+            "slug": "hearthstone-celebration-bundles",
+            "title": "Celebrate Battle.net’s 30th Anniversary with Talanji Hero Skin and 3 card packs!",
+            "destination": "/product/hearthstone-celebration-bundles",
+            "seen": "2026-12-31T08:53:23Z",
+            "button": "Buy Now",
+            "product": "Hearthstone® Celebration Bundle",
+            "what": "removed",
+            "commit": "71e0192216a5ea0ab6905be6e6abb2e1db8247f1"
+          }
+        }
+      },
+      {
+        "seen": "2026-12-31T08:58:32Z",
+        "changes": {
+          "eu": {
+            "type": "banner",
+            "key": "blt3a9710d5c5461e33",
+            "kind": "banner",
+            "slug": "hearthstone-celebration-bundles",
+            "title": "Celebrate Battle.net’s 30th Anniversary with Talanji Hero Skin and 3 card packs!",
+            "destination": "/product/hearthstone-celebration-bundles",
+            "seen": "2026-12-31T08:58:32Z",
+            "button": "Buy Now",
+            "product": "Hearthstone® Celebration Bundle",
+            "what": "back",
+            "commit": "e6d0c6bbb49b3411b4914b47a9f524cd8fa194eb"
+          },
+          "us": {
+            "type": "banner",
+            "key": "blt3a9710d5c5461e33",
+            "kind": "banner",
+            "slug": "hearthstone-celebration-bundles",
+            "title": "Celebrate Battle.net’s 30th Anniversary with Talanji Hero Skin and 3 card packs!",
+            "destination": "/product/hearthstone-celebration-bundles",
+            "seen": "2026-12-31T08:58:32Z",
+            "button": "Buy Now",
+            "product": "Hearthstone® Celebration Bundle",
+            "what": "back",
+            "commit": "cbdfe021af309a395dc5b3e01b79cde49851f558"
+          }
+        }
+      }
+    ]
   }
 ]
