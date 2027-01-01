@@ -13,14 +13,53 @@
         "slug": "hearthstone-celebration-bundles",
         "title": "Celebrate Battle.net’s 30th Anniversary with Talanji Hero Skin and 3 card packs!",
         "destination": "/product/hearthstone-celebration-bundles",
-        "seen": "2027-01-01T23:16:29Z",
+        "seen": "2027-01-01T23:21:34Z",
         "button": "Buy Now",
         "product": "Hearthstone® Celebration Bundle",
-        "what": "removed",
-        "commit": "1d1fdebbb78184657f954763efdb845e0afea255"
+        "what": "back",
+        "commit": "cc43714c22ddc8b730a3ce1d27d5c8b3d2d8809b"
       }
     },
     "at": "2027-01-01T23:17:38Z",
-    "digested": []
+    "digested": [],
+    "lines": [
+      {
+        "seen": "2027-01-01T23:16:29Z",
+        "changes": {
+          "us": {
+            "type": "banner",
+            "key": "blt3a9710d5c5461e33",
+            "kind": "banner",
+            "slug": "hearthstone-celebration-bundles",
+            "title": "Celebrate Battle.net’s 30th Anniversary with Talanji Hero Skin and 3 card packs!",
+            "destination": "/product/hearthstone-celebration-bundles",
+            "seen": "2027-01-01T23:16:29Z",
+            "button": "Buy Now",
+            "product": "Hearthstone® Celebration Bundle",
+            "what": "removed",
+            "commit": "1d1fdebbb78184657f954763efdb845e0afea255"
+          }
+        }
+      },
+      {
+        "seen": "2027-01-01T23:21:34Z",
+        "changes": {
+          "us": {
+            "type": "banner",
+            "key": "blt3a9710d5c5461e33",
+            "kind": "banner",
+            "slug": "hearthstone-celebration-bundles",
+            "title": "Celebrate Battle.net’s 30th Anniversary with Talanji Hero Skin and 3 card packs!",
+            "destination": "/product/hearthstone-celebration-bundles",
+            "seen": "2027-01-01T23:21:34Z",
+            "button": "Buy Now",
+            "product": "Hearthstone® Celebration Bundle",
+            "what": "back",
+            "commit": "cc43714c22ddc8b730a3ce1d27d5c8b3d2d8809b"
+          }
+        }
+      }
+    ],
+    "paired": true
   }
 ]
