@@ -1132,6 +1132,20 @@
       "ended": null,
       "thumbnail": "https://i.ytimg.com/vi/5QWHZU6eJ3c/maxresdefault.jpg",
       "first_seen": "2026-12-28T17:21:26Z"
+    },
+    "E-CbVGxq3x4": {
+      "title": "Happy New Year from the Overwatch Team 🎉",
+      "description": "",
+      "published": "2027-01-01T17:46:01Z",
+      "kind": "short",
+      "premiere": false,
+      "duration": 10,
+      "live": "none",
+      "scheduled": null,
+      "started": null,
+      "ended": null,
+      "thumbnail": "https://i.ytimg.com/vi/E-CbVGxq3x4/maxresdefault.jpg",
+      "first_seen": "2027-01-01T17:47:20Z"
     }
   }
 }
