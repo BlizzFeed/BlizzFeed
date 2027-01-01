@@ -24,12 +24,33 @@
           "discountId": null
         },
         "commit": "4a92070b2d3c1b70a9536eae068bc2f1aab4cc16"
+      },
+      "eu": {
+        "type": "new",
+        "key": "p:2164775",
+        "kind": "item",
+        "slug": "diablo-immortal-wayfarers-arsenal",
+        "title": "Wayfarer's Arsenal",
+        "destination": "/family/diablo-immortal/items/2164775/wayfarers-arsenal",
+        "seen": "2027-01-01T16:16:30Z",
+        "price": {
+          "fullAmount": "€187.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "EUR",
+          "raw": 187.99,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "f10cfd0523ca4b60053088e00e3d17aba72d240d"
       }
     },
     "at": "2027-01-01T16:12:06Z",
     "digested": [
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"diablo-immortal-news\"]"
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -56,12 +77,33 @@
           "discountId": null
         },
         "commit": "4a92070b2d3c1b70a9536eae068bc2f1aab4cc16"
+      },
+      "eu": {
+        "type": "new",
+        "key": "p:2164749",
+        "kind": "item",
+        "slug": "diablo-immortal-wayfarers-vault",
+        "title": "Wayfarer's Vault",
+        "destination": "/family/diablo-immortal/items/2164749/wayfarers-vault",
+        "seen": "2027-01-01T16:16:30Z",
+        "price": {
+          "fullAmount": "€93.99",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "EUR",
+          "raw": 93.99,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "f10cfd0523ca4b60053088e00e3d17aba72d240d"
       }
     },
     "at": "2027-01-01T16:12:06Z",
     "digested": [
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"diablo-immortal-news\"]"
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -88,12 +130,33 @@
           "discountId": null
         },
         "commit": "4a92070b2d3c1b70a9536eae068bc2f1aab4cc16"
+      },
+      "eu": {
+        "type": "new",
+        "key": "p:2164748",
+        "kind": "item",
+        "slug": "diablo-immortal-wayfarers-chest",
+        "title": "Wayfarer's Chest",
+        "destination": "/family/diablo-immortal/items/2164748/wayfarers-chest",
+        "seen": "2027-01-01T16:16:30Z",
+        "price": {
+          "fullAmount": "€18.90",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "EUR",
+          "raw": 18.9,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "f10cfd0523ca4b60053088e00e3d17aba72d240d"
       }
     },
     "at": "2027-01-01T16:12:06Z",
     "digested": [
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"diablo-immortal-news\"]"
+    ],
+    "paired": true
   },
   {
     "type": "new",
@@ -120,12 +183,33 @@
           "discountId": null
         },
         "commit": "4a92070b2d3c1b70a9536eae068bc2f1aab4cc16"
+      },
+      "eu": {
+        "type": "new",
+        "key": "p:2164774",
+        "kind": "item",
+        "slug": "diablo-immortal-wayfarers-crate",
+        "title": "Wayfarer's Crate",
+        "destination": "/family/diablo-immortal/items/2164774/wayfarers-crate",
+        "seen": "2027-01-01T16:16:30Z",
+        "price": {
+          "fullAmount": "€9.39",
+          "discountAmount": null,
+          "discountPercentage": null,
+          "currency": "EUR",
+          "raw": 9.39,
+          "labelFormat": null,
+          "discountId": null
+        },
+        "commit": "f10cfd0523ca4b60053088e00e3d17aba72d240d"
       }
     },
     "at": "2027-01-01T16:12:06Z",
     "digested": [
-      "[\"shop\",null]"
-    ]
+      "[\"shop\",null]",
+      "[\"feed\",\"diablo-immortal-news\"]"
+    ],
+    "paired": true
   },
   {
     "type": "gone",
