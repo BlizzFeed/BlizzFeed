@@ -1678,8 +1678,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-01T16:07:52Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2027-01-01T16:11:27Z"
     },
     "p:2160006": {
       "key": "p:2160006",
@@ -1711,8 +1712,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-01T16:07:52Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2027-01-01T16:11:27Z"
     },
     "p:2160246": {
       "key": "p:2160246",
@@ -1778,8 +1780,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-01T16:07:52Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2027-01-01T16:11:27Z"
     },
     "p:2162669": {
       "key": "p:2162669",
@@ -2224,8 +2227,9 @@
       },
       "expiresAtMs": null,
       "first_seen": "2026-12-17T16:12:26Z",
-      "status": "missing",
-      "misses": 2
+      "status": "gone",
+      "misses": 3,
+      "gone_since": "2027-01-01T16:11:27Z"
     },
     "bltfd70b1ea823f7d6b": {
       "key": "bltfd70b1ea823f7d6b",
@@ -2394,6 +2398,138 @@
       "price": null,
       "expiresAtMs": null,
       "first_seen": "2026-12-31T16:23:42Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:2164775": {
+      "key": "p:2164775",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "diablo-immortal-wayfarers-arsenal",
+      "title": "Wayfarer's Arsenal",
+      "description": "",
+      "categoryId": null,
+      "itemId": 2164775,
+      "productIds": [
+        2164775
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/diablo-immortal/items/2164775/wayfarers-arsenal",
+      "image": "//catalog.blzstatic.com//5/4bebf9a6ae80bfcc1b67b956c88b62ae-WayfarersArsenal_BundleUpdate_1920x10801.png",
+      "sections": [
+        "Wayfarer's Catalogue"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "$199.99",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "USD",
+        "raw": 199.99,
+        "labelFormat": null,
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2027-01-01T16:11:27Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:2164749": {
+      "key": "p:2164749",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "diablo-immortal-wayfarers-vault",
+      "title": "Wayfarer's Vault",
+      "description": "",
+      "categoryId": null,
+      "itemId": 2164749,
+      "productIds": [
+        2164749
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/diablo-immortal/items/2164749/wayfarers-vault",
+      "image": "//catalog.blzstatic.com//f8e/2b4c4bbe2899a1d8fe3b986371d03a2c-WayfarersVault_BundleUpdate_1920x10801.png",
+      "sections": [
+        "Wayfarer's Catalogue"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "$99.99",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "USD",
+        "raw": 99.99,
+        "labelFormat": null,
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2027-01-01T16:11:27Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:2164748": {
+      "key": "p:2164748",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "diablo-immortal-wayfarers-chest",
+      "title": "Wayfarer's Chest",
+      "description": "",
+      "categoryId": null,
+      "itemId": 2164748,
+      "productIds": [
+        2164748
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/diablo-immortal/items/2164748/wayfarers-chest",
+      "image": "//catalog.blzstatic.com//7b/2363895ce2bb2ba8cb9569913b4be9e2-DIA_DI_NA_EmergencyBundle_AllIcons_1920x1080_enus_EE011.png",
+      "sections": [
+        "Wayfarer's Catalogue"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "$19.99",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "USD",
+        "raw": 19.99,
+        "labelFormat": null,
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2027-01-01T16:11:27Z",
+      "status": "listed",
+      "misses": 0
+    },
+    "p:2164774": {
+      "key": "p:2164774",
+      "kind": "item",
+      "cmsId": null,
+      "slug": "diablo-immortal-wayfarers-crate",
+      "title": "Wayfarer's Crate",
+      "description": "",
+      "categoryId": null,
+      "itemId": 2164774,
+      "productIds": [
+        2164774
+      ],
+      "subscriptionIds": [],
+      "destination": "/family/diablo-immortal/items/2164774/wayfarers-crate",
+      "image": "//catalog.blzstatic.com//4e/645c74261208c2c686fff17e5fc9f0ae-WayfarersCrate_BundleUpdate_1920x10801.png",
+      "sections": [
+        "Wayfarer's Catalogue"
+      ],
+      "badge": null,
+      "price": {
+        "fullAmount": "$9.99",
+        "discountAmount": null,
+        "discountPercentage": null,
+        "currency": "USD",
+        "raw": 9.99,
+        "labelFormat": null,
+        "discountId": null
+      },
+      "expiresAtMs": null,
+      "first_seen": "2027-01-01T16:11:27Z",
       "status": "listed",
       "misses": 0
     }
